@@ -1,0 +1,760 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Lecture 14: HR diagrams &#8212; MPS138 Autumn semester course notes</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css?v=be8a1c11" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'HR_diagrams';</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Lecture 15: The motion of celestial bodies" href="The_motion_of_celestial_bodies.html" />
+    <link rel="prev" title="Lecture 13: Problems class 3" href="Problems_3.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="Welcome.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo.png" class="logo__image only-light" alt="MPS138 Autumn semester course notes - Home"/>
+    <script>document.write(`<img src="_static/logo.png" class="logo__image only-dark" alt="MPS138 Autumn semester course notes - Home"/>`);</script>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="Welcome.html">
+                    Welcome to MPS 138
+                </a>
+            </li>
+        </ul>
+        <ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="Introduction.html">Lecture 1: Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Astronomical_distances.html">Lecture 2: Astronomical distances</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_brightness_of_stars.html">Lecture 3: The brightness of stars</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Magnitudes.html">Lecture 4: Magnitudes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_1.html">Lecture 5: Problems class 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_continuum_radiation_1.html">Lecture 6: Thermal continuum radiation 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_continuum_radiation_2.html">Lecture 7: Thermal continuum radiation 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_properties_of_matter.html">Lecture 8: Thermal properties of matter</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_2.html">Lecture 9: Problems class 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Astronomical_spectroscopy.html">Lecture 10: Astronomical spectroscopy</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_Bohr_model_of_the_atom.html">Lecture 11: The Bohr model of the atom</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Line_strengths.html">Lecture 12: Line strengths</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_3.html">Lecture 13: Problems class 3</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Lecture 14: HR diagrams</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_motion_of_celestial_bodies.html">Lecture 15: The motion of celestial bodies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Gravitational_astrophysics_1.html">Lecture 16: Gravitational astrophysics 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Gravitational_astrophysics_2.html">Lecture 17: Gravitational astrophysics 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Measuring_masses_1.html">Lecture 18: Measuring masses 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Measuring_masses_2.html">Lecture 19: Measuring masses 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_4.html">Lecture 20: Problems class 4</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Stellar_properties_and_lifetimes.html">Lecture 21: Stellar properties and lifetimes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Putting_it_all_together.html">Lecture 22: Putting it all together</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book/issues/new?title=Issue%20on%20page%20%2FHR_diagrams.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/HR_diagrams.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Lecture 14: HR diagrams</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-brief-recap">A “brief” recap</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#spectral-types-and-colours">Spectral types and colours</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#luminosity-class-and-absolute-magnitudes">Luminosity class and absolute magnitudes</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#bringing-it-all-together">Bringing it all together</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#hertzsprung-russell-diagrams">Hertzsprung-Russell diagrams</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-main-sequence">The main sequence</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#giants">Giants</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#white-dwarfs">White dwarfs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#lines-of-constant-radius">Lines of constant radius</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#extinction-reddening-in-a-hr-diagram">Extinction/reddening in a HR diagram</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#malmquist-bias">Malmquist bias</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="lecture-14-hr-diagrams">
+<h1>Lecture 14: HR diagrams<a class="headerlink" href="#lecture-14-hr-diagrams" title="Link to this heading">#</a></h1>
+<p>We have spent almost all of this module so far detailed the various methods and techniques to measure the properties of astronomical objects. Some of these may have seemed very obvious and intuitive, others perhaps took a bit longer to understand, and perhaps some of them still don’t really make any sense!</p>
+<p>In today’s lecture we are going to bring together a significant number of topics that we’ve discussed and present these in a really clear diagram that should help you draw connections between these topics and hopefully help solidify your understanding.</p>
+<p>At the same time, we’re going to see that this diagram actually allows us to visualise the similarities and differences between stars and helps identify different types of stars.</p>
+<section id="a-brief-recap">
+<h2>A “brief” recap<a class="headerlink" href="#a-brief-recap" title="Link to this heading">#</a></h2>
+<p>Before discussing Hertzsprung-Russell diagrams it’s worth quickly recapping some of the relevant material we’ve covered this semester, since we’ll be discussing some topics that we covered several weeks ago. We have covered two key methods to measure the properties of astronomical objects:</p>
+<p><strong>Photometry</strong>:</p>
+<ul class="simple">
+<li><p>We measure monochromatic fluxes and magnitudes in different bands using filters.</p></li>
+<li><p>By comparing magnitudes in different bands we can measure the colour index of a star, which is related to its temperature.</p></li>
+<li><p>If we know the distance to the star (e.g. via its parallax) we can convert flux to luminosity, which is related to the size and temperature of the star.</p></li>
+<li><p>Photometry is just taking a picture of the night’s sky with a filter in front of the camera. It’s quick and easy to do and we can do it for many stars simultaneously.</p></li>
+</ul>
+<p><strong>Spectroscopy</strong>:</p>
+<ul class="simple">
+<li><p>We measure monochromatic fluxes over a range of different wavelengths using a prism or grating (Spectrograph).</p></li>
+<li><p>By measuring the strengths of absorption lines we can measure the temperature of the star</p></li>
+<li><p>The widths of the lines are also sensitive to the surface gravity, hence mass and radius of the star</p></li>
+<li><p>We can also measure the metallicity of a star</p></li>
+<li><p>Spectroscopy is slow, since we are splitting up the light so we need to expose for longer. Also, we can only usually do it one object at a time. Also requires detailed analysis</p></li>
+</ul>
+<p><em>Summary</em>: It is clear that we learn a lot more about stars from spectroscopy, but it is an expensive and time consuming process. Can we apply what we’ve learned from spectroscopy to quickly learn the key parameters of stars from photometry alone?</p>
+<section id="spectral-types-and-colours">
+<h3>Spectral types and colours<a class="headerlink" href="#spectral-types-and-colours" title="Link to this heading">#</a></h3>
+<p>We recently saw that the Harvard sequence (OBAFGKM) is a temperature sequence. We also know that the colour of a star is related to its temperature. Therefore it should be obvious that spectral types and colours are strongly related.</p>
+<p>In general the trend is as we would expect. The hottest spectral types also have the bluest colour indices, while the coolest spectral types are the reddest. However, because stars are not perfect black bodies the exact relationship between these two quantities is complex (and beyond this module).</p>
+<p><em>Summary</em>: Higher temperatures = bluer colours = hotter spectral types</p>
+</section>
+<section id="luminosity-class-and-absolute-magnitudes">
+<h3>Luminosity class and absolute magnitudes<a class="headerlink" href="#luminosity-class-and-absolute-magnitudes" title="Link to this heading">#</a></h3>
+<p>We saw that the surface gravity (pressure) of a star can affect the shape of spectral lines. Recall that this is given by:</p>
+<div class="math notranslate nohighlight">
+\[
+g = \frac{GM}{R^2}
+\]</div>
+<p>Since the radius term is squared, gravity is far more sensitive to the radius than the mass. But stars with larger radii will also be more luminous:</p>
+<div class="math notranslate nohighlight">
+\[
+L = 4 \pi R^2 \sigma T^4
+\]</div>
+<p>This is why we call it a “luminosity” class, because stars with the lowest gravities have the largest radii and hence largest luminosities. This is why we refer to luminosity class I as the highest luminosity class, while V is the lowest luminosity class.</p>
+<p>Recall as well that the absolute magnitude of a star is a measure of its luminosity (how bright the star would appear if it was 10 parsecs away) and that magnitudes work backwards, with the most luminous objects having the smallest magnitudes. Stars with the same spectral type, but a higher luminosity class will have smaller absolute magnitudes.</p>
+<p><em>Summary</em>: Lower surface gravity = larger radius = larger luminosity = higher luminosity class = smaller absolute magnitude</p>
+</section>
+<section id="bringing-it-all-together">
+<h3>Bringing it all together<a class="headerlink" href="#bringing-it-all-together" title="Link to this heading">#</a></h3>
+<p>If this all sounds a bit confusing, or even counter intuitive, it’s because it is! The combination of complex and interrelated physical processes and weird historical quirks in the way that things were measured and classified has resulted in a confusing system that is easy to get wrong.</p>
+<p>What we need is a nice way of summarising all this information in a way that is easy to understand and gives us an overall view of the trends in the properties of stars. Fortunately there is a diagram that does exactly this: <strong>The Hertzsprung-Russell diagram</strong></p>
+</section>
+</section>
+<section id="hertzsprung-russell-diagrams">
+<h2>Hertzsprung-Russell diagrams<a class="headerlink" href="#hertzsprung-russell-diagrams" title="Link to this heading">#</a></h2>
+<figure class="align-center" id="fighertz">
+<img alt="Henry Russell's original HR diagram" src="_images/Hertz.png" />
+</figure>
+<p>In the early 20th century a growing number of stars had both a spectral classification and a rough measurement of their distance. Danish astronomer Ejnar Hertzsprung and American astronomer Henry Russell both independently developed a method to combine this information into an extremely useful diagnostic plot. Russell’s 1913 plot is shown in figure <a class="reference internal" href="#fighertz"><span class="std std-ref">1</span></a>. Stars are organised by their spectral type (on the x-axis) and absolute magnitude (on the y-axis). Although still unknown at the time, the x-axis is essentially a measure of the temperature of these stars (with the hottest on the left) and the y-axis is a measure of the luminosity (with the most luminous at the top). These types of plots are known as Hertzsprung-Russell diagrams or HR diagrams for short.</p>
+<p>Despite the relatively poor data available to them, Hertzsprung and Russell’s diagrams showed clear trends that are obvious with more precise modern measurements. Modern HR diagrams use colour index rather than spectral type on the x-axis, since we have seen that these quantities are related. This also means that we don’t need to take a spectrum of every single star to place them on the plot. For example, figure <a class="reference internal" href="#fighipp"><span class="std std-ref">2</span></a> shows the HR diagram of roughly 100,000 stars from the Hipparcos mission. For reference the Sun has <span class="math notranslate nohighlight">\(M_V=4.83\)</span> mag and <span class="math notranslate nohighlight">\(B-V=0.66\)</span> mag.</p>
+<figure class="align-center" id="fighipp">
+<img alt="A HR diagram of roughly 100,000 stars from the Hipparcos mission" src="_images/Hipparc.png" />
+</figure>
+<p>We know that the x-axis is related to temperature and the y-axis is related to luminosity we can just plot these values directly. However, because magnitudes are logarithmic units this means that in order to match we need to plot both temperature and luminosity logarithmically.</p>
+<p>Since we directly observe colours and absolute magnitudes (provided we have distances), plots with these axes are known as <strong>observational HR diagrams</strong>:</p>
+<ul class="simple">
+<li><p>Colour index on the x-axis, running from blue (negative colour) on the left to red (positive colour) on the right</p></li>
+<li><p>Absolute magnitude on the y-axis, running from negative at the top (bright objects) to positive at the bottom (faint objects)</p></li>
+</ul>
+<p>Since we usually have to derive temperatures and luminosities from other measurements, plots with these axes are known as <strong>theoretical HR diagrams</strong>:</p>
+<ul class="simple">
+<li><p>Temperature on the x-axis, running logarithmically from hot on the left to cool on the right</p></li>
+<li><p>Luminosity on the y-axis, running logarithmically from low luminosity at the bottom to high luminosity at the top</p></li>
+</ul>
+<p>The difference between these is illustrated in figure <a class="reference internal" href="#fighraxes"><span class="std std-ref">3</span></a> below:</p>
+<figure class="align-center" id="fighraxes">
+<img alt="Axes for observational and theoretical HR diagrams" src="_images/HR_axes.png" />
+</figure>
+<p>In either case, bright objects are at the top and hot objects are on the left. While the exact shape of an observational HR diagram will depend on the specific filters being used, the broad features remain the same. What we see is that most stars (<span class="math notranslate nohighlight">\(\sim\)</span>90 %) form a diagonal line from top-left (hot and luminous) to bottom-right (cool and faint). Because most stars (including the Sun) are in this region it is called the <strong>main sequence</strong>. There are also a lot of stars in the top-right (cool and luminous). Since luminosity and temperature are related via</p>
+<div class="math notranslate nohighlight">
+\[
+L = 4 \pi R^2 \sigma T^4
+\]</div>
+<p>If a star is very luminous but also very cool then it must have a large radius, hence the stars in this region of the HR diagram are called <strong>giants</strong>. The other clear feature in HR diagrams is a group of objects in the bottom-left (hot and faint). Again, if they have low luminosities but high temperatures then they must have small radii, these are known as <strong>white dwarfs</strong>. Crucially, stars in similar locations in the HR diagram share similar properties, so a star in the same location as the Sun is likely to be another G2V star with similar properties to the Sun. The locations of these different groups are shown in figure <a class="reference internal" href="#figgaia"><span class="std std-ref">4</span></a> below, which also plots the HR diagram for roughly 4 million stars from the Gaia mission.</p>
+<figure class="align-center" id="figgaia">
+<img alt="A HR diagram of roughly 4 million stars from the Gaia mission" src="_images/Gaia_HRD3.png" />
+</figure>
+<section id="the-main-sequence">
+<h3>The main sequence<a class="headerlink" href="#the-main-sequence" title="Link to this heading">#</a></h3>
+<p>The clearest feature in a HR diagram is the (mostly) diagonal main sequence. As we will see later in the module, this is where stars spend the vast majority of their lives, hence the reason why most stars are found on the main sequence. Stars along the main sequence are called ‘dwarfs’. This is mostly for historical reasons, Hertzsprung noticed that there were two distinct populations of red stars, he called the bright ones ‘red giants’ and the faint ones ‘red dwarfs’ - we now know that the red dwarfs just form the cool end of the main sequence.</p>
+<p>So the Sun is a G dwarf. The ‘red dwarfs’ Hertzsprung noted are M dwarfs. At the other end we have O dwarfs (although this terminology isn’t used very often). Any luminosity class V star will be on the main sequence. Note that these dwarfs should not be confused with white dwarfs, which are a separate population of stars.</p>
+<p>Because of a historical misunderstanding of stellar evolution, the hottest stars on the main sequence are sometimes referred to as “early type” stars (e.g. O and B stars) and the coolest stars are referred to as “late type” stars (e.g. K and M stars). I will avoid these names in this module, but you may see these in textbooks or elsewhere, since this is quite a common convention.</p>
+</section>
+<section id="giants">
+<h3>Giants<a class="headerlink" href="#giants" title="Link to this heading">#</a></h3>
+<p>With their large radii but low temperatures, giant stars occupy the top-right of the HR diagram. Since luminosity class is closely tied to radius, the very largest stars (hence highest luminosity class - I) sit at the top of the HR diagram, above giants, then sub giants and finally the main sequence.</p>
+<p>Next semester we will see that the giants can be split up into different types (red giant stars, horizontal branch stars, asymptotic giant branch stars), which all occupy slightly different locations in this region. There are also various subtypes of supergiant stars (luminous blue variables, Wolf-Rayet stars, etc.), but we won’t look at these in much detail in this module. You may also come across luminosity class 0 stars (hypergiants), which sit even above the supergiants in the HR diagram. Again, we won’t really cover these stars in detail in this module.</p>
+</section>
+<section id="white-dwarfs">
+<h3>White dwarfs<a class="headerlink" href="#white-dwarfs" title="Link to this heading">#</a></h3>
+<p>In the bottom-left of the HR diagram we have white dwarfs. These must be hot but faint to sit in this region of the plot. White dwarfs have typical temperatures of around 10,000K (so similar to B and A type stars), although they span a huge range of temperatures, from hotter than 100,000 K, right down to less than 4,000 K. Given these temperatures, but low luminosities they must have extremely small radii. It turns out that they are roughly the same size as the Earth (<span class="math notranslate nohighlight">\(\sim 0.01\)</span> R<span class="math notranslate nohighlight">\(_\odot\)</span>).</p>
+<p>Next semester we will see that these are the end point in the evolution of Sun-like stars, which slowly cool down over billions of years. Note that neutron stars are so faint that they do not show up in HR diagrams and black holes don’t emit any light, so they won’t appear either.</p>
+<blockquote>
+<div><p><strong>Question 1</strong>: If the sun has an absolute magnitude of <span class="math notranslate nohighlight">\(M_V=4.8\)</span>, how many solar luminosities do stars at the top of the HR diagram have (<span class="math notranslate nohighlight">\(M_V=-5.0\)</span>)?</p>
+<div class="math notranslate nohighlight">
+\[ \frac{L_1}{L_2} = 10^{-0.4(M_1 - M_2)} \rightarrow \frac{L}{L_\odot} = 10^{-0.4(-5.0 - 4.8)} = 8318 \]</div>
+<p>So stars at the top of the HR diagram have roughly 8300 L<span class="math notranslate nohighlight">\(_\odot\)</span></p>
+<p><strong>Question 2</strong>: Red giants are roughly 16 magnitudes brighter than red dwarfs, but have the same colour index. How much larger must they be?</p>
+<p>Take ratio of luminosities:</p>
+<div class="math notranslate nohighlight">
+\[ \frac{L_\mathrm{giant}}{L_\mathrm{dwarf}} = \left( \frac{R_\mathrm{giant}}{R_\mathrm{dwarf}} \right)^2 \left( \frac{T_\mathrm{giant}}{T_\mathrm{dwarf}} \right)^4 \]</div>
+<p>We know that <span class="math notranslate nohighlight">\(T_\mathrm{giant} = T_\mathrm{dwarf}\)</span> so the last term disappears, hence:</p>
+<div class="math notranslate nohighlight">
+\[ \frac{R_\mathrm{giant}}{R_\mathrm{dwarf}} = \left( \frac{L_\mathrm{giant}}{L_\mathrm{dwarf}} \right)^{0.5} \]</div>
+<p>Get the luminosity ratio in the same way as question 1, since we know the difference in magnitude is 16:</p>
+<div class="math notranslate nohighlight">
+\[\frac{L_\mathrm{giant}}{L_\mathrm{dwarf}} = 10^{-0.4(M_\mathrm{giant} - M_\mathrm{dwarf})} = 10^{-0.4 \times -16} = 2.51 \times 10^6 \]</div>
+<p>So the radius ratio is:</p>
+<div class="math notranslate nohighlight">
+\[\frac{R_\mathrm{giant}}{R_\mathrm{dwarf}} = (2.51 \times 10^6)^{0.5} = 1585 \]</div>
+<p>So red giants are roughly 1500 times larger than red dwarfs</p>
+<p><strong>Question 3</strong>: White dwarfs have similar colour indices to A dwarf stars, but are roughly 11 magnitudes fainter. If white dwarfs are roughly Earth sized, what is the radius of an A dwarf star (in both Earth radii and solar radii <span class="math notranslate nohighlight">\(1 R_\odot = 109 R_\oplus\)</span>)?</p>
+<p>Again, we know that <span class="math notranslate nohighlight">\(T_A = T_\mathrm{WD}\)</span> so:</p>
+<div class="math notranslate nohighlight">
+\[ \frac{R_A}{R_\mathrm{WD}} = \left( \frac{L_A}{L_\mathrm{WD}} \right)^{0.5} \]</div>
+<p>And following the same logic as before:</p>
+<div class="math notranslate nohighlight">
+\[\frac{L_A}{L_\mathrm{WD}} = 10^{-0.4(M_\mathrm{A} - M_\mathrm{WD})} = 10^{-0.4 \times -11} = 25100 \]</div>
+<p>So:</p>
+<div class="math notranslate nohighlight">
+\[ \frac{R_A}{R_\mathrm{WD}} = 25100^{0.5} = 158 \]</div>
+<p>So A stars have radii of approximately 158 R<span class="math notranslate nohighlight">\(_\oplus\)</span> or <span class="math notranslate nohighlight">\(158/109 = 1.45\)</span> R<span class="math notranslate nohighlight">\(_\odot\)</span></p>
+</div></blockquote>
+</section>
+<section id="lines-of-constant-radius">
+<h3>Lines of constant radius<a class="headerlink" href="#lines-of-constant-radius" title="Link to this heading">#</a></h3>
+<figure class="align-center" id="figconsr">
+<img alt="HR diagram illustrating the tracks of constant radius" src="_images/consR.jpg" />
+</figure>
+<p>Since the x-axis of a HR diagram is related to temperature and the y-axis is related to luminosity and these are connected via</p>
+<div class="math notranslate nohighlight">
+\[
+L = 4 \pi R^2 \sigma T^4
+\]</div>
+<p>we know that radius plays a key role in the location of a star in the HR diagram. However, we can use this equation to go even further. Since the axes of a HR diagram are the logarithms of these values we can rewrite this equation as</p>
+<div class="math notranslate nohighlight">
+\[
+\log_{10}(L) = \log_{10}(4 \pi \sigma) + 2 \log_{10}(R) + 4 \log_{10}(T)
+\]</div>
+<p>The first term on the right is just a constant and hence if we keep the radius fixed but change the temperature then we will just draw a diagonal line on the HR diagram, rising to the left with a gradient of 4 (as shown in figure <a class="reference internal" href="#figconsr"><span class="std std-ref">5</span></a>). If the radius is increased by a factor of 10, then the line has the same shape, but is moved up by a factor of 100 in luminosity (5 magnitudes). The fact that the main sequence has a larger gradient than this (see figure <a class="reference internal" href="#figconsr"><span class="std std-ref">5</span></a>) tells us that the radii of stars changes across the main sequence. The coolest stars on the main sequence must be smaller than the Sun, while the hottest stars on the main sequence must be larger than the Sun.</p>
+</section>
+</section>
+<section id="extinction-reddening-in-a-hr-diagram">
+<h2>Extinction/reddening in a HR diagram<a class="headerlink" href="#extinction-reddening-in-a-hr-diagram" title="Link to this heading">#</a></h2>
+<figure class="align-center" id="fighipp2">
+<img alt="A HR diagram of roughly 100,000 stars from the Hipparcos mission with reddening vector" src="_images/Hipp_HRD2.png" />
+</figure>
+<p>Recall that interstellar dust makes objects look fainter and redder than they truly are. For example, in the <span class="math notranslate nohighlight">\(V\)</span> band:</p>
+<div class="math notranslate nohighlight">
+\[
+M_V = m_V - 5 \log_{10} \left( \frac{d}{10} \right) - A_V
+\]</div>
+<p>So if we are plotting <span class="math notranslate nohighlight">\(M_V\)</span> on the y-axis of our HR diagram then our objects will be <strong>shifted downwards</strong> (made fainter) by <span class="math notranslate nohighlight">\(A_V\)</span> magnitudes.</p>
+<p>At the same time recall that interstellar dust also makes object appear redder:</p>
+<div class="math notranslate nohighlight">
+\[
+E(B-V) = (B-V)_\mathrm{obs} - (B-V)_0
+\]</div>
+<p>So if we are plotting <span class="math notranslate nohighlight">\(B-V\)</span> on the x-axis of our HR diagram then our objects will be <strong>shifted to the right</strong> (made redder) by <span class="math notranslate nohighlight">\(E(B-V)\)</span> magnitudes. Hence stars with significant extinction and reddening will be shifted downwards and to the right in a HR diagram.</p>
+<p>Astronomers will often draw a <strong>reddening vector</strong> on a HR diagram. This arrow shows how much a star would move if it suffered from that much extinction. A reddening vector is shown in figure <a class="reference internal" href="#fighipp2"><span class="std std-ref">6</span></a> and indicates how much a star would move by (and which direction) if it suffered from an extinction of <span class="math notranslate nohighlight">\(A_V=1\)</span>.</p>
+<p>Depending on what stars are being plotted in a HR diagram they may not necessarily all suffer from exactly the same extinction. For example, the stars in figure <a class="reference internal" href="#fighipp2"><span class="std std-ref">6</span></a> are all at different distances and different regions of the Galaxy, so they will have a wide range of extinction values. In this case the reddening vector is more of a guide to show the direction stars may have moved by. In other cases (e.g. when looking at a group of stars all in the same place in the Galaxy) the reddening vector may indicate exactly how far every star has shifted.</p>
+<p>To correct for extinction and reddening we need to move the observed values in the <strong>opposite</strong> direction to the arrow. The exact direction of the reddening vector will depend on the filters being used, but it will always point down and to the right</p>
+</section>
+<section id="malmquist-bias">
+<h2>Malmquist bias<a class="headerlink" href="#malmquist-bias" title="Link to this heading">#</a></h2>
+<p><strong>Brighter things are easier to see than fainter things</strong>. This might seem really obvious, but not properly accounting for it (known as Malmquist bias) is a big problem in astronomy. We can see brighter objects further away, which means that they can appear to be more common than they really are. Likewise, we can only see fainter stars out to small distances, so they can appear to be rarer than they really are. For example, the Gaia mission can see stars as faint as <span class="math notranslate nohighlight">\(m_G=21\)</span>. A M7V star has an absolute magnitude of <span class="math notranslate nohighlight">\(M_G=15\)</span>, so Gaia can only see them out to a distance of 160 pc. Conversely, a B7V star has an absolute magnitude of <span class="math notranslate nohighlight">\(M_G=-0.4\)</span>, so Gaia can see these all the way to 190,000 pc!</p>
+<p>If we want to create a sample of stars to analyse we can either make a <strong>volume limited sample</strong> - so including every star within a certain distance of Earth - or a <strong>magnitude limited sample</strong> - including every star brighter than a certain magnitude. Clearly volume limited samples are the best, but they can be extremely challenging to make. We are confident we probably know every star out to around 15 pc, beyond this we start losing some stars. If you want to include brown dwarfs as well then we are only complete out to around 5 pc!</p>
+</section>
+<section id="summary">
+<h2>Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p>We can compare the properties of stars by construct Hertzsprung-Russell diagrams:</p>
+<ul>
+<li><p>Observationally - with colour index running right on the x-axis and absolute magnitude running downward on the y-axis</p></li>
+<li><p>Theoretically - with temperature running (logarithmically) left on the x-axis and luminosity running (logarithmically) upwards on the y-axis</p></li>
+</ul>
+</li>
+<li><p>There are patterns and groupings on the HR diagram: some stars must be much larger than others as they have very similar temperatures but very different luminosities (giants and dwarfs)</p></li>
+<li><p>More than 90% of stars (including the Sun) sit on the slightly wiggly line from top-left (hot and luminous) to bottom-right (cool and faint) call the main sequence</p></li>
+<li><p>There is a group of very cool but luminous stars in the top-right of the HR diagram - giant stars</p></li>
+<li><p>There is a group of very hot by faint stars in the bottom-left of the HR diagram - white dwarfs</p></li>
+<li><p>In a HR diagram, lines of constant radius run diagonally upwards to the left, with a gradient of 4</p></li>
+<li><p>Extinction causes stars to move downwards and reddening causes stars to move rightward in a HR diagram. This means highly obscured stars will appear further right and below their true position in a HR diagram</p></li>
+<li><p>Because we can see brighter stars from further away, they tend to be over-represented in samples of stars (Malmquist bias). We can correct for this by creating volume limited samples, but these are challenging to create</p></li>
+</ul>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="Problems_3.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Lecture 13: Problems class 3</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="The_motion_of_celestial_bodies.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Lecture 15: The motion of celestial bodies</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-brief-recap">A “brief” recap</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#spectral-types-and-colours">Spectral types and colours</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#luminosity-class-and-absolute-magnitudes">Luminosity class and absolute magnitudes</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#bringing-it-all-together">Bringing it all together</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#hertzsprung-russell-diagrams">Hertzsprung-Russell diagrams</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-main-sequence">The main sequence</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#giants">Giants</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#white-dwarfs">White dwarfs</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#lines-of-constant-radius">Lines of constant radius</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#extinction-reddening-in-a-hr-diagram">Extinction/reddening in a HR diagram</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#malmquist-bias">Malmquist bias</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Dr Steven Parsons
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

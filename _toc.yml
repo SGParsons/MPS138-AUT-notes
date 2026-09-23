@@ -1,0 +1,28 @@
+# Table of contents
+# Learn more at https://jupyterbook.org/customize/toc.html
+
+format: jb-book
+root: Welcome
+chapters:
+- file: Introduction
+- file: Astronomical_distances
+- file: The_brightness_of_stars
+- file: Magnitudes
+- file: Problems_1
+- file: Thermal_continuum_radiation_1
+- file: Thermal_continuum_radiation_2
+- file: Thermal_properties_of_matter
+- file: Problems_2
+- file: Astronomical_spectroscopy
+- file: The_Bohr_model_of_the_atom
+- file: Line_strengths
+- file: Problems_3
+- file: HR_diagrams
+- file: The_motion_of_celestial_bodies
+- file: Gravitational_astrophysics_1
+- file: Gravitational_astrophysics_2
+- file: Measuring_masses_1
+- file: Measuring_masses_2
+- file: Problems_4
+- file: Stellar_properties_and_lifetimes
+- file: Putting_it_all_together

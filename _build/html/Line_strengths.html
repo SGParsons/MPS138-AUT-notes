@@ -1,0 +1,851 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Lecture 12: Line strengths &#8212; MPS138 Autumn semester course notes</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css?v=be8a1c11" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'Line_strengths';</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Lecture 13: Problems class 3" href="Problems_3.html" />
+    <link rel="prev" title="Lecture 11: The Bohr model of the atom" href="The_Bohr_model_of_the_atom.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="Welcome.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo.png" class="logo__image only-light" alt="MPS138 Autumn semester course notes - Home"/>
+    <script>document.write(`<img src="_static/logo.png" class="logo__image only-dark" alt="MPS138 Autumn semester course notes - Home"/>`);</script>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="Welcome.html">
+                    Welcome to MPS 138
+                </a>
+            </li>
+        </ul>
+        <ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="Introduction.html">Lecture 1: Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Astronomical_distances.html">Lecture 2: Astronomical distances</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_brightness_of_stars.html">Lecture 3: The brightness of stars</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Magnitudes.html">Lecture 4: Magnitudes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_1.html">Lecture 5: Problems class 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_continuum_radiation_1.html">Lecture 6: Thermal continuum radiation 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_continuum_radiation_2.html">Lecture 7: Thermal continuum radiation 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_properties_of_matter.html">Lecture 8: Thermal properties of matter</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_2.html">Lecture 9: Problems class 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Astronomical_spectroscopy.html">Lecture 10: Astronomical spectroscopy</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_Bohr_model_of_the_atom.html">Lecture 11: The Bohr model of the atom</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Lecture 12: Line strengths</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_3.html">Lecture 13: Problems class 3</a></li>
+<li class="toctree-l1"><a class="reference internal" href="HR_diagrams.html">Lecture 14: HR diagrams</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_motion_of_celestial_bodies.html">Lecture 15: The motion of celestial bodies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Gravitational_astrophysics_1.html">Lecture 16: Gravitational astrophysics 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Gravitational_astrophysics_2.html">Lecture 17: Gravitational astrophysics 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Measuring_masses_1.html">Lecture 18: Measuring masses 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Measuring_masses_2.html">Lecture 19: Measuring masses 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_4.html">Lecture 20: Problems class 4</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Stellar_properties_and_lifetimes.html">Lecture 21: Stellar properties and lifetimes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Putting_it_all_together.html">Lecture 22: Putting it all together</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book/issues/new?title=Issue%20on%20page%20%2FLine_strengths.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/Line_strengths.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Lecture 12: Line strengths</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-harvard-sequence-in-more-detail">The Harvard sequence in more detail</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#line-strengths">Line strengths</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-boltzmann-equation">The Boltzmann equation</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-saha-equation">The Saha equation</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-physical-interpretation-of-the-harvard-sequence">A physical interpretation of the Harvard sequence</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#stellar-temperatures-re-visited">Stellar temperatures re-visited</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#luminosity-classes">Luminosity classes</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#abundances-from-line-strengths">Abundances from line strengths</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#stellar-populations">Stellar populations</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="lecture-12-line-strengths">
+<h1>Lecture 12: Line strengths<a class="headerlink" href="#lecture-12-line-strengths" title="Link to this heading">#</a></h1>
+<p>In the last lecture we dealt with two of the puzzles arising from early astronomical spectroscopy (the presence of spectral lines and the Kirchhoff-Bunsen rules). Now, we turn to the last puzzle - the Harvard spectral classification sequence. We’ll also see how we can finally start using the spectra of stars to measure their properties</p>
+<section id="the-harvard-sequence-in-more-detail">
+<h2>The Harvard sequence in more detail<a class="headerlink" href="#the-harvard-sequence-in-more-detail" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Spectral type</p></th>
+<th class="head"><p>Characteristics</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>O</p></td>
+<td><p>Blue-white stars with few lines <br/> Strong He II lines <br/> He I absorption lines becoming stronger at lower temperatures</p></td>
+</tr>
+<tr class="row-odd"><td><p>B</p></td>
+<td><p>Blue-white stars <br/> Strong He I lines (peak at B2) <br/> H I (Balmer) lines becoming stronger at lower temperatures</p></td>
+</tr>
+<tr class="row-even"><td><p>A</p></td>
+<td><p>White stars <br/> Strong Balmer lines (peak at A0) <br/> Ca II lines becoming stronger at lower temperatures</p></td>
+</tr>
+<tr class="row-odd"><td><p>F</p></td>
+<td><p>Yellow-white stars  <br/> Ca II line strength increasing as Balmer lines decrease at lower temperatures  <br/> Neutral metal lines (e.g. Fe I, Cr I) start to appear at lower temperatures</p></td>
+</tr>
+<tr class="row-even"><td><p>G</p></td>
+<td><p>Yellow stars (solar-like)  <br/> Ca II lines getting stronger at lower temperature  <br/> Neutral metal lines continue to strengthen at lower temperatures</p></td>
+</tr>
+<tr class="row-odd"><td><p>K</p></td>
+<td><p>Orange stars  <br/> Ca II lines peak at K0  <br/> Spectra dominated by neutral metal lines</p></td>
+</tr>
+<tr class="row-even"><td><p>M</p></td>
+<td><p>Red stars  <br/> Spectra dominated by molecular absorption bands (TiO, VO)  <br/> Strong neutral metal lines</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The Harvard sequence classifies stars according to the strength of their absorption lines. There are various ways of presenting this information. The table above present a summary of the trends in text form – Note that in the table the term “metal” is used to denote any element heavier than helium. This is a standard convention in astronomy. It arises because hydrogen and helium are by far the most abundant elements in the Universe. Figure <a class="reference internal" href="#figspseq">1</a> below shows the important trends in line strength in a graphical sketch, similar to how we have seen this previously:</p>
+<figure class="align-center" id="figspseq">
+<img alt="The relative line strengths as a function of spectral type" src="_images/harvard_sequence2.png" />
+</figure>
+<p>What is the physical basis for the Harvard sequence? Since it is based on absorption line strengths, we must try and understand what controls the absorption line strength in stars. Why does one star have strong hydrogen lines, and another have weak hydrogen lines? Our first guess might be that it is related to the <strong>abundance</strong> of hydrogen in the star’s photosphere. Some easy observations show that this is not the case; figure <a class="reference internal" href="#figorion">2</a> shows a beautiful view of the Orion nebula. Located halfway down Orion’s sword, this cloud of dust and gas is a stellar nursery. The stars we see here are only a million years old. Crucially, they have all formed from the same cloud of gas, and so we expect them to have the same composition. Nevertheless, the familiar Harvard sequence can still be seen in the young stars of Orion. So the abundance of elements in stars is not the primary cause of their line strength variations.</p>
+<figure class="align-center" id="figorion">
+<img alt="A HST image of the Orion Nebula" src="_images/orion_nebula.jpg" />
+</figure>
+</section>
+<section id="line-strengths">
+<h2>Line strengths<a class="headerlink" href="#line-strengths" title="Link to this heading">#</a></h2>
+<figure class="align-center" id="fighalpha">
+<img alt="A diagram of the hydrogen atom showing various transitions" src="_images/Halpha.png" />
+</figure>
+<p>To see what factors control line strengths consider the first line of the Balmer series, H<span class="math notranslate nohighlight">\(\alpha\)</span>. An H<span class="math notranslate nohighlight">\(\alpha\)</span> absorption line is caused by an electron absorbing a photon and moving from the <span class="math notranslate nohighlight">\(n=2\)</span> energy level to the <span class="math notranslate nohighlight">\(n=3\)</span> level (figure <a class="reference internal" href="#fighalpha">3</a>). Of course, for this to occur means that some electrons had to be in the <span class="math notranslate nohighlight">\(n=2\)</span> energy level in the first place. Since an excited electron will tend to decay into the ground state (<span class="math notranslate nohighlight">\(n=1\)</span>), how do the electrons get into the <span class="math notranslate nohighlight">\(n=2\)</span> level in the first place?</p>
+<p>Electrons can be excited into higher energy levels by two mechanisms. As we have seen, they can absorb photons of the correct energy. This process is particularly important in stellar atmospheres. Collisions between atoms can also excite electrons by passing energy from one atom to another. Both of these processes depend upon the <strong>temperature</strong>; the higher the temperature, the higher the mean energy of atoms and photons, and more photons or atoms are capable of exciting electrons. Therefore, we might expect the number of electrons in the <span class="math notranslate nohighlight">\(n=2\)</span> energy level of hydrogen to increase with increasing temperature.</p>
+<section id="the-boltzmann-equation">
+<h3>The Boltzmann equation<a class="headerlink" href="#the-boltzmann-equation" title="Link to this heading">#</a></h3>
+<p>To understand this process in a quantitative way, we need to return to <strong>statistical physics</strong>, which we discussed earlier. Remember that, in <strong>thermal equilibrium</strong>, the probability of a particle having energy E was given by</p>
+<div class="math notranslate nohighlight">
+\[
+P(E) \propto e^{-E/kT}.
+\]</div>
+<p>If we are comparing two energy levels (labelled 1 and 2), then the ratio of the probability <span class="math notranslate nohighlight">\(P_2\)</span> that an electron is in level 2 to the probability <span class="math notranslate nohighlight">\(P_1\)</span> that an electron is in level 1 is given by</p>
+<div class="math notranslate nohighlight">
+\[
+\frac{P_2}{P_1} = \frac{e^{-E_2/kT}}{e^{-E_1/kT}} = e^{-(E_2-E_1)/kT}.
+\]</div>
+<p>Suppose <span class="math notranslate nohighlight">\(E_2\)</span> is greater than <span class="math notranslate nohighlight">\(E_1\)</span>. Therefore, as the temperature tends towards zero, the quantity <span class="math notranslate nohighlight">\(-(E_2-E_1)/kT\)</span> tends towards <span class="math notranslate nohighlight">\(- \infty\)</span>, and <span class="math notranslate nohighlight">\(P_2 / P_1\)</span> tends towards zero. In this case, <strong>all</strong> the electrons would be in level 1. However, as the temperature increases, the proportion of electrons in energy level 2 also increases.</p>
+<p>Our current model of the atom imagines a set of unique energy levels that an electron can occupy. In reality quantum mechanics tells us that there are many different quantum states available to an electron with the same energy. These quantum states are said to be <strong>degenerate</strong>. This means that, there can be many different states for an electron to be in, but with the same energy (hence any transitions to/from those states will absorb/emit photons with the same energy).</p>
+<p>We define <span class="math notranslate nohighlight">\(g_n\)</span> to be the number of states with energy <span class="math notranslate nohighlight">\(E_n\)</span>. So now the probability that the electron will be in any of the <span class="math notranslate nohighlight">\(g_2\)</span> states with energy <span class="math notranslate nohighlight">\(E_2\)</span> – <span class="math notranslate nohighlight">\(P(E_2)\)</span> – compared to any of the <span class="math notranslate nohighlight">\(g_1\)</span> states with energy <span class="math notranslate nohighlight">\(E_1\)</span> – <span class="math notranslate nohighlight">\(P(E1)\)</span> – is:</p>
+<div class="math notranslate nohighlight">
+\[
+\frac{P(E_2)}{P(E_1)} = e^{-(E_2-E_1)/kT}.
+\]</div>
+<p>Since astronomical objects contain very large numbers of atoms, the <strong>number</strong> of atoms <span class="math notranslate nohighlight">\(N_2\)</span> with energy <span class="math notranslate nohighlight">\(E_2\)</span> is indistinguishable from the probability that an atom has energy <span class="math notranslate nohighlight">\(E_2\)</span>. Thus, the ratio of the numbers of atoms in one energy level to another is given by the <strong>Boltzmann equation</strong></p>
+<div class="math notranslate nohighlight">
+\[
+\frac{N(E_2)}{N(E_1)} = \frac{g_2}{g_1} e^{-(E_2-E_1)/kT}.
+\]</div>
+<p>The Boltzmann equation can also be expressed in logarithmic units,</p>
+<div class="math notranslate nohighlight">
+\[
+\log \frac{N(E_2)}{N(E_1)} = \log \frac{g_2}{g_1} -\frac{5040}{T} (E_2-E_1)
+\]</div>
+<p>where <span class="math notranslate nohighlight">\(E_1\)</span> and <span class="math notranslate nohighlight">\(E_2\)</span> are expressed in terms of electron volts (eV).</p>
+<blockquote>
+<div><p><strong>Question</strong>: what is the relative population of hydrogen atoms with electrons in the <span class="math notranslate nohighlight">\(n=2\)</span> and <span class="math notranslate nohighlight">\(n=1\)</span> levels in the solar photosphere? The temperature of the photosphere is <span class="math notranslate nohighlight">\(T=5777\)</span> K and the degeneracies of the states are <span class="math notranslate nohighlight">\(g_2=8\)</span> and <span class="math notranslate nohighlight">\(g_1=2\)</span></p>
+<p>Recall that for hydrogen:</p>
+<div class="math notranslate nohighlight">
+\[E_n = - \frac{R_H}{n^2} \]</div>
+<p>where <span class="math notranslate nohighlight">\(R_H = 13.6\)</span> eV. So:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split} \begin{eqnarray}
+  \log \frac{N(E_2)}{N(E_1)} &amp; = &amp; \log \frac{g_2}{g_1} -\frac{5040}{T} (E_2-E_1) \\
+  \log \frac{N(E_2)}{N(E_1)} &amp; = &amp; \log \frac{8}{2} -\frac{5040}{5777} \times 13.6 \times \left(\frac{1}{2^2} - \frac{1}{1^2} \right) \\
+  \log \frac{N(E_2)}{N(E_1)} &amp; = &amp; -8.3 \\
+  \frac{N(E_2)}{N(E_1)} &amp; = &amp; 0.000000005
+\end{eqnarray}\end{split}\]</div>
+</div></blockquote>
+<p>This might seem like a really tiny number, but there are <span class="math notranslate nohighlight">\(\sim 10^{41}\)</span> hydrogen atoms in the photosphere of the Sun, so <span class="math notranslate nohighlight">\(\sim 5 \times 10^{32}\)</span> hydrogen atoms will have electrons in the <span class="math notranslate nohighlight">\(n=2\)</span> orbit, capable of creating Balmer lines. That’s still plenty of atoms!</p>
+<figure class="align-center" id="fighight">
+<img alt="The fraction of hydrogen atoms with electrons in the n=2 energy level as a function of temperature" src="_images/highTprob.jpg" />
+</figure>
+<p>Figure <a class="reference internal" href="#fighight"><span class="std std-ref">4</span></a> shows the number of electrons in energy level <span class="math notranslate nohighlight">\(n=2\)</span>, divided by the total number of electrons, derived using the formula above. We can see that the number of electrons in <span class="math notranslate nohighlight">\(n=2\)</span> level is a rapidly rising function of temperature.</p>
+<p>This provides us with something of a puzzle. Recall that the Balmer lines are produced by electrons in the <span class="math notranslate nohighlight">\(n=2\)</span> level absorbing photons. The Balmer lines reach their peak strength at spectral types A0, corresponding to temperatures of roughly 9500 K. Clearly, according to the Boltzmann equation, at temperatures higher than 9500 K an even greater number of electrons will be excited to the <span class="math notranslate nohighlight">\(n=2\)</span> level. If this is the case, why do the Balmer lines decrease in strength towards the hotter O and B stars?</p>
+</section>
+<section id="the-saha-equation">
+<h3>The Saha equation<a class="headerlink" href="#the-saha-equation" title="Link to this heading">#</a></h3>
+<p>The solution to this puzzle was finally solved by Indian astrophysicist Meghnad Saha in 1920. The answer lies in considering the number of atoms in different states of <strong>ionisation</strong>. The ionisation of an atomic species follows:</p>
+<div class="math notranslate nohighlight">
+\[
+X^I + h \nu \rightleftharpoons X^{I + 1} + e^-
+\]</div>
+<p>Clearly, as the temperature increases, the number of photons with <span class="math notranslate nohighlight">\(h \nu &gt; E_\mathrm{ionisation}\)</span> will also increase. If a hydrogen atom is ionised (i.e. has its electron removed) then it can no longer produce Balmer lines. This explains why the Balmer line strength peaks around 9500 K. At temperatures above this a larger and larger fraction of hydrogen atoms are ionised, leaving fewer atoms in the right state to produce Balmer lines.</p>
+<figure class="align-center" id="figboltsaha">
+<img alt="The behaviour of hydrogen atoms at different temperatures" src="_images/BoltSaha.jpg" />
+</figure>
+<p>The balance between excitation and ionisation is illustrated in figure <a class="reference internal" href="#figboltsaha">5</a>. At low temperatures the electrons are stuck in the <span class="math notranslate nohighlight">\(n=1\)</span> energy level and hence cannot create Balmer lines, while at high temperatures the hydrogen atoms are ionised and hence there is no electron available to generate Balmer lines, leaving a sweet spot around 9500 K where conditions are just right to make very strong Balmer absorption lines.</p>
+<p>Just as we did for electron excitation above, we can apply statistical physics to the process of ionisation to derive the <strong>Saha equation</strong></p>
+<div class="math notranslate nohighlight">
+\[
+\frac{N^{I+1}}{N^I} = \frac{2}{N_e} \frac{Z^{I+1}}{Z^I} \left( \frac{2\pi m_e kT}{h^2} \right)^{3/2} e^{-E_I/kT}.
+\]</div>
+<p>Since the derivation of this equation is beyond us, at least we can examine it to see if it makes intuitive sense. The Saha equation is proportional to <span class="math notranslate nohighlight">\(e^{-E_I/kT}\)</span>; we should now expect this from our familiarity with statistical physics. The electron density <span class="math notranslate nohighlight">\(N_e\)</span> also enters the equation. This is not too surprising. Ionisation involves the creation of a free electron. The more free electrons that are present, the more likely an ionised atom is to capture an electron. Therefore the amount of ionisation should decrease as the electron density increases. This is what we see in the Saha equation. The term <span class="math notranslate nohighlight">\(Z_I\)</span> also appears in the Saha equation. This is a quantity known as the <strong>partition function</strong>. It represents a weighted sum of the number of ways a species can arrange its electrons with the same energy, with more energetic (and hence less likely) configurations receiving less weight. One very important point to keep in mind; all of these results in statistical physics assume thermal equilibrium. The Saha equation, like the Boltzmann equation, is only strictly valid for systems in thermal equilibrium.</p>
+<p>Note that there is no need for you to remember the Saha equation or calculate anything from it, but you should be aware of how changing the physical conditions will affect this balance (i.e. increasing the temperature will lead to a higher ionisation fraction).</p>
+<figure class="align-center" id="figboltsaha2">
+<img alt="The fraction of hydrogen atoms with electrons in the n=2 energy level as a function of temperature" src="_images/BoltSaha2.jpg" />
+</figure>
+<p>If we combine the Saha and Boltzmann equations, we can calculate the number of electrons in the <span class="math notranslate nohighlight">\(n=2\)</span> level of hydrogen as a function of temperature. The results are shown in figure <a class="reference internal" href="#figboltsaha2">5</a>. The number of electrons in the <span class="math notranslate nohighlight">\(n=2\)</span> level peaks around 9900 K. This is in reasonable agreement with the temperature of A0 stars (around 9500 K), where the Balmer line strength peaks.</p>
+</section>
+</section>
+<section id="a-physical-interpretation-of-the-harvard-sequence">
+<h2>A physical interpretation of the Harvard sequence<a class="headerlink" href="#a-physical-interpretation-of-the-harvard-sequence" title="Link to this heading">#</a></h2>
+<p>Finally, we are in a position to understand the Harvard spectral sequence as a sequence in <strong>temperature</strong>. The line strengths of species vary along the sequence due to the interplay of electron <strong>excitation</strong> and <strong>ionisation</strong>.</p>
+<ul class="simple">
+<li><p><strong>Balmer lines of hydrogen</strong> - at low temperatures (spectral types K to A) the excitation effect dominates and line strength rises as the population of the <span class="math notranslate nohighlight">\(n=2\)</span> energy level rises. However, at high temperatures (spectral types A to O) the ionisation of hydrogen increases and the Balmer line strength drops.</p></li>
+<li><p><strong>Metal lines</strong> - at low temperatures (spectral types M to G), lines from neutral metals dominate, but neutral metal line strengths (e.g. Ca I, Fe I) decrease from K to G as the gas becomes ionised. From spectral types G to A the lines from singly ionised metals (e.g Mg II, Si II) become more prominent as the temperature rises and ionisation increases but eventually the gas becomes even more highly ionised and these lines also decrease in strength between spectral types A and B. Some metals (i.e Fe and Ca) have quite low ionisation energies and Ca II lines are strong between G and M-type stars.</p></li>
+<li><p><strong>Molecular bands</strong> - the M stars are dominated by molecular bands, especially those from titanium oxide (TiO) and vanadium oxide (VO). The generally become weaker as the temperature increases because those molecules are <strong>dissociated</strong> to form atoms of Ti, V and O. Like excitation and ionisation, dissociation can also occur due to collisions or the absorption of photons.</p></li>
+</ul>
+<p>Based on this information we now know that</p>
+<ul class="simple">
+<li><p><strong>O</strong> type stars have temperatures <span class="math notranslate nohighlight">\(&gt;\)</span> 30,000 K</p></li>
+<li><p><strong>B</strong> type stars have temperatures between 10,000 K and 30,000 K</p></li>
+<li><p><strong>A</strong> type stars have temperatures between 7,500 K and 10,000 K</p></li>
+<li><p><strong>F</strong> type stars have temperatures between 6,000 K and 7,500 K</p></li>
+<li><p><strong>G</strong> type stars have temperatures between 5,000 K and 6,000 K</p></li>
+<li><p><strong>K</strong> type stars have temperatures between 4,000 K and 5,000 K</p></li>
+<li><p><strong>M</strong> type stars have temperatures <span class="math notranslate nohighlight">\(&lt;\)</span> 4,000 K</p></li>
+</ul>
+<section id="stellar-temperatures-re-visited">
+<h3>Stellar temperatures re-visited<a class="headerlink" href="#stellar-temperatures-re-visited" title="Link to this heading">#</a></h3>
+<p>The Saha and Boltzmann equations give us two more ways of measuring the temperature of the stellar photosphere. Remember, the photospheric temperature can be derived from the peak of the continuum spectra (the Wien temperature), or from measurements of the flux at two wavelengths (the colour temperature), or from the bolometric luminosity and distance (the effective temperature).</p>
+<p>Measurements of line strengths give us two more ways of measuring the photospheric temperature. The <strong>excitation temperature</strong> is measured from the Boltzmann equation, after using the relative line strengths to measure the population of electrons in different excited strengths. The <strong>ionisation temperature</strong> is measured from the relative populations in different ionisation stages (for example He I and He II), using the Saha equation:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Method</p></th>
+<th class="head"><p>Temperature of surface of the Sun</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Colour temperature</p></td>
+<td><p>5640 K</p></td>
+</tr>
+<tr class="row-odd"><td><p>Wien temperature</p></td>
+<td><p>6200 K</p></td>
+</tr>
+<tr class="row-even"><td><p>Effective temperature</p></td>
+<td><p>5772 K</p></td>
+</tr>
+<tr class="row-odd"><td><p>Excitation temperature</p></td>
+<td><p>5600 K</p></td>
+</tr>
+<tr class="row-even"><td><p>Ionisation temperature</p></td>
+<td><p>6200 K</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The table above shows the temperature of the Sun’s photosphere, measured using some of these techniques. The temperature measurements do not agree with each other, which by now should come as no surprise to you. All of these temperature estimates are only approximate, because they all assume the Sun’s photosphere is in perfect <strong>thermal equilibrium</strong>, which is not true!</p>
+</section>
+</section>
+<section id="luminosity-classes">
+<h2>Luminosity classes<a class="headerlink" href="#luminosity-classes" title="Link to this heading">#</a></h2>
+<p>While the ionisation balance is primarily driven by temperature, we saw that the electron density (<span class="math notranslate nohighlight">\(N_e\)</span>) was an important part of the Saha equation, or in other words, the pressure (<span class="math notranslate nohighlight">\(P_e = N_ekT\)</span>). Pressure has a secondary effect on the spectra of stars. This means that stars with the same spectral type can look slightly different if the pressure in their atmospheres are different.</p>
+<p><strong>Higher pressure leads to broadening of spectral lines</strong>. This is because higher pressure leads to more frequent collisions between atoms, which perturbs their energy levels, leading to a larger spread in wavelengths of light that they can absorb - hence broader spectral lines.</p>
+<p>The pressure in the atmosphere of a star is primarily set by the gravitational potential. If gravity is larger, the atmosphere will be compressed and the pressure will rise. The gravitational potential (g - also known as the “surface gravity”) is related to the mass (<span class="math notranslate nohighlight">\(M\)</span>) and radius (<span class="math notranslate nohighlight">\(R\)</span>) of the star:</p>
+<div class="math notranslate nohighlight">
+\[
+g = \frac{GM}{R^2}
+\]</div>
+<p>Where <span class="math notranslate nohighlight">\(G\)</span> is the gravitational constant (<span class="math notranslate nohighlight">\(6.67 \times 10^{-11}\)</span> m<span class="math notranslate nohighlight">\(^3\)</span> kg<span class="math notranslate nohighlight">\(^{−1}\)</span> s<span class="math notranslate nohighlight">\(^{−2}\)</span>). This means that the spectrum of a star tells us something about its size!</p>
+<p>Modern spectral classification factors this in by assigning a star both a spectral class and a <strong>luminosity class</strong>, this is known as the Morgan, Keenan &amp; Kellman scheme (MK scheme):</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Luminosity class</p></th>
+<th class="head"><p>Type of star</p></th>
+<th class="head"><p>Pressure/gravity</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>I</p></td>
+<td><p>Supergiant</p></td>
+<td><p>Extremely low</p></td>
+</tr>
+<tr class="row-odd"><td><p>II</p></td>
+<td><p>Bright giant</p></td>
+<td><p>Very low</p></td>
+</tr>
+<tr class="row-even"><td><p>III</p></td>
+<td><p>Giant</p></td>
+<td><p>low</p></td>
+</tr>
+<tr class="row-odd"><td><p>IV</p></td>
+<td><p>Subgiant</p></td>
+<td><p>low</p></td>
+</tr>
+<tr class="row-even"><td><p>V</p></td>
+<td><p>Dwarf (main sequence)</p></td>
+<td><p>High</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Note that class I is often separated into Ia (lowest gravity) and Ib (slightly higher gravity). Using the MK scheme <strong>the Sun is a G2V star</strong> - i.e. it has a spectral class of G2 and a luminosity class of V (it is a dwarf star).</p>
+<p>A star with a classification of G2I will have the same temperature as the Sun, but will have a much lower gravity (larger radius - supergiant star). The spectrum of this star will look similar to the Sun, but with narrower spectral lines. A star with a classification of K2V will have a lower temperature than the Sun, but a similar gravity (a dwarf star). The lines in the spectrum of this star will have a similar broadness to the Sun’s, but there will be different lines present (hydrogen lines will be much weaker, neutral metal lines will be stronger).</p>
+</section>
+<section id="abundances-from-line-strengths">
+<h2>Abundances from line strengths<a class="headerlink" href="#abundances-from-line-strengths" title="Link to this heading">#</a></h2>
+<p>Once the line strength variations due to temperature have been accounted for, it turns out we <strong>can</strong> see line strength variations caused by differences in the abundances of elements in the stellar photosphere. It was found that differences in the abundances of main sequence stars of the same population were very small. By the far the most abundant element in the photospheres of almost all stars is hydrogen. In the 1920s <a href="https://physicsworld.com/a/cecilia-payne-gaposchkin-the-woman-who-found-hydrogen-in-the-stars/" target="_blank"> Cecilia Payne</a> (later Payne-Gaposchkin) first established that stars were primarily composed of hydrogen in her PhD thesis, described by Otto Struve as “undoubtedly the most brilliant PhD thesis ever written in astronomy”. The solar abundances by mass are detailed in this table:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Element</p></th>
+<th class="head"><p>Solar abundance</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>H</p></td>
+<td><p>73.4 %</p></td>
+</tr>
+<tr class="row-odd"><td><p>He</p></td>
+<td><p>24.9 %</p></td>
+</tr>
+<tr class="row-even"><td><p>C</p></td>
+<td><p>0.29 %</p></td>
+</tr>
+<tr class="row-odd"><td><p>N</p></td>
+<td><p>0.10 %</p></td>
+</tr>
+<tr class="row-even"><td><p>O</p></td>
+<td><p>0.77 %</p></td>
+</tr>
+<tr class="row-odd"><td><p>Fe</p></td>
+<td><p>0.16 %</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>There is no need to remember the exact values in this table, but you should know that the Sun is primarily composed of hydrogen, with helium the next most abundant element and everything else making up a tiny fraction.</p>
+<section id="stellar-populations">
+<h3>Stellar populations<a class="headerlink" href="#stellar-populations" title="Link to this heading">#</a></h3>
+<p>In general the abundances of elements do not change much from star to star, however there <strong>are</strong> differences. In particular, there are two distinct populations of stars in our Galaxy. <strong>Population I stars</strong> like the Sun are rich in metals (it might not seem like it from the table above, but the Sun is quite a metal rich star!). But there are other stars in our Galaxy, known as <strong>Population II stars</strong>, which have far fewer metals in their photospheres (up to a million times lower iron abundance that the Sun).</p>
+<p>As we will see later in the module, metals are produced by the death of stars, so over time the universe becomes richer in metals and newer generations of stars have higher metal abundances (known as <strong>metallicity</strong>). This means that population II stars are older than population I stars. So the metal abundance of a star is a very rough proxy for its age.</p>
+<p>Right at the end of the module we will see that the Universe started with a composition of almost pure hydrogen and helium, meaning that the first (or “primordial”) generation of stars to form in the universe, known as <strong>Population III stars</strong>, were metal free. Although we have never directly observed one of these stars, there are hints of their existence in the latest JWST observations of very distant galaxies.</p>
+</section>
+</section>
+<section id="summary">
+<h2>Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p>Trends in absorption line strength across the Harvard spectral classification sequence are understood as primarily a <strong>temperature</strong> sequence, due to the effects of excitation, ionisation and molecular dissociation</p></li>
+<li><p>We can determine the ratio of atoms with electrons in different excitation states using the Boltzmann equation:</p></li>
+</ul>
+<div class="math notranslate nohighlight">
+\[
+\log \frac{N(E_2)}{N(E_1)} = \log \frac{g_2}{g_1} -\frac{5040}{T} (E_2-E_1)
+\]</div>
+<ul class="simple">
+<li><p>The Boltzmann equation shows that at low temperature there is not enough energy available to allow electrons in hydrogen atoms to jump between energy levels and hence the Balmer lines weaken and eventually disappear at very low temperature</p></li>
+<li><p>We can determine the ratio of atoms with different ionisation states using the Saha equation (no need to remember the equation itself)</p></li>
+<li><p>The Saha equation tells us that as the temperature increases more hydrogen atoms become ionised and therefore unable to produce Balmer lines</p></li>
+<li><p>The same trends apply to all other species. The temperatures where the peak line strength occurs for each species is different, but in general it is lower for heavier elements and higher for larger ionisation states</p></li>
+<li><p>Molecules can form in the atmospheres of the very coolest stars, but these are dissociated at higher temperatures and so these features disappear from the spectra of stars hotter than M type</p></li>
+<li><p>Absorption lines give two more temperature estimates; ionisation and excitation temperatures</p></li>
+<li><p>Pressure (hence gravity) also affects the spectra of stars. Higher pressure/gravity causes atoms to interact more often and perturbs their energy levels, leading to broader spectral lines</p></li>
+<li><p>The pressure/gravity of a star is indicated by its luminosity class (from lowest to highest: I, II, III, IV, V). In this classification scheme, the Sun is a G2V star</p></li>
+<li><p>After accounting for the effects of temperature, elemental abundances can be measured from the strengths of spectral lines</p></li>
+<li><p>Cecilia Payne-Gaposchkin showed that stars are mostly made of hydrogen (<span class="math notranslate nohighlight">\(\sim\)</span>73%) and helium (<span class="math notranslate nohighlight">\(\sim\)</span>25%), with all other elements contributing 1-2%</p></li>
+<li><p>Stars with similar amount of metals to the Sun are known as population I stars. Older, more metal-poor stars are population II stars. The first generation of metal-free stars are population III stars</p></li>
+</ul>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="The_Bohr_model_of_the_atom.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Lecture 11: The Bohr model of the atom</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="Problems_3.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Lecture 13: Problems class 3</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-harvard-sequence-in-more-detail">The Harvard sequence in more detail</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#line-strengths">Line strengths</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-boltzmann-equation">The Boltzmann equation</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-saha-equation">The Saha equation</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-physical-interpretation-of-the-harvard-sequence">A physical interpretation of the Harvard sequence</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#stellar-temperatures-re-visited">Stellar temperatures re-visited</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#luminosity-classes">Luminosity classes</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#abundances-from-line-strengths">Abundances from line strengths</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#stellar-populations">Stellar populations</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Dr Steven Parsons
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

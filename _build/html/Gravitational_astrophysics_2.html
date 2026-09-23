@@ -1,0 +1,799 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Lecture 17: Gravitational astrophysics 2 &#8212; MPS138 Autumn semester course notes</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css?v=be8a1c11" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'Gravitational_astrophysics_2';</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Lecture 18: Measuring masses 1" href="Measuring_masses_1.html" />
+    <link rel="prev" title="Lecture 16: Gravitational astrophysics 1" href="Gravitational_astrophysics_1.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="Welcome.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo.png" class="logo__image only-light" alt="MPS138 Autumn semester course notes - Home"/>
+    <script>document.write(`<img src="_static/logo.png" class="logo__image only-dark" alt="MPS138 Autumn semester course notes - Home"/>`);</script>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="Welcome.html">
+                    Welcome to MPS 138
+                </a>
+            </li>
+        </ul>
+        <ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="Introduction.html">Lecture 1: Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Astronomical_distances.html">Lecture 2: Astronomical distances</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_brightness_of_stars.html">Lecture 3: The brightness of stars</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Magnitudes.html">Lecture 4: Magnitudes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_1.html">Lecture 5: Problems class 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_continuum_radiation_1.html">Lecture 6: Thermal continuum radiation 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_continuum_radiation_2.html">Lecture 7: Thermal continuum radiation 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_properties_of_matter.html">Lecture 8: Thermal properties of matter</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_2.html">Lecture 9: Problems class 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Astronomical_spectroscopy.html">Lecture 10: Astronomical spectroscopy</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_Bohr_model_of_the_atom.html">Lecture 11: The Bohr model of the atom</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Line_strengths.html">Lecture 12: Line strengths</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_3.html">Lecture 13: Problems class 3</a></li>
+<li class="toctree-l1"><a class="reference internal" href="HR_diagrams.html">Lecture 14: HR diagrams</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_motion_of_celestial_bodies.html">Lecture 15: The motion of celestial bodies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Gravitational_astrophysics_1.html">Lecture 16: Gravitational astrophysics 1</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Lecture 17: Gravitational astrophysics 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Measuring_masses_1.html">Lecture 18: Measuring masses 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Measuring_masses_2.html">Lecture 19: Measuring masses 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_4.html">Lecture 20: Problems class 4</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Stellar_properties_and_lifetimes.html">Lecture 21: Stellar properties and lifetimes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Putting_it_all_together.html">Lecture 22: Putting it all together</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book/issues/new?title=Issue%20on%20page%20%2FGravitational_astrophysics_2.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/Gravitational_astrophysics_2.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Lecture 17: Gravitational astrophysics 2</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#keplers-3rd-law-revisited">Kepler’s 3rd law revisited</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#gravitational-potential-energy">Gravitational potential energy</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#escape-velocity">Escape velocity</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#newtons-shell-theorem">Newton’s shell theorem</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#newtons-shell-theorem-1">Newton’s shell theorem #1</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#newtons-shell-theorem-2">Newton’s shell theorem #2</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="lecture-17-gravitational-astrophysics-2">
+<h1>Lecture 17: Gravitational astrophysics 2<a class="headerlink" href="#lecture-17-gravitational-astrophysics-2" title="Link to this heading">#</a></h1>
+<p>Last time we looked at Kepler’s three laws of planetary motion and derived them from Newtonian gravity. However, we focused entirely on the orbits of planets around the Sun. While this was useful in a historical context (they were derived for this purpose), it is better to consider the general case of any two objects in orbit around one another, since this will allow us to study far more astronomical systems.</p>
+<p>Going forward, we are also going to restrict ourselves to circular orbits. This will make the mathematics much simpler, but know that much of what we discuss is relevant for any orbit, just with extra complications for those with large eccentricities.</p>
+<p>Moreover, there are several other useful results that we can derive from Newton’s law of gravity, which we will need throughout this module and it makes sense to cover these results in this lecture. So it might seem like we are jumping around a bit, but it will all make sense by the end of the module!</p>
+<section id="keplers-3rd-law-revisited">
+<h2>Kepler’s 3rd law revisited<a class="headerlink" href="#keplers-3rd-law-revisited" title="Link to this heading">#</a></h2>
+<figure class="align-center" id="figcirc">
+<img alt="Diagram of a binary system" src="_images/circ_orbs.png" />
+</figure>
+<p>Last time we assumed that the planets orbit the Sun and the position of the Sun is fixed. In reality, both the planet and the Sun orbit around the centre of mass of the system. Since the Sun is much more massive than a planet, the centre of mass is very close to the centre of the Sun, so it doesn’t move much. However, if we have two stars in orbit around each other, then the centre of mass can be significantly offset from either star, as illustrated in figure <a class="reference internal" href="#figcirc">1</a>.</p>
+<p>We can actually derive a more general form of Kepler’s third law by equating force and mass times acceleration. Let’s consider the system shown in figure <a class="reference internal" href="#figcirc">1</a>, which consists of two objects (<span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>) in orbit around the centre of mass. The acceleration of an object in a circular orbit is <span class="math notranslate nohighlight">\(v^2/r\)</span>, so equating force and mass times acceleration for object <span class="math notranslate nohighlight">\(A\)</span></p>
+<div class="math notranslate nohighlight">
+\[
+\frac{G M_A M_B}{a^2} = \frac{v_A^2}{r_A} M_A,
+\]</div>
+<p>and similar for object <span class="math notranslate nohighlight">\(B\)</span></p>
+<div class="math notranslate nohighlight">
+\[
+\frac{G M_A M_B}{a^2} = \frac{v_B^2}{r_B} M_B.
+\]</div>
+<p>Adding these two together, we find</p>
+<div class="math notranslate nohighlight">
+\[
+\frac{G (M_A + M_B}{a^2} = \frac{v_A^2}{r_A} + \frac{v_B^2}{r_B}.
+\]</div>
+<p>Now, we use one of the neat mathematical tricks that crop up throughout gravitational astrophysics. The distance round a circular orbit of radius <span class="math notranslate nohighlight">\(r\)</span> is <span class="math notranslate nohighlight">\(2 \pi r\)</span>, and the time taken to go round the orbit is <span class="math notranslate nohighlight">\(P\)</span>. Therefore, we can write</p>
+<div class="math notranslate nohighlight">
+\[
+v = \frac{2 \pi r}{P}
+\]</div>
+<p>and substitute this into our equation above to get</p>
+<div class="math notranslate nohighlight">
+\[
+\frac{G (M_A + M_B}{a^2} = \frac{4 \pi^2 r_A}{P^2} + \frac{4 \pi^2 r_B}{P^2} = \frac{4 \pi^2}{P^2} (r_A + r_B) = \frac{4 \pi^2 a}{P^2}.
+\]</div>
+<p>Re-arranging, we find</p>
+<div class="math notranslate nohighlight">
+\[
+P^2 = \frac{4 \pi^2 a^3}{G (M_A + M_B)},
+\]</div>
+<p>which simplifies to the equation we got last time if we assume that one of the objects is much more massive than the other, <span class="math notranslate nohighlight">\(M_A \gg M_B\)</span> (i.e. <span class="math notranslate nohighlight">\(M_A + M_B \approx M_A\)</span>). This equation will come up many times throughout the module, so it’s worth trying to remember it.</p>
+<blockquote>
+<div><p><strong>Question 1</strong>: A star of mass <span class="math notranslate nohighlight">\(1.5\,M_\odot\)</span> is in a 5.0 day orbit around a black hole. The star and black hole are separated by 0.1 AU. What is the mass of the black hole?</p>
+<p><span class="math notranslate nohighlight">\(M_A = 1.5\,M_\odot = 2.98 \times 10^{30}\)</span> kg</p>
+<p><span class="math notranslate nohighlight">\(P = 5.0\,\mathrm{d} = 4.32 \times 10^5\)</span> s</p>
+<p><span class="math notranslate nohighlight">\(a = 0.1\,\mathrm{au} = 1.50 \times 10^{10}\)</span> m</p>
+<div class="math notranslate nohighlight">
+\[P^2 = \frac{4 \pi^2 a^3}{G (M_A + M_B)} \rightarrow M_A + M_B = \frac{4 \pi^2 a^3}{G P^2} = \frac{4 \times 3.14^2 \times (1.50 \times 10^{10})^3}{(6.67 \times 10^{-11}) \times (4.32 \times 10^5)^2}\]</div>
+<div class="math notranslate nohighlight">
+\[M_A + M_B = 1.07 \times 10^{31} \rightarrow M_B = 1.07 \times 10^{31} - 2.98 \times 10^{30} = 7.72 \times 10^{30}\,\mathrm{kg} = 3.9\,M_\odot\]</div>
+<p><strong>Question 2</strong>: Pluto has a mass of <span class="math notranslate nohighlight">\(1.3 \times 10^{22}\)</span> kg and its largest moon Charon has a mass of <span class="math notranslate nohighlight">\(1.6 \times 10^{21}\)</span> kg. Charon orbits Pluto every 6.4 days.</p>
+<ol class="arabic simple">
+<li><p>What is the separation between Pluto and Charon.</p></li>
+</ol>
+<p><span class="math notranslate nohighlight">\(M_A + M_B = 1.3 \times 10^{22} + 1.6 \times 10^{21} = 1.46 \times 10^{22}\)</span> kg</p>
+<p><span class="math notranslate nohighlight">\(P = 6.4\,\mathrm{d} = 5.53 \times 10^5\)</span> s</p>
+<div class="math notranslate nohighlight">
+\[a^3 = \frac{G(M_A + M_B)P^2}{4 \pi^2} = \frac{(6.67 \times 10^{-11}) \times (1.46 \times 10^{22}) \times (5.53 \times 10^5)^2}{4 \times 3.14^2} \]</div>
+<div class="math notranslate nohighlight">
+\[a^3 = 7.54 \times 10^{21} \rightarrow a = 1.96 \times 10^7\,\mathrm{m} = 19,600\,\mathrm{km}\]</div>
+<ol class="arabic simple" start="2">
+<li><p>Pluto has a radius of 1,190 km. Is the centre of mass of the Pluto-Charon system inside or outside Pluto?</p></li>
+</ol>
+<p>From definition of centre of mass: <span class="math notranslate nohighlight">\(M_A r_A = M_B r_B\)</span>, and <span class="math notranslate nohighlight">\(a = r_A + r_B\)</span> so</p>
+<div class="math notranslate nohighlight">
+\[a = r_A + r_B = r_A \left( 1 + \frac{M_A}{M_B} \right)\]</div>
+<div class="math notranslate nohighlight">
+\[19,600\,\mathrm{km} = r_A \left( 1 + \frac{1.3 \times 10^{22}}{1.6 \times 10^{21}} \right) \rightarrow r_A = 2,150\,\mathrm{km}\]</div>
+<p><span class="math notranslate nohighlight">\(r_A\)</span> is the distance from the centre of Pluto to the centre of mass and is larger than the radius of Pluto (<span class="math notranslate nohighlight">\(1,190\)</span> km), so the centre of mass is outside of Pluto.</p>
+</div></blockquote>
+</section>
+<section id="gravitational-potential-energy">
+<h2>Gravitational potential energy<a class="headerlink" href="#gravitational-potential-energy" title="Link to this heading">#</a></h2>
+<p>We’re now going to quickly cover a number of other topics related to gravity, which will be useful later on in the module. We’ll start by calculating the gravitational potential energy of an object in orbit. We can do this in a similar way to how we calculated the potential energy of the electron in the Bohr atom, but using Newtonian gravity rather than the electrostatic force.</p>
+<p>Recall that potential energy is just the total amount of work done moving an object from infinity to an orbit of <span class="math notranslate nohighlight">\(r\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[
+P.E = - \int_\infty^r F dr
+\]</div>
+<p>Remembering that the force will be negative because it points inwards:</p>
+<div class="math notranslate nohighlight">
+\[
+P.E. = - \int_\infty^r \left( \frac{-G M_1 M_2}{r^2} \right) dr = G M_1 M_2 \int_\infty^r \frac{1}{r^2} dr
+\]</div>
+<p>Integrating this gives:</p>
+<div class="math notranslate nohighlight">
+\[
+P.E = G M_1 M_2 \left[ -\frac{1}{r} \right]_\infty^r = -\frac{G M_1 M_2}{r}
+\]</div>
+<p>So this tells us the total amount of energy we would need to add in order to completely separate the two objects. It is negative because we need to add energy in order to separate them.</p>
+<section id="escape-velocity">
+<h3>Escape velocity<a class="headerlink" href="#escape-velocity" title="Link to this heading">#</a></h3>
+<p>The gravitational potential energy tells us how much energy is required for an object to escape the gravitational field of another. Therefore, if the kinetic energy of the object is larger than this then it will escape the gravitational potential of the other:</p>
+<div class="math notranslate nohighlight">
+\[
+\frac{1}{2} M_2 v^2 &gt; \frac{G M_1 M_2}{r}
+\]</div>
+<p>Which we can rewrite to get the escape velocity:</p>
+<div class="math notranslate nohighlight">
+\[
+v_\mathrm{esc} &gt; \sqrt{\frac{2 G M_1}{r}},
+\]</div>
+<p>where <span class="math notranslate nohighlight">\(M_1\)</span> is the mass of the object that we are trying to escape from and <span class="math notranslate nohighlight">\(r\)</span> is how far we are from the centre of it (the radius of the object if we are standing on its surface). This equation shows us that the escape velocity increases with mass and decreases with radius. So very massive and very small objects will have the largest escape velocities.</p>
+<blockquote>
+<div><p><strong>Question</strong>: The near Earth asteroid 2022 OB<span class="math notranslate nohighlight">\(_5\)</span> has been proposed as a target for asteroid mining, since it is rich in rare Earth metals. It has a diameter of just 10 m, a density of 3000 kg m<span class="math notranslate nohighlight">\(^{-3}\)</span> and a rotational period of 1.54 minutes.</p>
+<ol class="arabic simple">
+<li><p>Assuming that 2022 OB<span class="math notranslate nohighlight">\(_5\)</span> is spherical and has a uniform density, what is its total mass?</p></li>
+</ol>
+<p>Volume of a sphere:</p>
+<div class="math notranslate nohighlight">
+\[V = \frac{4}{3} \pi R^3 = \frac{4}{3} \pi 5^3 = 523.6\,\mathrm{m}^3\]</div>
+<div class="math notranslate nohighlight">
+\[M = \rho \times V = 3000 \times 523.6 = 1.57 \times 10^6\,\mathrm{kg}\]</div>
+<ol class="arabic simple" start="2">
+<li><p>What is the escape velocity of 2022 OB<span class="math notranslate nohighlight">\(_5\)</span>?</p></li>
+</ol>
+<div class="math notranslate nohighlight">
+\[v_\mathrm{esc} = \sqrt{\frac{2 G M}{R}} = \sqrt{\frac{2 \times (6.67 \times 10^{-11}) \times (1.57 \times 10^6)}{5}} = 0.006\,\mathrm{m}\,\mathrm{s}^{-1}\]</div>
+<ol class="arabic simple" start="3">
+<li><p>What is the velocity at the surface of 2022 OB<span class="math notranslate nohighlight">\(_5\)</span>?</p></li>
+</ol>
+<p><span class="math notranslate nohighlight">\(P_\mathrm{rot} = 1.54\,\mathrm{min} = 92.4\)</span> s</p>
+<div class="math notranslate nohighlight">
+\[v_\mathrm{surf} = \frac{2 \pi R}{P} = \frac{2 \times 3.14 \times 5}{92.4} = 0.340\,\mathrm{m}\,\mathrm{s}^{-1}\]</div>
+<ol class="arabic simple" start="4">
+<li><p>Explain why this makes 2022 OB<span class="math notranslate nohighlight">\(_5\)</span> a bad target to mine</p></li>
+</ol>
+<div class="math notranslate nohighlight">
+\[\frac{v_\mathrm{surf}}{v_\mathrm{esc}} = 52.5\]</div>
+<p>Objects on the surface are moving <span class="math notranslate nohighlight">\(&gt;\)</span>50 times the escape velocity. Anything not tied down will fly off the surface into space!</p>
+</div></blockquote>
+</section>
+</section>
+<section id="newtons-shell-theorem">
+<h2>Newton’s shell theorem<a class="headerlink" href="#newtons-shell-theorem" title="Link to this heading">#</a></h2>
+<p>The last bit of gravitational astrophysics that we need to cover is known as the shell theorem. Isaac Newton’s shell theorem states that:</p>
+<ol class="arabic simple">
+<li><p>A body inside a spherical shell of matter experiences no net gravitational force from that shell</p></li>
+<li><p>The gravitational force on a body that lies outside a closed spherical shell of matter is the same as it would be if all the shell’s matter were concentrated into a point at it’s centre</p></li>
+</ol>
+<p>While it may not seem obvious how this is useful, we will use this theorem next semester to prove the existence of dark matter! So while we won’t be using it much right now, trust that this will be useful soon.</p>
+<section id="newtons-shell-theorem-1">
+<h3>Newton’s shell theorem #1<a class="headerlink" href="#newtons-shell-theorem-1" title="Link to this heading">#</a></h3>
+<ol class="arabic simple">
+<li><p><strong>A body inside a spherical shell of matter experiences no net gravitational force from that shell</strong></p></li>
+</ol>
+<figure class="align-center" id="figshell1">
+<img alt="Diagram of a point inside a shell" src="_images/Shell1.png" />
+</figure>
+<p>This turns out to be OK to derive. We imagine the shell to be thin, with a density of <span class="math notranslate nohighlight">\(\rho\)</span> kg per unit surface area. We pick a point, <span class="math notranslate nohighlight">\(P\)</span> inside the shell and draw two cones of the same (small) solid angle, <span class="math notranslate nohighlight">\(d\Omega\)</span> radiating out from the point <span class="math notranslate nohighlight">\(P\)</span>, so that they includes two small areas of the shell on opposite sides: these two areas will exert gravitational attraction on a mass at <span class="math notranslate nohighlight">\(P\)</span> in opposite directions. We will show that these forces exactly cancel out. The situation is shown in figure <a class="reference internal" href="#figshell1">2</a>.</p>
+<p>Take a look at figure <a class="reference internal" href="#figshell2">3</a> below. For a triangle on the left we know that if the angle is very small then we can use the small angle approximation to calculate the length of the opposite side is:</p>
+<div class="math notranslate nohighlight">
+\[
+\tan \left( \frac{d \theta}{2} \right) \approx \frac{d \theta}{2} = \frac{dA}{2r} \rightarrow dA = r d \theta
+\]</div>
+<p>We can use a similar argument for the 3D cone on the right hand side of figure <a class="reference internal" href="#figshell2">3</a>. In this case we are calculating the area of the base given a small solid angle. The maths doesn’t really add anything to our understanding here (although it is fairly straightforward and a nice exercise), so I will just state the answer:</p>
+<div class="math notranslate nohighlight">
+\[
+dA = r^2 d \Omega
+\]</div>
+<p>Note that this is actually the area of a spherical cap on the base of the cone, rather than a flat surface like the drawing shows, but this is exactly what we want for our shell theorem</p>
+<figure class="align-center" id="figshell2">
+<img alt="Comparison between a triangle and a cone" src="_images/Shell2.png" />
+</figure>
+<p>Now we know the areas of the two regions, the masses will be:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}\begin{eqnarray}
+d M_1 &amp;=&amp; \rho dA_1 = \rho r_1^2 d \Omega \\
+d M_2 &amp;=&amp; \rho dA_2 = \rho r_2^2 d \Omega
+\end{eqnarray}\end{split}\]</div>
+<p>If we place a test mass, <span class="math notranslate nohighlight">\(m\)</span> at the position <span class="math notranslate nohighlight">\(P\)</span>, then the gravitational force from these two regions of the shell will be:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}\begin{eqnarray}
+dF_1 &amp;=&amp; \frac{G m dM_1}{r_1^2} = \frac{G m \rho r_1^2 d \Omega}{r_1^2} = G m \rho d\Omega \\
+dF_2 &amp;=&amp; \frac{G m dM_2}{r_2^2} = \frac{G m \rho r_2^2 d \Omega}{r_2^2} = G m \rho d\Omega
+\end{eqnarray}\end{split}\]</div>
+<p>The forces are equal, but in opposite directions, so they cancel out! In fact, we can choose any point inside the shell and any direction for the cones, they will always cancel out. Therefore the net force on any particle inside this shell will be 0, as if the shell isn’t there at all! What if the shell is not thin? In this case we can consider it as an infinite number of thin shells nested inside each other. The force from each shell is zero, so the net force from all the surrounding shell is still zero. This result will be tremendously important when we look at measuring mass in galaxies.</p>
+</section>
+<section id="newtons-shell-theorem-2">
+<h3>Newton’s shell theorem #2<a class="headerlink" href="#newtons-shell-theorem-2" title="Link to this heading">#</a></h3>
+<ol class="arabic simple" start="2">
+<li><p><strong>The gravitational force on a body that lies outside a closed spherical shell of matter is the same as it would be if all the shell’s matter were concentrated into a point at it’s centre</strong></p></li>
+</ol>
+<p>We’ve already assumed that this theorem is true, when we derived Kepler’s 3rd law; we implicitly assumed we could treat the stars as point masses, even though they are spheres of finite size. There is a beautiful and elegant proof of this theorem, which can be written in about three lines, using a different way of writing the law of gravity known as Gauss’s theorem. Unfortunately the maths used is more advanced than you have learned to date. By contrast, Newton’s derivation took him several pages to write and years to figure out! Therefore we will take this theorem to be true without proof; the curious will find complete derivations using <a href="https://galileo.phys.virginia.edu/classes/152.mf1i.spring02/GravField.htm" target="_blank">Newton’s method</a> or the <a href="https://en.wikipedia.org/wiki/Shell_theorem" target="_blank">Shell theorem</a>. Gauss’s theorem is really quite beautiful mathematics, and allows you to easily work out the gravity from complex objects.</p>
+<blockquote>
+<div><p><strong>Question</strong>: A Dyson sphere is a theoretical megastructure that an advanced alien civilization might build around a star to completely capture all the energy emitted by the star. It is a shell that surrounds the star</p>
+<p>Assume that the star has a mass of <span class="math notranslate nohighlight">\(1.0 M_\odot\)</span>, the Dyson sphere has a mass of <span class="math notranslate nohighlight">\(5.0 M_\mathrm{Jup}\)</span> and a radius of 1.0 AU. Two research stations orbit the star, station A orbits inside the sphere at 0.9 AU, while station B orbits outside the sphere at 1.1 AU.</p>
+<ol class="arabic simple">
+<li><p>Using the shell theorem and Newton’s laws, explain why such a structure is intrinsically unstable (hint: what happens if the star drifts from the centre?)</p></li>
+</ol>
+<p>By Newton’s shell theorem the net gravitational force of the shell inside the sphere is zero everywhere, so the shell does not exert any force on the star. Likewise, Newton’s law means that the star does not exert any force on the sphere. This means that there is no restoring force to push the star back to the centre, it will slowly drift and eventually collide with the sphere.</p>
+<ol class="arabic simple" start="2">
+<li><p>Calculate the orbital periods of the two stations. You can assume the masses of the stations are negligible</p></li>
+</ol>
+<p><span class="math notranslate nohighlight">\(M_* = 1.0\,M_\odot = 1.99 \times 10^{30}\)</span> kg</p>
+<p><span class="math notranslate nohighlight">\(M_D = 5.0\,M_\mathrm{Jup} = 5 \times (1.90 \times 10^{27}) = 9.50 \times 10^{27}\)</span> kg</p>
+<p>Station A: <span class="math notranslate nohighlight">\(a = 0.9\,\mathrm{au} = 1.35 \times 10^{11}\)</span> m. It is inside the sphere, so we can ignore it. Can also assume <span class="math notranslate nohighlight">\(m_\mathrm{station} \ll M_*\)</span> so:</p>
+<div class="math notranslate nohighlight">
+\[P_A^2 = \frac{4 \pi^2 a^3}{G M_*} = \frac{4 \times 3.14^2 \times (1.35 \times 10^{11})^3}{(6.67 \times 10^{-11}) \times (1.99 \times 10^{30})} = 7.26 \times 10^{14}\]</div>
+<div class="math notranslate nohighlight">
+\[P_A = \sqrt{7.26 \times 10^{14}} = 2.7 \times 10^7\,\mathrm{s} = 0.85\,\mathrm{years}\]</div>
+<p>Station B: <span class="math notranslate nohighlight">\(a = 1.1\,\mathrm{au} = 1.65 \times 10^{11}\)</span> m. It is outside the sphere, so we need to include both the star and sphere <span class="math notranslate nohighlight">\(M_T = M_* + M_D = 1.99 \times 10^{30} + 9.50 \times 10^{27} = 2.00 \times 10^{30}\)</span> kg</p>
+<div class="math notranslate nohighlight">
+\[P_B^2 = \frac{4 \pi^2 a^3}{G M_T} = \frac{4 \times 3.14^2 \times (1.65 \times 10^{11})^3}{(6.67 \times 10^{-11}) \times (2.00 \times 10^{30})} = 1.32 \times 10^{15}\]</div>
+<div class="math notranslate nohighlight">
+\[P_B = \sqrt{1.32 \times 10^{15}} = 3.6 \times 10^7\,\mathrm{s} = 1.15\,\mathrm{years}\]</div>
+</div></blockquote>
+</section>
+</section>
+<section id="summary">
+<h2>Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p>Objects orbit around the centre of mass of the system. For two objects with similar masses Kepler’s third law is:</p></li>
+</ul>
+<div class="math notranslate nohighlight">
+\[
+P^2 = \frac{4 \pi^2 a^3}{G (M_A + M_B)}
+\]</div>
+<p>If one object is significantly more massive than the other (<span class="math notranslate nohighlight">\(M_A \gg M_B\)</span>) then this simplifies to Kepler’s original equation</p>
+<ul class="simple">
+<li><p>The gravitational potential energy of an object in orbit is:</p></li>
+</ul>
+<div class="math notranslate nohighlight">
+\[
+P.E = -\frac{G M_1 M_2}{r}
+\]</div>
+<ul class="simple">
+<li><p>This leads to the concept of escape velocity, which is how fast something needs to move in order to escape the gravitational field of another object:</p></li>
+</ul>
+<div class="math notranslate nohighlight">
+\[
+v_\mathrm{esc} &gt; \sqrt{\frac{2 G M}{r}}
+\]</div>
+<ul class="simple">
+<li><p>Newton’s shell theorem states that:</p>
+<ul>
+<li><p>A body inside a spherical shell of matter experiences no net gravitational force from that shell</p></li>
+<li><p>The gravitational force on a body that lies outside a closed spherical shell of matter is the same as it would be if all the shell’s matter were concentrated into a point at it’s centre</p></li>
+</ul>
+</li>
+</ul>
+<p>The first point means that we can ignore any material uniformly distributed exterior to an orbit. The second point means that we can assume that any material interior to an orbit is a point mass when calculating the gravitational forces</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="Gravitational_astrophysics_1.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Lecture 16: Gravitational astrophysics 1</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="Measuring_masses_1.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Lecture 18: Measuring masses 1</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#keplers-3rd-law-revisited">Kepler’s 3rd law revisited</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#gravitational-potential-energy">Gravitational potential energy</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#escape-velocity">Escape velocity</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#newtons-shell-theorem">Newton’s shell theorem</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#newtons-shell-theorem-1">Newton’s shell theorem #1</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#newtons-shell-theorem-2">Newton’s shell theorem #2</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Dr Steven Parsons
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

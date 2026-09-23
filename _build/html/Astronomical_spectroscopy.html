@@ -1,0 +1,652 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Lecture 10: Astronomical spectroscopy &#8212; MPS138 Autumn semester course notes</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css?v=be8a1c11" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'Astronomical_spectroscopy';</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Lecture 11: The Bohr model of the atom" href="The_Bohr_model_of_the_atom.html" />
+    <link rel="prev" title="Lecture 9: Problems class 2" href="Problems_2.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="Welcome.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo.png" class="logo__image only-light" alt="MPS138 Autumn semester course notes - Home"/>
+    <script>document.write(`<img src="_static/logo.png" class="logo__image only-dark" alt="MPS138 Autumn semester course notes - Home"/>`);</script>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="Welcome.html">
+                    Welcome to MPS 138
+                </a>
+            </li>
+        </ul>
+        <ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="Introduction.html">Lecture 1: Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Astronomical_distances.html">Lecture 2: Astronomical distances</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_brightness_of_stars.html">Lecture 3: The brightness of stars</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Magnitudes.html">Lecture 4: Magnitudes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_1.html">Lecture 5: Problems class 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_continuum_radiation_1.html">Lecture 6: Thermal continuum radiation 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_continuum_radiation_2.html">Lecture 7: Thermal continuum radiation 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_properties_of_matter.html">Lecture 8: Thermal properties of matter</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_2.html">Lecture 9: Problems class 2</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Lecture 10: Astronomical spectroscopy</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_Bohr_model_of_the_atom.html">Lecture 11: The Bohr model of the atom</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Line_strengths.html">Lecture 12: Line strengths</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_3.html">Lecture 13: Problems class 3</a></li>
+<li class="toctree-l1"><a class="reference internal" href="HR_diagrams.html">Lecture 14: HR diagrams</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_motion_of_celestial_bodies.html">Lecture 15: The motion of celestial bodies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Gravitational_astrophysics_1.html">Lecture 16: Gravitational astrophysics 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Gravitational_astrophysics_2.html">Lecture 17: Gravitational astrophysics 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Measuring_masses_1.html">Lecture 18: Measuring masses 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Measuring_masses_2.html">Lecture 19: Measuring masses 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_4.html">Lecture 20: Problems class 4</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Stellar_properties_and_lifetimes.html">Lecture 21: Stellar properties and lifetimes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Putting_it_all_together.html">Lecture 22: Putting it all together</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book/issues/new?title=Issue%20on%20page%20%2FAstronomical_spectroscopy.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/Astronomical_spectroscopy.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Lecture 10: Astronomical spectroscopy</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#isaac-newton-and-the-nature-of-light">Isaac Newton and the nature of light</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#wollaston-and-the-dark-bands-in-sunlight">Wollaston and the dark bands in sunlight</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#joseph-von-fraunhofer-a-forest-of-lines">Joseph von Fraunhofer - a forest of lines</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#kirchhoff-bunsen-the-origin-of-the-lines">Kirchhoff &amp; Bunsen - the origin of the lines</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#william-and-margaret-higgins-star-stuff">William and Margaret Higgins - star stuff</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#spectral-classification-of-stars-secchi">Spectral classification of stars: Secchi</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-harvard-spectral-classification-sequence">The Harvard spectral classification sequence</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="lecture-10-astronomical-spectroscopy">
+<h1>Lecture 10: Astronomical spectroscopy<a class="headerlink" href="#lecture-10-astronomical-spectroscopy" title="Link to this heading">#</a></h1>
+<p>In the past few lectures we have focused on the thermal emission of astronomical objects and how we can use this radiation to measure the properties stars. However, as we’ve already hinted at a few times, the real spectra of stars is a lot more complex than just a black body.</p>
+<p>To get a better understanding of what the real spectra of stars look like (and why) we are going to summarise the historical development of (astronomical) spectroscopy. A continuing theme will be the development of new technology that allowed multiple scientific breakthroughs.</p>
+<p>Note that the exam can contain non-mathematical questions (such as the topic of this lecture), so being able to recall this information and explain it in your own words is important. As we progress with the module the material will start to become more descriptive, so it’s worth practising answering non-mathematical questions. This becomes even more common in astronomy modules in future years. For an example of the type of exam question you could be asked on this topic (and how to answer it) see the Week 5 example question.</p>
+<section id="isaac-newton-and-the-nature-of-light">
+<h2>Isaac Newton and the nature of light<a class="headerlink" href="#isaac-newton-and-the-nature-of-light" title="Link to this heading">#</a></h2>
+<figure class="align-center" id="fignewton">
+<img alt="Sketch of Isaac Newton's prism experiment" src="_images/Newton_prism.jpg" />
+</figure>
+<p>Spectroscopy is measuring monochromatic flux as a function of wavelength. So we need something to split light up by its wavelength. <strong>Prisms</strong> had been known to split sunlight into different colours since ancient times. However, it was believed that white light had no colour and the prism itself caused the light to have colour. Newton showed that this wasn’t true with a very clever experimental setup (see figure  <a class="reference internal" href="#fignewton">1</a>).</p>
+<p>In 1672, Newton shone window light through a prism and showed that the white light split into many colours. Then, he isolated the red light from this beam and passed this through a second prism. The red light remained unchanged. This proved that white light was made up of coloured light, and the prism merely split the white light up into it’s constituent colours. The prism was to remain the spectroscopic tool of choice for nearly 200 years.</p>
+</section>
+<section id="wollaston-and-the-dark-bands-in-sunlight">
+<h2>Wollaston and the dark bands in sunlight<a class="headerlink" href="#wollaston-and-the-dark-bands-in-sunlight" title="Link to this heading">#</a></h2>
+<p>Newton showed that sunlight was composed of many colours, but still believed that it was a perfectly continuous spectrum. By the 19th century the quality of prisms had improved, allowing the light to be dispersed more.</p>
+<p>William Wollaston was a chemist principally, but he was also very interested in optics. He invented the first camera lens, and also the Wollaston prism, used for measuring the polarisation of light. In 1802 his higher quality equipment enabled him to see for the first time that sunlight was not continuous, but broken up by dark bands that he called “gaps” in the colours of the Sun. At the time he believed these represented the boundaries between primary colours, rather than being a physical phenomenon.</p>
+</section>
+<section id="joseph-von-fraunhofer-a-forest-of-lines">
+<h2>Joseph von Fraunhofer - a forest of lines<a class="headerlink" href="#joseph-von-fraunhofer-a-forest-of-lines" title="Link to this heading">#</a></h2>
+<p>Fraunhofer was a Bavarian, orphaned at the age of 11, when he went to work as an apprentice to a glassmaker. At the age of 14, Fraunhofer was involved in an accident when the workshop he was in collapsed. In a bizarre twist of fate, he was rescued by the Bavarian prince, Maximilian IV Joseph, who took an interest in Fraunhofer’s life, providing him with access to books, time to do research and glassmaking materials.</p>
+<p>Fraunhofer became probably the best maker of optics in the world. He discovered the dark bands in the Sun’s spectrum, independently of Wollaston, in 1814. In total, he found 574 dark lines, which are named after him; the Fraunhofer lines:</p>
+<figure class="align-center" id="figflines">
+<img alt="Solar spectrum with Fraunhofer lines indicated" src="_images/Fraunhofer_lines.png" />
+</figure>
+<p>Astronomers still use some of these names to this day.</p>
+<p>Fraunhofer’s optics allowed him to see that the Fraunhofer lines were not “gaps” in the solar spectrum, as Wollaston thought, but were instead absorption lines; discrete wavelengths at which the Sun was fainter, but at which it still emitted light. Fraunhofer also took spectra of other stars and noticed that they too showed dark lines, but in different arrangements - thus founding the field of <strong>stellar spectroscopy</strong>. However, Fraunhofer was not really interested in these lines from a scientific point of view. Instead, he was looking for a way to calibrate his <strong>spectroscope</strong>, the precursor to the modern spectrograph. An example of a spectroscope is shown in figure  <a class="reference internal" href="#figkbspec">3</a>; light from the object of study comes down a scope and is focussed on a prism, which disperses the light. Another scope then views the light which emerges from the prism; by moving this scope’s position you detect light of different wavelengths. Fraunhofer was using the Sun’s dark lines as fixed wavelength references, so he could calibrate the relationship between the spectroscope’s position and wavelength. He, nor anyone else at the time, had any understanding of where the dark lines came from.</p>
+</section>
+<section id="kirchhoff-bunsen-the-origin-of-the-lines">
+<h2>Kirchhoff &amp; Bunsen - the origin of the lines<a class="headerlink" href="#kirchhoff-bunsen-the-origin-of-the-lines" title="Link to this heading">#</a></h2>
+<figure class="align-center" id="figkbspec">
+<img alt="Sketch of the spectroscope used by Kirchhoff and Bunsen" src="_images/KB-Spectroscope.jpg" />
+</figure>
+<p>A major breakthrough in the understanding of astronomical spectra came with the work of Kirchhoff and Bunsen, between 1859 and 1861. Using a spectroscope of a type designed by Fraunhofer (figure <a class="reference internal" href="#figkbspec">3</a>),they examined the spectra of the flames produced by burning various elements. What they observed was that each element produced numerous bright emission lines, and that the wavelengths of these lines were characteristic of each individual element, and could be used as a “fingerprint” for that element. Kirchhof and Bunsen also produced, by experiment, a series of rules for the type of spectrum observed from various types of light sources (figure  <a class="reference internal" href="#figkbrules">4</a>). They found that hot, dense gasses (or solids) produced continuous a spectrum (the Planck function that we’ve discussed previously). Hot gasses which were of low density produced a series of emission lines, characteristic to the composition of the gas. Also, they found that when a hot solid or dense gas was observed through a cooler, less dense gas the spectrum observed was a continuous spectrum, but with a series of absorption lines superimposed. The absorption lines were characteristic of the cool gas, and thus presumably produced by it.</p>
+<figure class="align-center" id="figkbrules">
+<img alt="Illustration of the Kirchhoff-Bunsen rules" src="_images/KBrules.png" />
+</figure>
+<p>Kirchhoff and Bunsen’s work allowed an understanding of the origin of the Fraunhofer lines in the Sun’s spectrum. They showed that the Fraunhofer lines could be identified with lines emitted by known elements (Hydrogen, Calcium, Sodium, etc). The absorption line nature of the solar spectrum implied that we were observing the light from the hot, inner regions of the Sun, after it passed through the cooler surface layers.</p>
+<blockquote>
+<div><p><strong>Question</strong>: The spectrum of the Ring Nebula is shown below. Using the Kirchhoff-Bunsen rules describe the conditions under which this light was emitted</p>
+<figure class="align-center" id="figrneb">
+<img alt="Spectrum of the ring nebula" src="_images/PN_spec.jpg" />
+</figure>
+<p>Spectrum only shows emission lines, with no continuum. Therefore this must have been emitted by a hot, low density gas, composed of at least Hydrogen, Helium and Oxygen:</p>
+<figure class="align-center" id="figring">
+<img alt="Image of the Ring Nebula" src="_images/ring-nebula.jpg" />
+</figure>
+</div></blockquote>
+</section>
+<section id="william-and-margaret-higgins-star-stuff">
+<h2>William and Margaret Higgins - star stuff<a class="headerlink" href="#william-and-margaret-higgins-star-stuff" title="Link to this heading">#</a></h2>
+<p>With the work of Kirchhoff and Bunsen, finally there was a framework for understanding astronomical spectroscopy. In the 1860s, British astronomers William and Margaret Higgins in particular took Kirchhoff and Bunsen’s results and put them to great use. Combining large telescopes with early precursors of the modern astronomical spectrograph they obtained many spectra of nearby stars and used the absorption lines in their spectra to work out their composition. In a result that startled many at the time, it turned out that stars were made out of the same material as the Sun, and by extension, from the common elements found on the Earth.</p>
+<p>In his paper with Miller in 1864, William Huggins wrote “It is remarkable that the elements most widely diffused through the host of stars are some of those most closely connected with the living organisms of our globe, including hydrogen, sodium, magnesium and iron…”</p>
+<p>William and Margaret Higgins also took some steps towards the understanding of <strong>Nebulae</strong>. These faint, diffuse, smudges of light were hotly debated at the time. Some claimed they were clouds of brightly glowing gas whilst others argued that they were distant collections of many stars. By taking spectra of the brightest nebulae they showed that they possessed emission line spectra. They used the same logic that we just used for the Ring Nebula and proved that the brightest nebulae were clouds of hot, sparse gas. Later on, many of the fainter nebulae were shown to have absorption line spectra. It was the work of Hubble and Leavitt in the 1920’s which showed that these nebulae, now called <strong>galaxies</strong> were very distant collections of stars, like our own Milky Way.</p>
+</section>
+<section id="spectral-classification-of-stars-secchi">
+<h2>Spectral classification of stars: Secchi<a class="headerlink" href="#spectral-classification-of-stars-secchi" title="Link to this heading">#</a></h2>
+<figure class="align-center" id="figsecci">
+<img alt="Illustration of the Secchi classification scheme" src="_images/secchi.jpg" />
+</figure>
+<p>Many people were by now acquiring large collections of stellar spectra. It wasn’t long before they noticed patterns emerge, and started to place stars into groups defined by their spectral appearance. This act of <strong>spectral classification</strong> was not motivated by an understanding of why stars shared similar properties, but instead was a purely empirical exercise, somewhat akin to the classifying of animals into species within Biology. Nevertheless, the eventual spectral sequence of stars would prove to be hugely important within astrophysics, and understanding the spectral sequence will form the next part of the module.</p>
+<p>The first spectral classification scheme was devised by a Jesuit priest, Father Angelo Secchi, in 1866. He had acquired of the order of a thousand stellar spectra, and divided them into 4 main classes, based upon the types of absorption lines which appeared in their spectra. Secchi’s sequence is shown in figure <a class="reference internal" href="#figsecci">5</a>. The basic idea of Secchi’s sequence; classifying stars by their absorption lines, remains with us today (no need to remember the finer details of this scheme). However, the development of the modern stellar spectral classification scheme required the analysis of a very large number of stellar spectra. In turn, this relied on two developments in astrophysics; one technological, and one social.</p>
+</section>
+<section id="the-harvard-spectral-classification-sequence">
+<h2>The Harvard spectral classification sequence<a class="headerlink" href="#the-harvard-spectral-classification-sequence" title="Link to this heading">#</a></h2>
+<figure class="align-center" id="figpicker">
+<img alt="Photo of the Harvard astronomy group" src="_images/Pickerings_Harem.jpg" />
+</figure>
+<p>The Harvard astronomer Edward Pickering was amongst the first to use <strong>objective prism spectroscopy</strong> to collect large numbers of stellar spectra. Objective prism spectroscopy uses a large prism to disperse the light from all the stars in the field of view of a telescope. Using the large photographic plates which were newly available, all of these spectra could be recorded in a single image. However, such a large amount of data was being produced, that Pickering and his colleagues could not keep up with it’s analysis. A perhaps apocryphal tale suggests that Pickering, exasperated with the rate of progress provided by his postdoctoral assistants, claimed that even his housemaid could be more productive. Whether or not this is true, Pickering certainly hired his housemaid, Williamina Fleming, and a sizeable staff of other women astronomers. Pickering’s staff was hardworking, dedicated, talented and (most importantly) cheap to employ. Because they were female, they were employed at very low wages, allowing Pickering to process a large amount of data, for very little money.</p>
+<p>The large number of women on Pickering’s staff (figure <a class="reference internal" href="#figpicker">6</a>) created a stir at the time, and the Harvard group acquired several nicknames, from the slightly insulting “Harvard Computers”, to the downright patronising “Pickering’s Harem”. Despite this, the contribution of the Harvard group to astronomy was considerable. As well as the modern spectral classification scheme, we’ll see next semester that one of the group (Henrietta Leavitt) also contributed to measuring astrophysical distances far beyond what is possible with the parallax method. The Harvard group was also the beginning of large-scale contribution to astronomy by women.</p>
+<p>By processing many thousands of stellar spectra between 1886 and 1922, the Harvard group assembled a classification scheme which persists to this day (albeit with some slight alterations from the original one). The scheme is based upon the strengths of absorption lines in the stellar spectrum, and the requirement is that the absorption line strengths must vary smoothly and continuously along the spectral sequence. The Harvard scheme divides stars into seven spectral classes, each denoted by an upper case letter. The letters are <strong>OBAFGKM</strong>, and they can be remembered, in order, using the (terrible) mnemonic “<strong>O</strong>h, <strong>B</strong>e <strong>A</strong> <strong>F</strong>ine <strong>G</strong>irl/Guy, <strong>K</strong>iss <strong>M</strong>e”.</p>
+<p>Each class is subdivided further by a number 0-9 depending on how close it is to the next class (e.g. a F0 star is almost an A star, while a F9 star is almost a G star). In this scheme <strong>the Sun has a classification of G2</strong>. Vega is classified as A0.</p>
+<figure class="align-center" id="figspseq">
+<img alt="The relative line strengths as a function of spectral type" src="_images/sequence_trends.jpg" />
+</figure>
+<p>The details of how line strengths vary across the Harvard spectral classification sequence is shown in figure <a class="reference internal" href="#figspseq">7</a>. By measuring the relative line strengths in the spectrum of any star it is a simple matter to assign it to a spectral class in the Harvard sequence. Note that in astronomy roman numerals are used to indicate the ionisation state. I is neutral, II means that one electron has been lost, III means 2 electrons lost etc. So for example, He II = He<span class="math notranslate nohighlight">\(^+\)</span> (helium with one lost electron) and Si III = Si<span class="math notranslate nohighlight">\(^{2+}\)</span> (silicon with 2 missing electrons).</p>
+<p>It is worth remembering that, at the time, the spectral classification work was taxonomical. Although stars could be placed on a sequence on the basis of their line strengths, the physical meaning of this, and what properties of the star changed along the Harvard sequence, were unknown. This is because the classical physics of the time was completely unable to explain the reason why elements produced characteristic absorption and emission lines. If we wish to understand this, and by doing so understand what the Harvard spectral sequence actually represents, we must turn to the beginnings of quantum theory, which was being developed at the turn of the 20th century and will be the focus of the next couple of lectures.</p>
+</section>
+<section id="summary">
+<h2>Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p>A plot of monochromatic flux as a function of wavelength is a spectrum. Spectroscopy is the method used to obtain the spectrum of astronomical objects</p></li>
+<li><p>The history of spectroscopy has been driven by technological advances that allowed scientific breakthroughs</p></li>
+<li><p>Isaac Newton was the first to show that white light (sun/starlight) is composed of many colours (different wavelengths of light) from his prism experiment</p></li>
+<li><p>William Wollaston showed that sunlight is not a perfect continuum of light, but contains dark bands at specific wavelengths</p></li>
+<li><p>Joseph von Fraunhofer showed that these dark bands were not gaps in the spectrum, but wavelengths where the Sun is genuinely fainter. The Fraunhofer lines are named after him</p></li>
+<li><p>Gustav Kirchhoff and Robert Bunsen showed that flames produce bright emission lines, unique to their elemental composition</p></li>
+<li><p>They also created the <strong>Kirchhoff-Bunsen rules</strong>:</p>
+<ul>
+<li><p>A hot, dense object emits a continuous (black body) spectrum</p></li>
+<li><p>A hot, low density gas will emit emission lines at wavelengths given by its composition</p></li>
+<li><p>When continuum light is shone through a cool, low density gas the resulting spectrum will have absorption lines at the wavelengths given by the composition of the gas</p></li>
+</ul>
+</li>
+<li><p>Light emerges from the interior of the Sun as a black body spectrum, it then passes through the cooler, low density photosphere, creating absorption lines. If observed from the ground, the Earth’s atmosphere will add extra absorption lines to the spectrum</p></li>
+<li><p>William and Margaret Higgins used these rule to measure the composition of many stars, discovering that they are all similar and made from common elements found on Earth</p></li>
+<li><p>Angelo Secchi was the first person to try and classify stars based on their spectrum. He based his scheme on which absorption lines were visible in the spectrum</p></li>
+<li><p>The Harvard classification scheme expanded this work and used the relative strengths of absorption lines to classify stars.</p></li>
+<li><p>The original scheme was updated based on an improved understanding of the physics creating these lines, to the present day stellar spectral classification scheme: <strong>OBAFGKM</strong></p></li>
+<li><p>Each class is subdivided by a number between 0-9, with the number depending on how close they are to the adjacent classes (e.g. K0 close to G type, K9 close to M type)</p></li>
+<li><p>The Sun has a Harvard classification of G2</p></li>
+</ul>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="Problems_2.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Lecture 9: Problems class 2</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="The_Bohr_model_of_the_atom.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Lecture 11: The Bohr model of the atom</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#isaac-newton-and-the-nature-of-light">Isaac Newton and the nature of light</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#wollaston-and-the-dark-bands-in-sunlight">Wollaston and the dark bands in sunlight</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#joseph-von-fraunhofer-a-forest-of-lines">Joseph von Fraunhofer - a forest of lines</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#kirchhoff-bunsen-the-origin-of-the-lines">Kirchhoff &amp; Bunsen - the origin of the lines</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#william-and-margaret-higgins-star-stuff">William and Margaret Higgins - star stuff</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#spectral-classification-of-stars-secchi">Spectral classification of stars: Secchi</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-harvard-spectral-classification-sequence">The Harvard spectral classification sequence</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Dr Steven Parsons
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

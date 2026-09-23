@@ -1,0 +1,680 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Lecture 1: Introduction &#8212; MPS138 Autumn semester course notes</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css?v=be8a1c11" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'Introduction';</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Lecture 2: Astronomical distances" href="Astronomical_distances.html" />
+    <link rel="prev" title="Welcome to MPS 138" href="Welcome.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="Welcome.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo.png" class="logo__image only-light" alt="MPS138 Autumn semester course notes - Home"/>
+    <script>document.write(`<img src="_static/logo.png" class="logo__image only-dark" alt="MPS138 Autumn semester course notes - Home"/>`);</script>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="Welcome.html">
+                    Welcome to MPS 138
+                </a>
+            </li>
+        </ul>
+        <ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Lecture 1: Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Astronomical_distances.html">Lecture 2: Astronomical distances</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_brightness_of_stars.html">Lecture 3: The brightness of stars</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Magnitudes.html">Lecture 4: Magnitudes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_1.html">Lecture 5: Problems class 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_continuum_radiation_1.html">Lecture 6: Thermal continuum radiation 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_continuum_radiation_2.html">Lecture 7: Thermal continuum radiation 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_properties_of_matter.html">Lecture 8: Thermal properties of matter</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_2.html">Lecture 9: Problems class 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Astronomical_spectroscopy.html">Lecture 10: Astronomical spectroscopy</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_Bohr_model_of_the_atom.html">Lecture 11: The Bohr model of the atom</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Line_strengths.html">Lecture 12: Line strengths</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_3.html">Lecture 13: Problems class 3</a></li>
+<li class="toctree-l1"><a class="reference internal" href="HR_diagrams.html">Lecture 14: HR diagrams</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_motion_of_celestial_bodies.html">Lecture 15: The motion of celestial bodies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Gravitational_astrophysics_1.html">Lecture 16: Gravitational astrophysics 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Gravitational_astrophysics_2.html">Lecture 17: Gravitational astrophysics 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Measuring_masses_1.html">Lecture 18: Measuring masses 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Measuring_masses_2.html">Lecture 19: Measuring masses 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_4.html">Lecture 20: Problems class 4</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Stellar_properties_and_lifetimes.html">Lecture 21: Stellar properties and lifetimes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Putting_it_all_together.html">Lecture 22: Putting it all together</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book/issues/new?title=Issue%20on%20page%20%2FIntroduction.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/Introduction.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Lecture 1: Introduction</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#about-the-course">About the course</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#assessment">Assessment</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#bonus-material">Bonus material</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#astronomy-astrophysics">Astronomy/astrophysics</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#units-and-scale">Units and scale</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#light">Light</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-wave-nature-of-light">The wave nature of light</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-particle-nature-of-light">The particle nature of light</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-wave-particle-nature-of-light">The wave-particle nature of light</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-electro-magnetic-spectrum">The electro-magnetic spectrum</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="lecture-1-introduction">
+<h1>Lecture 1: Introduction<a class="headerlink" href="#lecture-1-introduction" title="Link to this heading">#</a></h1>
+<p>The first half of this lecture is an introduction to the course and includes important information about how the course will run and be assessed. The second half of the lecture is a recap of some very basic concepts that most people should already be familiar with.</p>
+<section id="about-the-course">
+<h2>About the course<a class="headerlink" href="#about-the-course" title="Link to this heading">#</a></h2>
+<p>This module will provide you with an understanding of important physical concepts and techniques involved in astrophysics, with an emphasis on how fundamental results can be derived from observations. You’ll apply basic physical principles to astrophysical problems, exploring topics such as planetary systems, the properties and evolution of stars and galaxies, as well as the origins and fate of the Universe.</p>
+<p>More formal learning objective are:</p>
+<ol class="arabic simple">
+<li><p>Apply basic principles of electromagnetic radiation, thermal continuum radiation and kinetic theory to astrophysical problems.</p></li>
+<li><p>Explain quantitatively energy levels in atoms and ions and qualitatively how these relate to the spectra of astrophysical sources.</p></li>
+<li><p>Apply the basic principles of Newtonian gravity to determine masses of various astronomical systems from simple observations.</p></li>
+<li><p>Explain the structure of the Milky Way and the evolution and fate of stars.</p></li>
+<li><p>Explain observational evidence supporting our current understanding of the origin and evolution of the universe.</p></li>
+</ol>
+<p>This course will cover all the key areas of modern astronomy and astrophysics, going from the basics and assumes no prior astrophysics knowledge. We’ll use plenty of the maths/physics that you learned during your A-levels and that you are covering in your other modules, but otherwise we will go over everything from the basics. There are likely to be some topics that some of you may have already come across, but the key is to get everyone up to the same level by the end of the module and there will definitely be new material for everyone at some point! Astro students will return to all of these topics multiple times throughout their degree. For everyone else this module should give you a good foundation in astrophysics and there are plenty of links to non-astro material throughout the course.</p>
+<p>Textbooks are an excellent source of extra information and explanation. There is no requirement to use a textbook in this module, but they can help if you are struggling with a concept. See the Blackboard site for suggestions, but any recent astronomy textbook or university website should be a good source. I particularly recommend ‘An Introduction to Modern Astrophysics’ by Carroll &amp; Ostlie. However, do note that this (and most) textbooks will go up to a much more advanced level than this module. But if you are an astronomer you will do everything at a much higher level later anyway. The web is a great resource but be careful because the web does contain some incorrect information (even wikipedia!). AI tools can be useful for summarising text for you or pointing you in the right direction when you get stuck, but they are a poor way to learn new concepts.</p>
+<section id="assessment">
+<h3>Assessment<a class="headerlink" href="#assessment" title="Link to this heading">#</a></h3>
+<p>This course is assessed via:</p>
+<ol class="arabic simple">
+<li><p>A 1.5 hour exam in January, covering the content from semester 1 (40% of your final grade).</p></li>
+<li><p>A 1.5 hour exam in May, covering the content from semester 2 (40% of your final grade).</p></li>
+<li><p>4 homeworks (2 in semester 1, 2 in semester 2). Each homework is worth 5% of your final grade</p></li>
+</ol>
+</section>
+<section id="bonus-material">
+<h3>Bonus material<a class="headerlink" href="#bonus-material" title="Link to this heading">#</a></h3>
+<p>At the end of some lectures I will present some additional content beyond the course material. These slides are designed to give you a little extra information or context for the slides in the lecture as well as highlighting some of the science done here at the University of Sheffield.</p>
+<p>However, I would never ask an exam question about anything on these extra material slides and I don’t expect you to know this material. I will also <strong>not</strong> cover this extra material in these notes.</p>
+</section>
+</section>
+<section id="astronomy-astrophysics">
+<h2>Astronomy/astrophysics<a class="headerlink" href="#astronomy-astrophysics" title="Link to this heading">#</a></h2>
+<p>Astronomy and astrophysics are the science of the formation and evolution of the Universe and its contents. This covers everything from small asteroids in our solar system up the the entire Universe and everything in between.</p>
+<p>Astronomy is a rather unusual branch of science because we cannot perform experiments, but instead rely on passive observations mainly through electromagnetic radiation obtained through telescopes. Worse still, because most astronomical processes occur on timescales of millions or even billions of years, we only see a single snapshot in time. Fortunately, the Universe is very big! So we can see one snapshot in the life time of a star in one part of the Universe and see a different snapshot of a similar star elsewhere. Our job is then to understand how these snapshots fit together to tell the larger story of the evolution of the Universe.</p>
+<p>There is remarkably little that we can actually directly measure for a star. It is essentially its position, brightness and colour (or spectrum, i.e. how its brightness changes with wavelength). We can also measure how all these quantities change with time. Amazingly, from just this small amount of data we can determine a huge amount of information about stars, from their fundamental parameters (e.g. mass, radius) to their evolution and final fates.</p>
+<section id="units-and-scale">
+<h3>Units and scale<a class="headerlink" href="#units-and-scale" title="Link to this heading">#</a></h3>
+<p>Units and scales in astrophysics are truly ‘astronomical’, generally having values far larger than anything we are used to here on Earth. As such, while SI units are still used in most equations they are not usually sensible units to use when talking about astronomy. This is because we typically need numbers to have values between a few and a few hundred to easily compare them in our head. So, for example, it is much easier to say that one star is 8 parsecs away and another is 45 parsecs away rather than saying one is <span class="math notranslate nohighlight">\(2.5 \times 10^{17}\)</span> m and the other <span class="math notranslate nohighlight">\(1.4 \times 10^{18}\)</span> m away.</p>
+<p>You will often see number written in shorthand powers of 10 (e.g. km for 1000 m, Gyr for <span class="math notranslate nohighlight">\(10^9\)</span> years etc.). As a reminder the shorthand for powers of 10 are:</p>
+<ul class="simple">
+<li><p>n (nano) <span class="math notranslate nohighlight">\(= 10^{-9}\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\mu\)</span> (micro) <span class="math notranslate nohighlight">\(= 10^{-6}\)</span></p></li>
+<li><p>m (milli) <span class="math notranslate nohighlight">\(= 10^{-3}\)</span></p></li>
+<li><p>k (kilo) <span class="math notranslate nohighlight">\(= 10^{3}\)</span></p></li>
+<li><p>M (mega) <span class="math notranslate nohighlight">\(= 10^{6}\)</span> (million)</p></li>
+<li><p>G (giga) <span class="math notranslate nohighlight">\(= 10^{9}\)</span> (billion)</p></li>
+</ul>
+<p>This also means that we often work in log space in astrophysics. We are used to thinking in linear space in our every day life (i.e. this thing is about twice the size of that thing etc.), but it’s a good idea to get used to thinking of things in log space (i.e. this thing is an order of magnitude larger than that thing etc.). This will make some of the concepts easier to follow and give you an idea if the answers your giving on an exam are likely to be right!</p>
+</section>
+</section>
+<section id="light">
+<h2>Light<a class="headerlink" href="#light" title="Link to this heading">#</a></h2>
+<p>As previously mentioned, we cannot perform experiments in astronomy and so rely on observations to guide our understanding. Almost all of these observations use light (electromagnetic radiation) as the main tool (although neutrino and gravitational wave observations are also possible and we will cover these later).</p>
+<p>We detect light from distant objects and can determine the temperature, density, composition, kinematics etc. of the body that emitted that light. If the light passes through any intervening material (e.g. gas and dust) it can tell us about the properties of that material as well. So an understanding of how light behaves and is emitted, absorbed, scattered etc. is essential for astronomy and we will spend much of this semester on this topic</p>
+<p>As in most areas of physics, in astrophysics it is best to think of light as both:</p>
+<ul class="simple">
+<li><p>a <strong>wave</strong> with a particular frequency/wavelength</p></li>
+<li><p>a <strong>particle</strong> - a photon - with a particular energy</p></li>
+</ul>
+<section id="the-wave-nature-of-light">
+<h3>The wave nature of light<a class="headerlink" href="#the-wave-nature-of-light" title="Link to this heading">#</a></h3>
+<figure class="align-center" id="fig-1">
+<img alt="An illustration of the double-slit experiment" src="_images/double_slit_schematic.png" />
+</figure>
+<p>It is easy to demonstrate that light behaves like a wave. The famous Young’s slit experiment is an elegant demonstration (see figure <a class="reference internal" href="#fig-1">1</a>). In this experiment, a thin plate with two parallel slits are illuminated by a single light source, and the light passing through the slits strikes a screen behind them. When we look on the screen, we see a diffraction pattern, made up of a series of bright and dark fringes. The diffraction pattern is easily understood if we think of light as a wave propagating through some medium, like water waves on a lake. In our experiment, each slit acts as a source of light waves; a wavefront of light spreads out from each slit. The two wavefronts of light hit the screen, and the brightness of light at that point depends on how the wavefronts interfere. If the light waves are in <strong>phase</strong> (if the peaks of both waves line up), then we get a bright region. If the two waves are out of phase (the peak of one wave corresponds to a trough in the other), the light waves cancel out, and we see a dark region (see the right-hand side of figure  <a class="reference internal" href="#fig-1">1</a>).</p>
+<p>Like any wave, its speed of propagation is given by the wave equation:</p>
+<div class="math notranslate nohighlight">
+\[
+c = \nu \lambda
+\]</div>
+<p>Where <span class="math notranslate nohighlight">\(c\)</span> is the speed of light (<span class="math notranslate nohighlight">\(3 \times 10^8\)</span> m s<span class="math notranslate nohighlight">\(^{-1}\)</span>), <span class="math notranslate nohighlight">\(\nu\)</span> is the frequency and <span class="math notranslate nohighlight">\(\lambda\)</span> is the wavelength.</p>
+</section>
+<section id="the-particle-nature-of-light">
+<h3>The particle nature of light<a class="headerlink" href="#the-particle-nature-of-light" title="Link to this heading">#</a></h3>
+<figure class="align-center" id="fig-2">
+<img alt="An illustration of the photoelectric effect" src="_images/Photoelectric_effect.png" />
+</figure>
+<p>Whilst it is easy to demonstrate that light behaves like a wave, it is also possible (though nowhere near as easy!) to demonstrate that light behaves like a particle. When a metal plate is illuminated with blue or ultraviolet light, electrons absorb the energy from the light, and can escape from the metal. This phenomenon is known as the photoelectric effect. If light is a wave, we might think that the energy of the escaping electrons would increase as the <strong>intensity</strong> of light increased, but the frequency of that light wouldn’t matter. In fact, the energy of the released electrons increases in proportion to the frequency of the light, and below a certain frequency, <strong>no</strong> electrons are emitted from the metal at all (see figure <a class="reference internal" href="#fig-2">2</a>). It is extremely difficult to explain this result by thinking about light as a wave.</p>
+<p>The photoelectric effect’s dependence upon frequency was <strong>predicted</strong> by Einstein, in 1905, based upon a model of light as particles of light, called photons. He suggested that each photon has an energy (<span class="math notranslate nohighlight">\(E\)</span>) which is proportional to its frequency,</p>
+<div class="math notranslate nohighlight">
+\[
+E = h \nu
+\]</div>
+<p>where <span class="math notranslate nohighlight">\(h\)</span> is Planck’s constant (<span class="math notranslate nohighlight">\(6.6 \times 10^{-34}\)</span> J s). An electron requires a certain amount of energy to free it from the metal. If we call this amount of energy <span class="math notranslate nohighlight">\(W\)</span> (known as the work function) then the energy of the freed electron should be given by <span class="math notranslate nohighlight">\(E = h \nu - W\)</span>. Thus, the energy of the emerging electron is proportional to the frequency of the incident light, just as we see in the photoelectric effect. What happens if the frequency of the light is reduced, so that the energy carried by the photons is less than <span class="math notranslate nohighlight">\(W\)</span>? In this case, no single photon has enough energy to liberate an electron, and so no electrons can escape the metal. These were the predictions made by Einstein for the behaviour of the photoelectric effect. Einstein’s predictions of the frequency dependence of the photoelectric effect, based upon the photon model, were confirmed in painstaking experiments by Millikan in 1913-1914. Although Millikan didn’t believe in the particle nature of light at the time, his experiments earned him the Nobel prize, and gave tremendous support to the picture of light as discrete particles of light.</p>
+<p>The photoelectric effect tells us that each photon has an energy given by <span class="math notranslate nohighlight">\(E = h \nu\)</span>. Photons also have a momentum, given by <span class="math notranslate nohighlight">\(p = E / c = h \nu / c\)</span>, although to understand why requires us to study Einstein’s theory of special relativity, which is beyond this module.</p>
+</section>
+<section id="the-wave-particle-nature-of-light">
+<h3>The wave-particle nature of light<a class="headerlink" href="#the-wave-particle-nature-of-light" title="Link to this heading">#</a></h3>
+<p>So we have some experiments which show that light behaves as a wave, and other which show quite clearly that light behaves as a particle. In fact, there are even experiments that show that light can behave as both a particle and a wave at the same time! We are going to go back to the Young’s slit experiment described earlier, but perform an experiment in which we reduce the intensity of the light so much that only one photon illuminates the plate with the slits at any one time. Now, let us put a special camera in place of the screen, that can detect each photon as it arrives at the screen. What we find is astonishing. The light is clearly behaving like photons, because we see each one hit the screen individually. The location of each photon as it hits the screen is seemingly random; one photon arrives at a given location and a moment later another photon arrives somewhere else. Over time, however, as we watch the photons arrive one-by-one, we find more photons are hitting the screen where the bright regions of the original diffraction pattern were! How can this be? The diffraction pattern was made by the interference of waves of light. The photons are going through the slit one-by-one and so cannot be interfering with each other. What is going on is that the photons are interfering with themselves; behaving as a particle and a wave at the same time. Thus, whilst light sometimes behaves as a wave, and sometimes as a particle, in reality it is neither. The true nature of light is much stranger, and is given by quantum mechanics, which you will study later in the Physics course. In the remainder of this module, we will choose to describe light as either a particle or a wave, depending on which suits us most!</p>
+</section>
+<section id="the-electro-magnetic-spectrum">
+<h3>The electro-magnetic spectrum<a class="headerlink" href="#the-electro-magnetic-spectrum" title="Link to this heading">#</a></h3>
+<figure class="align-center" id="fig-3">
+<img alt="An illustration of the wave-like nature of light" src="_images/emwaves.jpg" />
+</figure>
+<p>If light is a wave, what is it a wave <strong>in</strong>? The answer is that light is an electro-magnetic wave. Modern theory describes light as electric and magnetic fields which oscillate in phase, perpendicular to the velocity of propagation, but in planes oriented at 90 degrees to each other. Confused? Have a look at figure <a class="reference internal" href="#fig-3">3</a>.</p>
+<p>Light of different frequencies is referred to by different names; visible light is only a tiny portion of the electro-magnetic spectrum, which is shown in figure <a class="reference internal" href="#fig-4">4</a>. In astronomy one of the most useful techniques available to us is to exploit the full electro-magnetic spectrum. Because light is described both by the wave equation (<span class="math notranslate nohighlight">\(c= \nu \lambda\)</span>) and by <span class="math notranslate nohighlight">\(E= h \nu\)</span>, we can describe a position on the electro-magnetic spectrum by wavelength, frequency, or energy. Visible light (frequencies around <span class="math notranslate nohighlight">\(10^{15}\)</span> Hz) tells us much about the thermal emission from stars and galaxies, but infrared and microwave radiation (wavelengths from 1 micron to 1 cm) can show us the location of very cool stars and dust, whilst high-energy radiation (<span class="math notranslate nohighlight">\(\gamma\)</span>-rays, X-rays and UV emission) tells us about the most energetic processes in the Universe.</p>
+<figure class="align-center" id="fig-4">
+<img alt="The electromagnetic spectrum" src="_images/EM_spectrum.png" />
+</figure>
+</section>
+</section>
+<section id="summary">
+<h2>Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p>There are a huge range of scales in astronomy, meaning that we frequently work in log space. This also means that astronomy has many unique (non-SI) units</p></li>
+<li><p>Almost everything we know about astronomical objects is determined by the light that they emit. Understanding how the properties of astronomical objects changes that light is what astronomers do!</p></li>
+<li><p>Light can be described as both a wave and particle. In this module we will frequently switch between these two scenarios depending on the situation</p></li>
+<li><p>The wave equation is <span class="math notranslate nohighlight">\(c= \nu \lambda\)</span></p></li>
+<li><p>The energy of a photon is given by <span class="math notranslate nohighlight">\(E = h \nu = h c / \lambda\)</span></p></li>
+</ul>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="Welcome.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Welcome to MPS 138</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="Astronomical_distances.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Lecture 2: Astronomical distances</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#about-the-course">About the course</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#assessment">Assessment</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#bonus-material">Bonus material</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#astronomy-astrophysics">Astronomy/astrophysics</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#units-and-scale">Units and scale</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#light">Light</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-wave-nature-of-light">The wave nature of light</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-particle-nature-of-light">The particle nature of light</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-wave-particle-nature-of-light">The wave-particle nature of light</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-electro-magnetic-spectrum">The electro-magnetic spectrum</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Dr Steven Parsons
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

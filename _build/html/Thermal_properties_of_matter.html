@@ -1,0 +1,829 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Lecture 8: Thermal properties of matter &#8212; MPS138 Autumn semester course notes</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css?v=be8a1c11" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'Thermal_properties_of_matter';</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Lecture 9: Problems class 2" href="Problems_2.html" />
+    <link rel="prev" title="Lecture 7: Thermal continuum radiation 2" href="Thermal_continuum_radiation_2.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="Welcome.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo.png" class="logo__image only-light" alt="MPS138 Autumn semester course notes - Home"/>
+    <script>document.write(`<img src="_static/logo.png" class="logo__image only-dark" alt="MPS138 Autumn semester course notes - Home"/>`);</script>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="Welcome.html">
+                    Welcome to MPS 138
+                </a>
+            </li>
+        </ul>
+        <ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="Introduction.html">Lecture 1: Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Astronomical_distances.html">Lecture 2: Astronomical distances</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_brightness_of_stars.html">Lecture 3: The brightness of stars</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Magnitudes.html">Lecture 4: Magnitudes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_1.html">Lecture 5: Problems class 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_continuum_radiation_1.html">Lecture 6: Thermal continuum radiation 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_continuum_radiation_2.html">Lecture 7: Thermal continuum radiation 2</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Lecture 8: Thermal properties of matter</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_2.html">Lecture 9: Problems class 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Astronomical_spectroscopy.html">Lecture 10: Astronomical spectroscopy</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_Bohr_model_of_the_atom.html">Lecture 11: The Bohr model of the atom</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Line_strengths.html">Lecture 12: Line strengths</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_3.html">Lecture 13: Problems class 3</a></li>
+<li class="toctree-l1"><a class="reference internal" href="HR_diagrams.html">Lecture 14: HR diagrams</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_motion_of_celestial_bodies.html">Lecture 15: The motion of celestial bodies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Gravitational_astrophysics_1.html">Lecture 16: Gravitational astrophysics 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Gravitational_astrophysics_2.html">Lecture 17: Gravitational astrophysics 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Measuring_masses_1.html">Lecture 18: Measuring masses 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Measuring_masses_2.html">Lecture 19: Measuring masses 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_4.html">Lecture 20: Problems class 4</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Stellar_properties_and_lifetimes.html">Lecture 21: Stellar properties and lifetimes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Putting_it_all_together.html">Lecture 22: Putting it all together</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book/issues/new?title=Issue%20on%20page%20%2FThermal_properties_of_matter.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/Thermal_properties_of_matter.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Lecture 8: Thermal properties of matter</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#statistical-physics">Statistical physics</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#maxwell-boltzmann-distribution">Maxwell-Boltzmann distribution</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#properties-of-the-maxwell-boltzmann-distribution">Properties of the Maxwell-Boltzmann distribution</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#mean-energy">Mean energy</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#equipartition">Equipartition</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pressure">Pressure</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#gas-pressure">Gas pressure</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#radiation-pressure">Radiation pressure</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="lecture-8-thermal-properties-of-matter">
+<h1>Lecture 8: Thermal properties of matter<a class="headerlink" href="#lecture-8-thermal-properties-of-matter" title="Link to this heading">#</a></h1>
+<p>So far we’ve been focusing on the properties of radiation. We’ve seen that for an object where the radiation is in thermal equilibrium with the matter (a so-called black body), the spectrum of the radiation is given by the Planck curve, and we’ve looked at a few important properties of the Planck curve that allow us to obtain estimates of the temperature of stars.</p>
+<p>In today’s lecture we will look at some of the properties of matter. In particular, we’re going to continue to study our idealised object in which thermal equilibrium between the matter and radiation is maintained. Combining this assumption with statistical physics will allow us to derive some important physical laws</p>
+<section id="statistical-physics">
+<h2>Statistical physics<a class="headerlink" href="#statistical-physics" title="Link to this heading">#</a></h2>
+<p>We’re going to keep assuming that the matter and radiation are in thermal equilibrium. This has two key consequences:</p>
+<ul class="simple">
+<li><p>The radiation field and matter have a well defined temperature and, since they are in thermal equilibrium with each other, <strong>the same temperature describes the matter and radiation field</strong></p></li>
+<li><p>Since the matter is in thermal equilibrium, <strong>its properties are described by the laws of statistical physics</strong></p></li>
+</ul>
+<p>Statistical physics is a way of studying large systems, comprised of many particles. For example, in a lecture theatre there are roughly <span class="math notranslate nohighlight">\(10^{27}\)</span> gas particles! It is not practically possible to measure the properties of a single particle (let alone all of them), but statistical physics gives us a way of determining the overall properties of the gas and the probability of particles having particular properties</p>
+<p>Note that most of the maths for statistical physics is still beyond us at this point (you’ll have to wait until your 3rd year to cover this stuff properly), so there are some things you’ll just have to trust me on!</p>
+<p>The idea behind statistical physics is although we cannot predict a single particle’s energy, or speed, what we can do is calculate the <strong>probability</strong> that it will have a given energy or speed. One of the most important results in statistical physics is that the probability of a particle having an energy, <span class="math notranslate nohighlight">\(E\)</span> depends upon the energy and temperature, like so</p>
+<div class="math notranslate nohighlight">
+\[
+P(E) \propto e^{-E/kT}.
+\]</div>
+<p>This is known as the <strong>Boltzmann distribution</strong>. The behaviour it predicts makes intuitive sense. The probability that a particle has energy, <span class="math notranslate nohighlight">\(E\)</span> depends on the energy and the temperature. At a given temperature, a particle is not likely to have energies much higher than <span class="math notranslate nohighlight">\(kT\)</span>. Also, as the temperature increases, it becomes more likely that particles will have higher energies.</p>
+<p>Again, deriving this equation is beyond us at the moment, but everything we will discuss today follows directly on from this result.</p>
+<section id="maxwell-boltzmann-distribution">
+<h3>Maxwell-Boltzmann distribution<a class="headerlink" href="#maxwell-boltzmann-distribution" title="Link to this heading">#</a></h3>
+<p>The Boltzmann distribution is hugely important and is widely used across many areas of physics. In our case, it is particularly useful for describing the behaviour of particles inside a star. While it’s useful to talk about energy (and we’ll return to this when we talk about atoms), it is more useful to talk about the <strong>velocity</strong> of particles within stars, since this will also tell us about the pressure and density of the interiors of stars and allow us to create models of their structure.</p>
+<p>To do this we need to go from the Boltzmann distribution (which tells us the probability of finding particles with a particular energy) to the Maxwell-Boltzmann distribution (which tell us how many particles have a particular speed). The details of the derivation involve some difficult maths, so I’m just going to cover the important steps (that I would expect you to know) below.</p>
+<p>Since the gas in in thermal equilibrium, the Boltzmann distribution states that the probability that a gas particle has energy <span class="math notranslate nohighlight">\(E\)</span> is proportional to <span class="math notranslate nohighlight">\(e^{-E/kT}\)</span>. But for a gas particle with speed <span class="math notranslate nohighlight">\(v\)</span> and mass <span class="math notranslate nohighlight">\(m\)</span>, the energy is just the kinetic energy - <span class="math notranslate nohighlight">\(E= \frac{1}{2} m v^2\)</span>. So the probability that a particle has a speed <span class="math notranslate nohighlight">\(v\)</span>, is given by</p>
+<div class="math notranslate nohighlight">
+\[
+P(v) \propto e^{-\frac{mv^2}{2kT}}.
+\]</div>
+<p>Like when we talked about flux, no particle will have exactly a speed of <span class="math notranslate nohighlight">\(v\)</span>, so really we want to know how many particles will have a speed between <span class="math notranslate nohighlight">\(v\)</span> and <span class="math notranslate nohighlight">\(v+dv\)</span>. Note here that we are specifically talking about <strong>speed</strong> rather than velocity. We don’t care which direction a particle is moving in, only the total speed. Since a particle can move in any direction <span class="math notranslate nohighlight">\(v\)</span> effectively traces out the surface of a sphere around the particle, where <span class="math notranslate nohighlight">\(v^2 = v_x^2 + v_y^2 + v_z^2\)</span>, i.e. a sphere with a radius of <span class="math notranslate nohighlight">\(v\)</span>.</p>
+<p>If <span class="math notranslate nohighlight">\(v\)</span> maps out the surface of a sphere, then the region between <span class="math notranslate nohighlight">\(v\)</span> and <span class="math notranslate nohighlight">\(v+dv\)</span> will form a spherical shell, with a thickness of <span class="math notranslate nohighlight">\(dv\)</span>:</p>
+<figure class="align-center" id="figshell">
+<img alt="Diagram of a thin shell of points with the same velocity" src="_images/box2.png" />
+</figure>
+<p>The volume of the shell shown in figure <a class="reference internal" href="#figshell">1</a> is just the surface area, <span class="math notranslate nohighlight">\(4 \pi v^2\)</span> multiplied by the thickness, <span class="math notranslate nohighlight">\(dv\)</span></p>
+<div class="math notranslate nohighlight">
+\[
+\text{Volume of shell} = 4 \pi v^2 dv
+\]</div>
+<p>So if the probability of a particle having a speed of <span class="math notranslate nohighlight">\(v\)</span> is just <span class="math notranslate nohighlight">\(P(v)\)</span>, then to calculate the probability of a particle having a speed between <span class="math notranslate nohighlight">\(v\)</span> and <span class="math notranslate nohighlight">\(v+dv\)</span> we just multiply this probability by the volume of the shell:</p>
+<div class="math notranslate nohighlight">
+\[
+P(v) dv \propto 4 \pi v^2 e^{-\frac{mv^2}{2kT}} dv
+\]</div>
+<p>We can convert from probabilities to number of particles by simply multiplying by the total number of particles, <span class="math notranslate nohighlight">\(n\)</span>. So the <strong>number of particles</strong> with a speed between <span class="math notranslate nohighlight">\(v\)</span> and <span class="math notranslate nohighlight">\(v+dv\)</span> is</p>
+<div class="math notranslate nohighlight">
+\[
+n(v) dv \propto 4 \pi n v^2 e^{-\frac{mv^2}{2kT}} dv
+\]</div>
+<p>Let’s get rid of the proportionality:</p>
+<div class="math notranslate nohighlight">
+\[
+n(v) dv =  4 \pi C n v^2 e^{-\frac{mv^2}{2kT}} dv
+\]</div>
+<p>where <span class="math notranslate nohighlight">\(C\)</span> is our constant of proportionality. We can calculate <span class="math notranslate nohighlight">\(C\)</span> by realising that if we integrate this equation over all speeds, the answer must equal the total number of particles:</p>
+<div class="math notranslate nohighlight">
+\[
+\int_0^\infty n(v) dv = 4 \pi C n \int_0^\infty v^2 e^{-\frac{mv^2}{2kT}} dv = n
+\]</div>
+<p>The <span class="math notranslate nohighlight">\(n\)</span> terms cancel out, but we are still left with a tricky integration. Fortunately it can again be looked up in a table of standard integrals:</p>
+<div class="math notranslate nohighlight">
+\[
+\int_0^\infty x^2 e^{-ax^2} dx = \frac{1}{4} \sqrt{\frac{\pi}{a^3}}
+\]</div>
+<p>in our case <span class="math notranslate nohighlight">\(a = m / 2 k T\)</span>. So we are left with</p>
+<div class="math notranslate nohighlight">
+\[
+4 \pi C \left(  \frac{1}{4} \sqrt{\frac{\pi(2 k T)^3}{m^3}}  \right) = 1.
+\]</div>
+<p>Rearranging and simplifying gives</p>
+<div class="math notranslate nohighlight">
+\[
+C = \left( \frac{m}{2 \pi k T} \right)^{3/2}
+\]</div>
+<p>Substituting this back in gives us the <strong>Maxwell-Boltzmann distribution</strong>, which tells us the distribution of speeds within a gas:</p>
+<div class="math notranslate nohighlight">
+\[
+n(v) dv =  4 \pi n \left( \frac{m}{2 \pi k T} \right)^{3/2}  v^2 e^{-\frac{mv^2}{2kT}} dv
+\]</div>
+<p>This result gives the distribution of speeds in a gas which is in thermal equilibrium. The speeds of <strong>individual</strong> gas particles will change constantly as particles collide with each other, but the <strong>distribution</strong> of speeds within the gas as a whole does not change.</p>
+</section>
+</section>
+<section id="properties-of-the-maxwell-boltzmann-distribution">
+<h2>Properties of the Maxwell-Boltzmann distribution<a class="headerlink" href="#properties-of-the-maxwell-boltzmann-distribution" title="Link to this heading">#</a></h2>
+<figure class="align-center" id="figmbdist">
+<img alt="Animation of the Maxwell-Boltzmann distribution for different temperatures" src="_images/MBdist.gif" />
+</figure>
+<p>The animation above shows the actual shape of the shape of Maxwell-Boltzmann distribution and how it changes with temperature. We can see that, on average, at higher temperatures particles will be moving faster than at lower temperatures.</p>
+<p>At low speeds the <span class="math notranslate nohighlight">\(v^2\)</span> term in the Maxwell-Boltzmann distribution dominates. Note that because of this there are <strong>no</strong> particles with zero speed, regardless of temperature! At high speeds, the exponential term dominates, which makes very high speeds (where <span class="math notranslate nohighlight">\(mv^2 \gg 2kT\)</span>) unlikely. In between there is a maximum of the Maxwell-Boltzmann distribution, which defines the <strong>most probable (mode) speed</strong>. This can be found by differentiating this curve and finding where this equals zero. The maths is awkward and adds nothing to our physical understanding, so I will just give the result:</p>
+<div class="math notranslate nohighlight">
+\[
+v_p = \sqrt{ \frac{2 k T}{m} }
+\]</div>
+<p>The <strong>mean speed</strong> is much trickier to obtain, so again I will just give the result:</p>
+<div class="math notranslate nohighlight">
+\[
+\bar{v} = \sqrt{ \frac{8 k T}{\pi m} }
+\]</div>
+<section id="mean-energy">
+<h3>Mean energy<a class="headerlink" href="#mean-energy" title="Link to this heading">#</a></h3>
+<figure class="align-center" id="figmbspd">
+<img alt="Maxwell-Boltzmann distribution for 6000K. Different speeds are indicated" src="_images/MBspeeds.png" />
+</figure>
+<p>We’ve just seen that the mean of the Maxwell-Boltzmann distribution is different to the mode (unlike a normal - Gaussian - distribution, where these are the same value). The reason for this can bee seen in figure <a class="reference internal" href="#figmbspd"><span class="std std-ref">3</span></a> and is because the Maxwell-Boltzmann distribution is not symmetric around the most probable speed (mode). Instead, there is a tail extending towards higher velocities.</p>
+<p>This high energy tail also means than neither the mean nor the mode are truly representative of the typical speeds of the particles. To calculate a more representative value we would like to know what the average <strong>energy</strong> of a particle is and hence what is the speed of a particle with this energy. The mean energy is defined by</p>
+<div class="math notranslate nohighlight">
+\[
+\bar{E} = \frac{\int_0^{\infty} n(E) E dE}{n}.
+\]</div>
+<p>This should hopefully make sense, since to calculate the mean we add up all the values (<span class="math notranslate nohighlight">\(\int_0^{\infty} n(E) E dE\)</span>) and divide by the total number (<span class="math notranslate nohighlight">\(n\)</span>). While the maths is a bit more straightforward in this case, again it adds nothing, so I’ll just give the result:</p>
+<div class="math notranslate nohighlight">
+\[
+\bar{E}  = \frac{3}{2} kT.
+\]</div>
+<p>We can calculate the corresponding speed using <span class="math notranslate nohighlight">\(E = \frac{1}{2}mv^2\)</span>, which is known as the <strong>root mean square (RMS) speed</strong>:</p>
+<div class="math notranslate nohighlight">
+\[
+v_\mathrm{rms} = \sqrt{ \frac{3 k T}{m} }
+\]</div>
+<p>This value is a better representation of the speeds of the particles, since it accounts for the high velocity tail of the distribution. If a question simply asks for the speed of particles then this is the value to quote (unless a specific value is asked for in the question)</p>
+<blockquote>
+<div><p><strong>Question 1</strong>: The air in a lecture theatre is roughly <span class="math notranslate nohighlight">\(20^\circ\)</span> C. The mean mass of an air molecule is about <span class="math notranslate nohighlight">\(4.8 \times 10^{-26}\)</span> kg. What is the speed of gas particles in this room in km s<span class="math notranslate nohighlight">\(^{-1}\)</span>?</p>
+<p><span class="math notranslate nohighlight">\(20^\circ\)</span> C is 293 K, so speed is:</p>
+<div class="math notranslate nohighlight">
+\[ v_\mathrm{rms} = \sqrt{ \frac{3 k T}{m} } = \sqrt{ \frac{3 \times (1.4 \times 10^{-23}) \times 293}{4.8 \times 10^{-26}} } = 500\,\mathrm{m}\,\mathrm{s}^{-1} = 0.5\,\mathrm{km}\,\mathrm{s}^{-1} \]</div>
+<p><strong>Question 2</strong>: The outer layer of the Sun has a temperature of 5800 K. If it is composed entirely of hydrogen (<span class="math notranslate nohighlight">\(m_H = 1.7 \times 10^{-27}\)</span> kg), how much faster are these atoms moving compared to the molecules in this room?</p>
+<div class="math notranslate nohighlight">
+\[ v_\mathrm{rms} = \sqrt{ \frac{3 k T}{m} } = \sqrt{ \frac{3 \times (1.4 \times 10^{-23}) \times 5800}{1.7 \times 10^{-27}} } = 12000\,\mathrm{m}\,\mathrm{s}^{-1} = 12\,\mathrm{km}\,\mathrm{s}^{-1} \]</div>
+<p>So the atoms in the outer layers of the Sun are moving 24 times faster than the molecules in a lecture theatre</p>
+<p><strong>Question 3</strong>: State any assumptions that you’ve made</p>
+<ol class="arabic simple">
+<li><p>Assumed thermal equilibrium in the room and the Sun’s outer layers</p></li>
+<li><p>Assumed the outer layers of the Sun are composed entirely of hydrogen</p></li>
+</ol>
+</div></blockquote>
+</section>
+<section id="equipartition">
+<h3>Equipartition<a class="headerlink" href="#equipartition" title="Link to this heading">#</a></h3>
+<p>Before we move on to discuss the pressure of our gas, let’s take a quick look at our result for the mean energy. Our particles have a mean (kinetic) energy of <span class="math notranslate nohighlight">\(\frac{3}{2}kT\)</span>. Of course, our particles are free to move in three dimensions, so their speed <span class="math notranslate nohighlight">\(v\)</span> has components directed along each axis (<span class="math notranslate nohighlight">\(v_x,v_y,v_z\)</span>). Each of these components has a corresponding kinetic energy, (<span class="math notranslate nohighlight">\(\frac{1}{2}mv_x^2,\frac{1}{2}mv_y^2,\frac{1}{2}mv_z^2\)</span>), and since there is no reason to think that any one component will be larger than any other, we must conclude that all of these components share, <strong>on average</strong>, an equal part of the total energy!</p>
+<p>This means that each direction of motion (<strong>degree of freedom</strong>) has, on average, an energy <span class="math notranslate nohighlight">\(\frac{1}{2}kT\)</span> associated with it. This is known as the <strong>equipartition theorem</strong> and should be true for any system in equilibrium. This may seem obvious, but this theorem turns out to be extremely useful throughout astrophysics (or any physical system involving many particles) and we’ll come back to it several times throughout the module</p>
+</section>
+</section>
+<section id="pressure">
+<h2>Pressure<a class="headerlink" href="#pressure" title="Link to this heading">#</a></h2>
+<section id="gas-pressure">
+<h3>Gas pressure<a class="headerlink" href="#gas-pressure" title="Link to this heading">#</a></h3>
+<figure class="align-center" id="figpbox">
+<img alt="Illustration of a cube with particles inside" src="_images/pressure1.png" />
+</figure>
+<p>We can use the Maxwell-Boltzmann distribution and equipartition to derive the pressure caused by a gas in thermal equilibrium. Why do we care about this? Recall that the interiors of stars can be described as a gas in thermal equilibrium. The pressure caused by this gas is what counters gravity (which is trying to crush the star down to nothing). Therefore, the balance between gas pressure and gravity will determine the structure of a star (e.g. its size, temperature, density etc.)</p>
+<p>We need to make a simplifying assumption; we are going to assume our gas consists of randomly moving, non-interacting particles. Such a gas is called an <strong>ideal gas</strong>. Because our ideal gas is in thermal equilibrium, the speeds of the particles follow the Maxwell-Boltzmann distribution and all the results we calculated for average energy, speed etc. apply.</p>
+<p>We’re going to think about a cubic box of gas, shown in figure  <a class="reference internal" href="#figpbox">4</a>. The force on the walls of our box is caused by the collisions of gas particles with the walls. During a collision the particles momentum is changed. The force felt by the wall is equal in size to the rate of change of momentum of the particles. Let’s look at just one wall of the box. Symmetry tells us the pressure must be the same on all walls of the box, so we can pick any wall we choose.</p>
+<p>Let’s look at the right-hand wall. All of our gas particles are moving in three dimensions, but it is only the x-component of their velocity, <span class="math notranslate nohighlight">\(v_x\)</span>, which causes them to hit this wall. When the particle hits the wall we assume the collision is <strong>elastic</strong>. This means that no kinetic energy is lost. Therefore, before the collision, the x-component of the particle’s velocity was <span class="math notranslate nohighlight">\(v_x\)</span>; after the collision it is <span class="math notranslate nohighlight">\(-v_x\)</span>. The change in momentum of the particle is</p>
+<div class="math notranslate nohighlight">
+\[
+\Delta p = 2m v_x.
+\]</div>
+<p>On average, the time taken between collisions with the right-hand wall will be the time it takes a particle with a x-velocity <span class="math notranslate nohighlight">\(v_x\)</span> to travel to the opposite wall, rebound and collide with the right-hand wall again. If our box has sides of length <span class="math notranslate nohighlight">\(L\)</span>, this time is <span class="math notranslate nohighlight">\(\Delta t = 2L/v_x\)</span>. The rate of change of momentum is thus</p>
+<div class="math notranslate nohighlight">
+\[
+\frac{\Delta p}{\Delta t} = (2mv_x) \times \left( \frac{v_x}{2L} \right) = \frac{mv_x^2}{L}.
+\]</div>
+<p>Since force is equal to the rate of change of momentum the force on the wall of the box is also <span class="math notranslate nohighlight">\(\frac{mv_x^2}{L}\)</span>. The pressure on the box wall is the force per unit area. The area of the box wall is <span class="math notranslate nohighlight">\(L^2\)</span> and so the pressure due to a single particle (labelled <span class="math notranslate nohighlight">\(i\)</span>), is</p>
+<div class="math notranslate nohighlight">
+\[
+P_i = \frac{mv_{x,i}^2}{L^3} = \frac{mv_{x,i}^2}{V},
+\]</div>
+<p>where <span class="math notranslate nohighlight">\(V\)</span> is the volume of the box. If we have <span class="math notranslate nohighlight">\(N\)</span> particles in the box, then we find the total pressure by adding up the contribution from all particles</p>
+<div class="math notranslate nohighlight">
+\[
+P = \sum_0^N P_i = \frac{m}{V}\sum_0^N v_{x,i}^2 = \frac{m}{V} (v_{x,1}^2 + v_{x,2}^2 + \ldots + v_{x,N}^2).
+\]</div>
+<p>Since <span class="math notranslate nohighlight">\((v_{x,1}^2 + v_{x,2}^2 + \ldots + v_{x,N}^2) = N \bar{v_x^2}\)</span>, we can write</p>
+<div class="math notranslate nohighlight">
+\[
+P = \frac{Nm\bar{v_x^2}}{V}.
+\]</div>
+<p>Our equation gives the pressure in terms of the x-component of the particle velocities. It would be more interesting to re-write it terms of the particle speed. We know that the speed, <span class="math notranslate nohighlight">\(v\)</span> obeys <span class="math notranslate nohighlight">\(v^2 + v_x^2 +v_y^2 + v_z^2\)</span>. Also, since there is no preferred direction of motion for our particles the <strong>average</strong> velocities in the x, y, and z directions should all be equal, so <span class="math notranslate nohighlight">\(v_x^2 = v_y^2 = v_z^2\)</span>. Therefore we can write</p>
+<div class="math notranslate nohighlight">
+\[
+\bar{v_x^2} = \frac{1}{3} \bar{v^2}.
+\]</div>
+<p>Substituting this into our previous equation we obtain</p>
+<div class="math notranslate nohighlight">
+\[
+P = \frac{1}{3} \frac{N m}{V} \bar{v^2}.
+\]</div>
+<p>The reason we have gone to all this trouble to write pressure in terms of the particle speed is that <span class="math notranslate nohighlight">\(m\bar{v^2}\)</span> is just twice the mean energy of the gas particles. But since the gas in in thermal equilibrium, the speed distribution is the Maxwell-Boltzmann distribution, and we worked out earlier that the mean energy of the gas particles was <span class="math notranslate nohighlight">\(\frac{3}{2}kT\)</span>. So we substitute in <span class="math notranslate nohighlight">\(m\bar{v^2} = 3kT\)</span> to obtain</p>
+<div class="math notranslate nohighlight">
+\[
+P = \frac{N}{V} kT = \rho kT,
+\]</div>
+<p>where <span class="math notranslate nohighlight">\(\rho\)</span> is the number of particles per unit volume (particle density). This is the <strong>ideal gas law</strong>, which may be familiar to you.</p>
+<p>The ideal gas law is an <strong>equation of state</strong> for an ideal gas. An equation of state relates pressure, density and temperature. We made a starting assumption in our derivation; that the gas particles do not interact with each other. This is not true of real atoms and molecules, so we can expect the ideal gas law to be an approximation to the behaviour of real gasses. In fact, it is a good approximation up to very high densities and the ideal gas law is used widely in astrophysics. It is used, for example to describe the state of matter in the interiors of stars. Only when the gas density becomes extremely high can we no longer safely ignore the interactions between gas particles. For very compact objects (e.g white dwarfs and neutron stars) the ideal gas law breaks down and we need to derive new equations of state.</p>
+<p>We can use the ideal gas law to determine the pressure at sea level here on Earth. Assuming a temperature of <span class="math notranslate nohighlight">\(20^\circ\)</span> C (293 K) and the typical density of air (<span class="math notranslate nohighlight">\(2.5 \times 10^{25}\)</span> particles per cubic meter) we get a pressure of</p>
+<div class="math notranslate nohighlight">
+\[
+P = \rho kT = (2.5 \times 10^{25}) \times (1.4 \times 10^{-23}) \times 293 = 101000\,\mathrm{Pa} = 1\,\mathrm{atm}
+\]</div>
+<p>Unsurprisingly the answer is one atmosphere!</p>
+</section>
+<section id="radiation-pressure">
+<h3>Radiation pressure<a class="headerlink" href="#radiation-pressure" title="Link to this heading">#</a></h3>
+<p>Photons also have momentum (<span class="math notranslate nohighlight">\(p=E/c\)</span>) and therefore they can also exert a pressure, known as radiation pressure. To calculate this we could go through the derivation of the ideal gas law again, and replace our gas particles (with momentum <span class="math notranslate nohighlight">\(mv\)</span>) with photons (with momentum <span class="math notranslate nohighlight">\(E/c\)</span>). But rather than go through all the steps again, I shall just state the result</p>
+<div class="math notranslate nohighlight">
+\[
+P_\mathrm{Rad} = \frac{1}{3} aT^4,
+\]</div>
+<p>Where <span class="math notranslate nohighlight">\(a=4 \sigma / c\)</span> (where <span class="math notranslate nohighlight">\(\sigma\)</span> is the Stefan-Boltzmann constant), so <span class="math notranslate nohighlight">\(a = 7.6 \times 10^{-16}\)</span> J m<span class="math notranslate nohighlight">\(^{-3}\)</span> K<span class="math notranslate nohighlight">\(^{-4}\)</span>. Radiation pressure is generally a very small effect. Note however that it is strongly temperature dependent; radiation pressure is a significant effect for the hottest stars. Radiation pressure is also the reason why solar sails could be used for long distance space travel. The radiation pressure on a solar sail is tiny, but over time it could accelerate a spacecraft to a reasonable speed. The great advantage is that no fuel need be carried, so the range of a solar sail spacecraft is unlimited!</p>
+</section>
+</section>
+<section id="summary">
+<h2>Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p>Matter in thermal equilibrium is composed of particles that have a probability of having an energy given by the <strong>Boltzmann distribution</strong>:</p></li>
+</ul>
+<div class="math notranslate nohighlight">
+\[
+P(E) \propto e^{-E/kT}
+\]</div>
+<p>As the temperature increases it is more likely that a particle has a higher energy</p>
+<ul class="simple">
+<li><p>Within this matter, the number of particles of a given speed is given by the <strong>Maxwell-Boltzmann distribution</strong>:</p></li>
+</ul>
+<div class="math notranslate nohighlight">
+\[
+n(v) dv =  4 \pi n \left( \frac{m}{2 \pi k T} \right)^{3/2}  v^2 e^{-\frac{mv^2}{2kT}} dv
+\]</div>
+<ul class="simple">
+<li><p>This distribution has a sharp rise to a peak, then an exponential drop off to higher speeds. Key values from this distribution include the most probable (mode), mean and RMS speeds:</p></li>
+</ul>
+<div class="math notranslate nohighlight">
+\[
+v_p = \sqrt{ \frac{2 k T}{m} }
+\]</div>
+<div class="math notranslate nohighlight">
+\[
+\bar{v} = \sqrt{ \frac{8 k T}{\pi m} }
+\]</div>
+<div class="math notranslate nohighlight">
+\[
+v_\mathrm{rms} = \sqrt{ \frac{3 k T}{m} }
+\]</div>
+<p>The RMS speed is the most representative of the particle speeds, quote this one if asked</p>
+<ul class="simple">
+<li><p>The mean energy is given by:</p></li>
+</ul>
+<div class="math notranslate nohighlight">
+\[
+\bar{E}  = \frac{3}{2} kT.
+\]</div>
+<p>-The <strong>equipartition theorem</strong> tells us that this energy will be shared out equally in all directions (degrees of freedom)</p>
+<ul class="simple">
+<li><p>The pressure exerted by an ideal gas is given by the ideal gas law:</p></li>
+</ul>
+<div class="math notranslate nohighlight">
+\[
+P = \rho kT
+\]</div>
+<p>This pressure is used to counter gravity inside a star and therefore tells us about the conditions inside a star</p>
+<p>Photons can also create a pressure (radiation pressure) although this is much weaker and only important for the very hottest stars:</p>
+<div class="math notranslate nohighlight">
+\[
+P_\mathrm{Rad} = \frac{1}{3} aT^4
+\]</div>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="Thermal_continuum_radiation_2.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Lecture 7: Thermal continuum radiation 2</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="Problems_2.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Lecture 9: Problems class 2</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#statistical-physics">Statistical physics</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#maxwell-boltzmann-distribution">Maxwell-Boltzmann distribution</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#properties-of-the-maxwell-boltzmann-distribution">Properties of the Maxwell-Boltzmann distribution</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#mean-energy">Mean energy</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#equipartition">Equipartition</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pressure">Pressure</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#gas-pressure">Gas pressure</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#radiation-pressure">Radiation pressure</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Dr Steven Parsons
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

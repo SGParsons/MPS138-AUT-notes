@@ -1,0 +1,725 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Lecture 3: The brightness of stars &#8212; MPS138 Autumn semester course notes</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css?v=be8a1c11" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'The_brightness_of_stars';</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Lecture 4: Magnitudes" href="Magnitudes.html" />
+    <link rel="prev" title="Lecture 2: Astronomical distances" href="Astronomical_distances.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="Welcome.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo.png" class="logo__image only-light" alt="MPS138 Autumn semester course notes - Home"/>
+    <script>document.write(`<img src="_static/logo.png" class="logo__image only-dark" alt="MPS138 Autumn semester course notes - Home"/>`);</script>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="Welcome.html">
+                    Welcome to MPS 138
+                </a>
+            </li>
+        </ul>
+        <ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="Introduction.html">Lecture 1: Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Astronomical_distances.html">Lecture 2: Astronomical distances</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Lecture 3: The brightness of stars</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Magnitudes.html">Lecture 4: Magnitudes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_1.html">Lecture 5: Problems class 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_continuum_radiation_1.html">Lecture 6: Thermal continuum radiation 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_continuum_radiation_2.html">Lecture 7: Thermal continuum radiation 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_properties_of_matter.html">Lecture 8: Thermal properties of matter</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_2.html">Lecture 9: Problems class 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Astronomical_spectroscopy.html">Lecture 10: Astronomical spectroscopy</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_Bohr_model_of_the_atom.html">Lecture 11: The Bohr model of the atom</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Line_strengths.html">Lecture 12: Line strengths</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_3.html">Lecture 13: Problems class 3</a></li>
+<li class="toctree-l1"><a class="reference internal" href="HR_diagrams.html">Lecture 14: HR diagrams</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_motion_of_celestial_bodies.html">Lecture 15: The motion of celestial bodies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Gravitational_astrophysics_1.html">Lecture 16: Gravitational astrophysics 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Gravitational_astrophysics_2.html">Lecture 17: Gravitational astrophysics 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Measuring_masses_1.html">Lecture 18: Measuring masses 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Measuring_masses_2.html">Lecture 19: Measuring masses 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_4.html">Lecture 20: Problems class 4</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Stellar_properties_and_lifetimes.html">Lecture 21: Stellar properties and lifetimes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Putting_it_all_together.html">Lecture 22: Putting it all together</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book/issues/new?title=Issue%20on%20page%20%2FThe_brightness_of_stars.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/The_brightness_of_stars.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Lecture 3: The brightness of stars</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#measuring-light-brightness">Measuring light - Brightness</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#monochromatic-flux-in-more-detail">Monochromatic flux in more detail</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#luminosity">Luminosity</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#inverse-square-law">Inverse Square Law</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-earth-s-atmosphere">The Earth’s atmosphere</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="lecture-3-the-brightness-of-stars">
+<h1>Lecture 3: The brightness of stars<a class="headerlink" href="#lecture-3-the-brightness-of-stars" title="Link to this heading">#</a></h1>
+<p>In this lecture we will look at how we measure the brightness of astronomical objects, both how bright they appear to be in the night’s sky and how intrinsically bright they are. We will also see what effect the Earth’s atmosphere has on starlight</p>
+<section id="measuring-light-brightness">
+<h2>Measuring light - Brightness<a class="headerlink" href="#measuring-light-brightness" title="Link to this heading">#</a></h2>
+<p>The most basic thing we can measure about the light from an astrophysical object is it’s quantity. How much light is emitted from a star. To do this usefully we need to define some quantities. The first is the <strong>monochromatic flux</strong>. This is the energy falling on a unit area, per unit time, at a given frequency. Actually, we need to be careful how we state that last part, ‘’at a given frequency’’. In the same way that no light falls on a single point, because a point has no area, no light is emitted at a single frequency. Instead, we should properly ask how much light is emitted in a infinitesimally small range of frequency, <span class="math notranslate nohighlight">\(d\nu\)</span>. Suppose we have a perfect telescope, which detects all the light that falls on it. The collecting area of this telescope is <span class="math notranslate nohighlight">\(\Delta A\)</span>. Suppose we tune that telescope so it is only sensitive to light over a frequency range <span class="math notranslate nohighlight">\(\Delta \nu\)</span>, and collect light for a time interval of <span class="math notranslate nohighlight">\(\Delta t\)</span>. We detect an amount of energy given by <span class="math notranslate nohighlight">\(\Delta E\)</span>. The amount of energy detected per unit time, area and frequency is then given by <span class="math notranslate nohighlight">\(\frac{\Delta E}{\Delta t \Delta A \Delta \nu}\)</span>. To find the monochromatic flux, we must let all these intervals become infinitesimally small. In other words, the monochromatic flux is given by:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\begin{split}F_{\nu} = \lim_{\substack{
+	\Delta A \to 0 \\
+ 	\Delta\nu \to 0 \\ 
+	\Delta t \to 0}} \frac{\Delta E}{\Delta t\, \Delta A\, \Delta\nu}.\end{split}
+\end{split}\]</div>
+<p>Alternatively, we can measure the monochromatic flux over a tiny wavelength range, <span class="math notranslate nohighlight">\(\Delta \lambda\)</span>, instead:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\begin{split}F_{\lambda} = \lim_{\substack{
+	\Delta A \to 0 \\
+ 	\Delta\lambda \to 0 \\ 
+	\Delta t \to 0}} \frac{\Delta E}{\Delta t\, \Delta A\, \Delta\lambda}.\end{split}
+\end{split}\]</div>
+<p><span class="math notranslate nohighlight">\(F_{\nu}\)</span> has units of J s<span class="math notranslate nohighlight">\(^{-1}\)</span> m<span class="math notranslate nohighlight">\(^{-2}\)</span> Hz<span class="math notranslate nohighlight">\(^{-1}\)</span> = W m<span class="math notranslate nohighlight">\(^{-2}\)</span> Hz<span class="math notranslate nohighlight">\(^{-1}\)</span>. What about <span class="math notranslate nohighlight">\(F_{\lambda}\)</span>? Things get a little tricky here, since using SI units gives J s<span class="math notranslate nohighlight">\(^{-1}\)</span> m<span class="math notranslate nohighlight">\(^{-2}\)</span> m<span class="math notranslate nohighlight">\(^{-1}\)</span> = W m<span class="math notranslate nohighlight">\(^{-2}\)</span> m<span class="math notranslate nohighlight">\(^{-1}\)</span>! However, 1 m of wavelength is huge (at least at optical wavelengths). So it’s better to use units that match the wavelength of light you’re interested in, i.e.: W m<span class="math notranslate nohighlight">\(^{-2}\)</span> nm<span class="math notranslate nohighlight">\(^{-1}\)</span>. In this case we need to make sure that <span class="math notranslate nohighlight">\(\Delta \lambda\)</span> is measured in nm. We’ll see some worked examples in the next lecture that should make this clearer.</p>
+<p>As well as the monochromatic flux, which measures the amount of light as a function of wavelength, we may want to know the amount of light across all wavelengths. This quantity is known as the <strong>bolometric flux</strong> and is given by:</p>
+<div class="math notranslate nohighlight">
+\[
+F_\mathrm{Bol} = \int_0^\infty F_{\nu}\,d\nu = \int_0^\infty F_{\lambda}\,d\lambda.
+\]</div>
+<p>Since we are integrating across all frequencies/wavelengths, the units of <span class="math notranslate nohighlight">\(F_\mathrm{Bol}\)</span> will be W m<span class="math notranslate nohighlight">\(^{-2}\)</span>.</p>
+<section id="monochromatic-flux-in-more-detail">
+<h3>Monochromatic flux in more detail<a class="headerlink" href="#monochromatic-flux-in-more-detail" title="Link to this heading">#</a></h3>
+<p><span class="math notranslate nohighlight">\(F_{\nu}\)</span> and <span class="math notranslate nohighlight">\(F_{\lambda}\)</span> are clearly related, but how exactly? Over a small frequency range <span class="math notranslate nohighlight">\(d\nu\)</span>, what is the total energy received per unit area and time? It is an amount equal to <span class="math notranslate nohighlight">\(F_{\nu} d\nu\)</span>. Clearly, this amount of energy doesn’t change, whether we measure the monochromatic flux in wavelength or frequency units, since we are measuring it over an infinitesimally small range. Using this fact, we can write</p>
+<div class="math notranslate nohighlight">
+\[
+F_{\nu} d\nu = F_{\lambda} d\lambda
+\]</div>
+<p>where <span class="math notranslate nohighlight">\(d \lambda\)</span> is the small wavelength range that corresponds to the frequency range <span class="math notranslate nohighlight">\(d \nu\)</span>. We also know from the wave equation that <span class="math notranslate nohighlight">\(\nu = c / \lambda\)</span>. So differentiating the wave equation we get:</p>
+<div class="math notranslate nohighlight">
+\[
+\frac{d \nu}{d \lambda} = - \frac{c}{\lambda^2}
+\]</div>
+<p>Since we only care about the size of these wavelength/frequency ranges and not their direction, we take the modulus of this:</p>
+<div class="math notranslate nohighlight">
+\[
+| d \lambda | = \frac{\lambda^2}{c} | d \nu |
+\]</div>
+<p>Substituting this into our earlier equation gives:</p>
+<div class="math notranslate nohighlight">
+\[
+F_{\nu} d\nu = F_{\lambda} \frac{\lambda^2}{c} d \nu
+\]</div>
+<p>The <span class="math notranslate nohighlight">\(d \nu\)</span> terms cancel out on either side, leaving us with:</p>
+<div class="math notranslate nohighlight">
+\[
+F_{\nu} = F_{\lambda} \frac{\lambda^2}{c}
+\]</div>
+</section>
+</section>
+<section id="luminosity">
+<h2>Luminosity<a class="headerlink" href="#luminosity" title="Link to this heading">#</a></h2>
+<p>Both the monochromatic and bolometric fluxes tell us about how bright the source appears from here on Earth. What we would often like to be able to measure is the total energy emitted by the source (in all directions). This is known as the <strong>luminosity</strong> and is a fundamental property of the source. The monochromatic luminosity is defined as the energy emitted by the source in unit time, per unit frequency/wavelength, i.e.</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\begin{split}L_{\nu} = \lim_{\substack{
+ 	\Delta\nu \to 0 \\ 
+	\Delta t \to 0}} \frac{\Delta E}{\Delta t\, \Delta\nu}\end{split}
+\end{split}\]</div>
+<p>Or in wavelength units:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\begin{split}L_{\lambda} = \lim_{\substack{
+ 	\Delta\nu \to 0 \\ 
+	\Delta t \to 0}} \frac{\Delta E}{\Delta t\, \Delta\lambda}\end{split}
+\end{split}\]</div>
+<p>The units <span class="math notranslate nohighlight">\(L_{\nu}\)</span> are W Hz<span class="math notranslate nohighlight">\(^{-1}\)</span> and for <span class="math notranslate nohighlight">\(L_{\lambda}\)</span> it is W nm<span class="math notranslate nohighlight">\(^{-1}\)</span> (or whatever the most appropriate wavelength unit is). Just as flux has a monochromatic and bolometric definition, we can also define the bolometric luminosity, which is the total energy emitted by the source per unit time, at all frequencies/wavelengths,</p>
+<div class="math notranslate nohighlight">
+\[
+L_\mathrm{Bol} = \int_0^\infty L_{\nu}\,d\nu = \int_0^\infty L_{\lambda}\,d\lambda.
+\]</div>
+<p><span class="math notranslate nohighlight">\(L_\mathrm{Bol}\)</span> has units of W and is the total energy output of the source.</p>
+</section>
+<section id="inverse-square-law">
+<h2>Inverse Square Law<a class="headerlink" href="#inverse-square-law" title="Link to this heading">#</a></h2>
+<figure class="align-center" id="figinvsq">
+<img alt="Image of a star in the centre of a sphere of radius &quot;d&quot;" src="_images/inverse_square_law.png" />
+</figure>
+<p>How are the luminosity and flux related? Consider a sphere at a distance <span class="math notranslate nohighlight">\(d\)</span> from the source (shown in figure <a class="reference internal" href="#figinvsq">1</a>). Assuming the source is isotropic, the energy from the source is evenly spread over the surface of sphere of radius <span class="math notranslate nohighlight">\(d\)</span>; the energy is spread over an area <span class="math notranslate nohighlight">\(4 \pi d^2\)</span>. The total amount of energy emitted per unit time is the bolometric luminosity, <span class="math notranslate nohighlight">\(L_\mathrm{Bol}\)</span>. Therefore, the total energy arriving at the sphere, per unit time and per unit area (the bolometric <strong>flux</strong>) is given by the inverse square law</p>
+<div class="math notranslate nohighlight">
+\[
+F_\mathrm{Bol} = \frac{L_\mathrm{Bol}}{4\pi d^2}.
+\]</div>
+<p>The same relationship is true for monochromatic fluxes (<span class="math notranslate nohighlight">\(F_\nu\)</span>, <span class="math notranslate nohighlight">\(F_\lambda\)</span>) and luminosities (<span class="math notranslate nohighlight">\(L_\nu\)</span>, <span class="math notranslate nohighlight">\(L_\lambda\)</span>)</p>
+<blockquote>
+<div><p><strong>Question</strong>: During the day the Earth receives a bolometric flux of <span class="math notranslate nohighlight">\(1.4 \times 10^3\)</span> W m<span class="math notranslate nohighlight">\(^{-2}\)</span> from the Sun. What is the bolometric luminosity of the Sun?</p>
+<div class="math notranslate nohighlight">
+\[
+  F_\mathrm{Bol} = \frac{L_\mathrm{Bol}}{4\pi d^2} \rightarrow L_\mathrm{Bol} = 4 \pi d^2 F_\mathrm{Bol}
+  \]</div>
+<p>Earth-Sun distance is 1 au = <span class="math notranslate nohighlight">\(1.5 \times 10^{11}\)</span> m so:</p>
+<div class="math notranslate nohighlight">
+\[
+  L_\mathrm{Bol} = 4 \pi d^2 F_\mathrm{Bol} = 4 \times 3.14 \times (1.5 \times 10^{11})^2 \times (1.4 \times 10^3) = 4 \times 10^{26}\,\mathrm{W} = L_\odot
+  \]</div>
+</div></blockquote>
+</section>
+<section id="the-earth-s-atmosphere">
+<h2>The Earth’s atmosphere<a class="headerlink" href="#the-earth-s-atmosphere" title="Link to this heading">#</a></h2>
+<figure class="align-center" id="figatmos">
+<img alt="A plot showing the transmission of Earth's atmosphere as a function of wavelength." src="_images/atmos.png" />
+</figure>
+<p>The flux from a star decreases the further away it is. But the Earth’s atmosphere can also block and scatter light. This is a problem, since most astronomy is done from the surface of the Earth. Earth’s atmosphere blocks light of many wavelengths from reaching the surface, particularly short wavelengths (see figure <a class="reference internal" href="#figatmos">2</a>), and also absorbs light at other wavelength (we’ll return to this in a few weeks time). Since the shortest wavelength light (e.g. <span class="math notranslate nohighlight">\(\gamma\)</span>-rays, X-rays, UV) are all blocked by the atmosphere, in order to observe the stars at these wavelengths we have to go to space.</p>
+<p>Stars also ‘twinkle’. This is a change in the apparent position and brightness of the star due to turbulence in the Earth’s atmosphere.  This effect is known as <strong>seeing</strong> and results in stars appearing extended and ‘smeared’ to a telescope. Seeing is measured in arcseconds and the best sites have seeing of 0.5-1<span class="math notranslate nohighlight">\(''\)</span>. The best we’ve measured from the roof of the Hicks building is  around <span class="math notranslate nohighlight">\(2''\)</span>. This needs to be accounted for when calculating accurate fluxes from astronomical images (although exactly how this is done is beyond this module).</p>
+<p>Given the diffraction limit of a 10 cm telescope is around <span class="math notranslate nohighlight">\(1''\)</span>, the angular resolution of ground-based telescopes is generally limited by seeing and not the diffraction limit. Large modern telescopes use adaptive optics which use lasers to monitor the atmosphere and then correct for the turbulence in order to overcome seeing and reach the diffraction limit. From the ground the best solution is to put big telescopes as high as possible in as dry a place as possible (Mauna Kea on Hawaii at 4000 m; VLT in the Atacama desert at 2500 m), since this will limit the amount of atmospheric turbulence.</p>
+</section>
+<section id="summary">
+<h2>Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p>Monochromatic flux is the energy falling on a unit area, per unit time, at a given frequency (or wavelength):</p></li>
+</ul>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\begin{split}F_{\nu} = \lim_{\substack{
+	\Delta A \to 0 \\
+ 	\Delta\nu \to 0 \\ 
+	\Delta t \to 0}} \frac{\Delta E}{\Delta t\, \Delta A\, \Delta\nu}\end{split}
+\end{split}\]</div>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\begin{split}F_{\lambda} = \lim_{\substack{
+	\Delta A \to 0 \\
+ 	\Delta\lambda \to 0 \\ 
+	\Delta t \to 0}} \frac{\Delta E}{\Delta t\, \Delta A\, \Delta\lambda}\end{split}
+\end{split}\]</div>
+<ul class="simple">
+<li><p><span class="math notranslate nohighlight">\(F_\nu\)</span> and <span class="math notranslate nohighlight">\(F_\lambda\)</span> are not the same! But they are related:</p></li>
+</ul>
+<div class="math notranslate nohighlight">
+\[
+F_{\nu} = F_{\lambda} \frac{\lambda^2}{c}
+\]</div>
+<ul class="simple">
+<li><p>If we integrate across all frequencies/wavelengths then we have the bolometric flux (essentially a measure of the total energy received from that star here on Earth):</p></li>
+</ul>
+<div class="math notranslate nohighlight">
+\[
+F_\mathrm{Bol} = \int_0^\infty F_{\nu}\,d\nu = \int_0^\infty F_{\lambda}\,d\lambda
+\]</div>
+<ul class="simple">
+<li><p>The luminosity of a star tells us about the total output from the star (it is a fundamental property of a star) and can also be monochromatic or bolometric:</p></li>
+</ul>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\begin{split}L_{\nu} = \lim_{\substack{
+ 	\Delta\nu \to 0 \\ 
+	\Delta t \to 0}} \frac{\Delta E}{\Delta t\, \Delta\nu}\end{split}
+\end{split}\]</div>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\begin{split}L_{\lambda} = \lim_{\substack{
+ 	\Delta\nu \to 0 \\ 
+	\Delta t \to 0}} \frac{\Delta E}{\Delta t\, \Delta\lambda}\end{split}
+\end{split}\]</div>
+<div class="math notranslate nohighlight">
+\[
+L_\mathrm{Bol} = \int_0^\infty L_{\nu}\,d\nu = \int_0^\infty L_{\lambda}\,d\lambda.
+\]</div>
+<ul class="simple">
+<li><p>Flux and luminosity (monochromatic and bolometric) are related to each other via the inverse square law:</p></li>
+</ul>
+<div class="math notranslate nohighlight">
+\[
+F = \frac{L}{4\pi d^2}.
+\]</div>
+<ul class="simple">
+<li><p>Our atmosphere can block light and causes ‘seeing’. Both of these effects need to be taken into account for accurate flux measurements (although how exactly this is done is beyond this module)</p></li>
+</ul>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="Astronomical_distances.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Lecture 2: Astronomical distances</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="Magnitudes.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Lecture 4: Magnitudes</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#measuring-light-brightness">Measuring light - Brightness</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#monochromatic-flux-in-more-detail">Monochromatic flux in more detail</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#luminosity">Luminosity</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#inverse-square-law">Inverse Square Law</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-earth-s-atmosphere">The Earth’s atmosphere</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Dr Steven Parsons
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
