@@ -1,0 +1,850 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Lecture 11: The Bohr model of the atom &#8212; MPS138 Autumn semester course notes</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css?v=be8a1c11" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'The_Bohr_model_of_the_atom';</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Lecture 12: Line strengths" href="Line_strengths.html" />
+    <link rel="prev" title="Lecture 10: Astronomical spectroscopy" href="Astronomical_spectroscopy.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="Welcome.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo.png" class="logo__image only-light" alt="MPS138 Autumn semester course notes - Home"/>
+    <script>document.write(`<img src="_static/logo.png" class="logo__image only-dark" alt="MPS138 Autumn semester course notes - Home"/>`);</script>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="Welcome.html">
+                    Welcome to MPS 138
+                </a>
+            </li>
+        </ul>
+        <ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="Introduction.html">Lecture 1: Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Astronomical_distances.html">Lecture 2: Astronomical distances</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_brightness_of_stars.html">Lecture 3: The brightness of stars</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Magnitudes.html">Lecture 4: Magnitudes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_1.html">Lecture 5: Problems class 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_continuum_radiation_1.html">Lecture 6: Thermal continuum radiation 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_continuum_radiation_2.html">Lecture 7: Thermal continuum radiation 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_properties_of_matter.html">Lecture 8: Thermal properties of matter</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_2.html">Lecture 9: Problems class 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Astronomical_spectroscopy.html">Lecture 10: Astronomical spectroscopy</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Lecture 11: The Bohr model of the atom</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Line_strengths.html">Lecture 12: Line strengths</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_3.html">Lecture 13: Problems class 3</a></li>
+<li class="toctree-l1"><a class="reference internal" href="HR_diagrams.html">Lecture 14: HR diagrams</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_motion_of_celestial_bodies.html">Lecture 15: The motion of celestial bodies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Gravitational_astrophysics_1.html">Lecture 16: Gravitational astrophysics 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Gravitational_astrophysics_2.html">Lecture 17: Gravitational astrophysics 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Measuring_masses_1.html">Lecture 18: Measuring masses 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Measuring_masses_2.html">Lecture 19: Measuring masses 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_4.html">Lecture 20: Problems class 4</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Stellar_properties_and_lifetimes.html">Lecture 21: Stellar properties and lifetimes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Putting_it_all_together.html">Lecture 22: Putting it all together</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book/issues/new?title=Issue%20on%20page%20%2FThe_Bohr_model_of_the_atom.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/The_Bohr_model_of_the_atom.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Lecture 11: The Bohr model of the atom</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rutherford-model-of-the-atom">Rutherford model of the atom</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#niels-bohr-and-the-semi-classical-atom">Niels Bohr and the ‘semi-classical’ atom</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#energy-levels-of-electrons-in-the-bohr-atom">Energy levels of electrons in the Bohr atom</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#atomic-lines-of-hydrogen">Atomic lines of hydrogen</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#hydrogen-line-series">Hydrogen line series</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#hydrogen-like-atoms">Hydrogen-like atoms</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#more-complex-atoms">More complex atoms</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-kirchhoff-bunsen-laws">The Kirchhoff-Bunsen laws</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-use-of-spectral-lines">The use of spectral lines</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="lecture-11-the-bohr-model-of-the-atom">
+<h1>Lecture 11: The Bohr model of the atom<a class="headerlink" href="#lecture-11-the-bohr-model-of-the-atom" title="Link to this heading">#</a></h1>
+<p>In today’s lecture we are going to explain the origin of spectral lines. In order to do this we need to explain how light is absorbed an emitted by atoms, so we need to understand the structure of atoms. We’ll also see how quantum mechanics is necessary to explain these lines. Finally, we’ll also see how to calculate the wavelengths of spectral lines from certain atoms. In the next lecture we’ll see how this relates to the spectra of stars and how they are classified.</p>
+<section id="rutherford-model-of-the-atom">
+<h2>Rutherford model of the atom<a class="headerlink" href="#rutherford-model-of-the-atom" title="Link to this heading">#</a></h2>
+<p>In the final years of the 19th century, J.J Thomson discovered the electron. Since matter (and hence atoms) is neutral, this discovery meant that the atom consists of negatively charged electrons, and some distribution of positive charge. In 1911, Ernest Rutherford showed that the positive charge was confined to a tiny, massive nucleus. He did so by firing energetic alpha particles at thin metal foils. Astoundingly, some of the alpha particles bounced off the foil.</p>
+<p>Rutherford wrote: “It was quite the most incredible event that has ever happened to me in my life. It was almost as incredible as if you fired a 15-inch shell at a piece of tissue paper and it came back and hit you.”</p>
+<p>Rutherford’s work led to a picture of the atom in which negatively charged electrons orbited around a tiny, positively charged and massive nucleus. This atomic picture had two major flaws. Firstly, it was known from Maxwell’s theories of electromagnetism, that accelerating charges emit radiation. An electron in a circular orbit is constantly accelerating – Its speed may be constant, but its <strong>direction</strong> is constantly changing. This is because it feels the attractive force of the nucleus; it is this force that provides the acceleration – and so it should emit radiation, lose energy and spiral into the nucleus. This should all happen in less than a second! Obviously matter is stable on very long timescales, so this is a major flaw in the model! Secondly, the atom as described by Rutherford couldn’t explain the work of Kirchhoff and Bunsen, who showed that atoms absorb and emit light at discrete wavelengths.</p>
+</section>
+<section id="niels-bohr-and-the-semi-classical-atom">
+<h2>Niels Bohr and the ‘semi-classical’ atom<a class="headerlink" href="#niels-bohr-and-the-semi-classical-atom" title="Link to this heading">#</a></h2>
+<p>At the same time as Rutherford was beginning to understand the nature of the atom, theoretical physicists were beginning to grasp the quantised nature of light. Einstein’s work on the photoelectric effect showed that light existed as photons with quantised energy, and this idea was exploited by Max Planck, who used it to derive the Planck curve for Black Body emission.</p>
+<p>The Danish physicist, Neils Bohr made a great step towards solving the structure of the atom by making a massive leap of intuition. Bohr noted that the dimensions of Planck’s constant [J s] are equivalent to [kg m<span class="math notranslate nohighlight">\(^2\)</span> s<span class="math notranslate nohighlight">\(^{-1}\)</span>], the dimensions of angular momentum. What if the angular momentum of the electron was quantised? Just as an electron magnetic wave, made out of <span class="math notranslate nohighlight">\(n\)</span> photons of frequency <span class="math notranslate nohighlight">\(\nu\)</span>, could only have an energy of <span class="math notranslate nohighlight">\(E = n h \nu\)</span>, Bohr wondered about the consequences of an atom in which the electrons could only have quantised angular momenta given by</p>
+<div class="math notranslate nohighlight">
+\[
+l = n \hbar = \frac{nh}{2 \pi}
+\]</div>
+<p>where <span class="math notranslate nohighlight">\(\hbar\)</span> is known as the reduced Planck constant (<span class="math notranslate nohighlight">\(=h/2\pi=1.05 \times 10^{-34}\)</span> J s), the <span class="math notranslate nohighlight">\(2 \pi\)</span> factor arises as a result of the fact that we are considering an electron in orbit around a nucleus, so we need to consider angular frequency, <span class="math notranslate nohighlight">\(\omega\)</span>, rather than linear frequency, <span class="math notranslate nohighlight">\(\nu\)</span>, and these terms are related via:</p>
+<div class="math notranslate nohighlight">
+\[
+\omega = 2 \pi \nu
+\]</div>
+<p>As we will see, Bohr’s model atom allows us to understand why atoms only absorb and emit light at certain wavelengths. He was also able to explain why the atom was stable; an electron in an orbit with an “allowed” angular momentum could not spiral into the nucleus, since that would involve passing through “forbidden” values of angular momentum. Bohr was not able to explain <strong>why</strong> the electron’s angular momentum was quantised. This would require full quantum mechanical theory, which described electrons in the atom not as particles orbiting a nucleus, but as <strong>probability waves</strong>, which describe the <strong>likely</strong> position, energy and momentum of an electron. Nevertheless, Bohr’s success in overcoming the problems faced by the classical model of the atom was a sign he was on the right track. To show this, let’s look at why Bohr’s model explains the line emission from atoms.</p>
+</section>
+<section id="energy-levels-of-electrons-in-the-bohr-atom">
+<h2>Energy levels of electrons in the Bohr atom<a class="headerlink" href="#energy-levels-of-electrons-in-the-bohr-atom" title="Link to this heading">#</a></h2>
+<p>Bohr’s model meant that electrons could only occupy certain orbits; those with allowed values of angular momentum <span class="math notranslate nohighlight">\(L = nh / 2 \pi\)</span>. What happens when an electron moves from one orbit to another? The electron’s energy must change, and that change results in the absorption or emission of a photon <strong>of the same energy</strong>. To calculate the energy involved, we need to work out the energy of electron orbits in the Bohr model. We’ll look at a hydrogen atom, as that is the simplest case we can consider.</p>
+<figure class="align-center" id="figbohr1">
+<img alt="Illustration of the Bohr model of the hydrogen atom" src="_images/bohr2.png" />
+</figure>
+<p>In a hydrogen atom we have an electron of mass <span class="math notranslate nohighlight">\(m_e\)</span> and charge <span class="math notranslate nohighlight">\(e^-\)</span> in orbit around a proton of charge <span class="math notranslate nohighlight">\(e^+\)</span>. The electron is in an allowed orbit, a distance <span class="math notranslate nohighlight">\(r\)</span> from the proton, and orbits with a speed <span class="math notranslate nohighlight">\(v\)</span> (see figure <a class="reference internal" href="#figbohr1">1</a>). We need to work out the total energy of the orbit.</p>
+<p>The total energy will be the sum of the kinetic and potential energy. Let’s start with the kinetic energy. We can calculate this by realising that the centripetal force must balance against the electrostatic attraction between the electron and proton:</p>
+<div class="math notranslate nohighlight">
+\[
+\frac{m_e v^2}{r} = \frac{Z e^2}{4 \pi \varepsilon_0 r^2}
+\]</div>
+<p>where <span class="math notranslate nohighlight">\(Z\)</span> is the atomic number (the number of protons in the nucleus, <span class="math notranslate nohighlight">\(Z=1\)</span> for hydrogen) and <span class="math notranslate nohighlight">\(\varepsilon_0\)</span> is the permittivity of free space (<span class="math notranslate nohighlight">\(8.85 \times 10^{-12}\)</span> F m<span class="math notranslate nohighlight">\(^{-1}\)</span>, where F is Farad, the SI unit of electrical capacitance). We can rearrange this equation to get the kinetic energy:</p>
+<div class="math notranslate nohighlight">
+\[
+\frac{1}{2} m_e v^2 = K.E = \frac{Z e^2}{8 \pi \varepsilon_0 r}
+\]</div>
+<p>To calculate the potential energy due to electrostatic attraction we look at the work done assembling the atom. We start with the electron at an infinite distance from the proton, and move it a small distance <span class="math notranslate nohighlight">\(dr\)</span> towards the proton. The work done in moving this small distance is <span class="math notranslate nohighlight">\(F dr\)</span>, where <span class="math notranslate nohighlight">\(F\)</span> is the electric force on the electron. To find the potential energy of the atom, we have to add up all the work done in moving the electron from infinity to <span class="math notranslate nohighlight">\(r\)</span>. The potential energy is then given by</p>
+<div class="math notranslate nohighlight">
+\[
+P.E = - \int_\infty^r F dr
+\]</div>
+<p>The value is negative because we define the potential to be 0 at an infinite distance (i.e. we would need to add energy to move the electron back to infinity). We can then substitute in the electrostatic force. Note that this will be negative because the electrostatic force points inwards, towards the proton and away from infinity (in other words, our minus signs will cancel out):</p>
+<div class="math notranslate nohighlight">
+\[
+P.E = - \int_\infty^r \left( \frac{-Z e^2}{4 \pi \varepsilon_0 r^2} \right) dr = \int_\infty^r \left( \frac{Z e^2}{4 \pi \varepsilon_0 r^2} \right) dr
+\]</div>
+<p>This is a relatively straightforward integration, which gives</p>
+<div class="math notranslate nohighlight">
+\[\begin{split} \begin{eqnarray}
+P.E &amp; = &amp; \frac{Z e^2}{4 \pi \varepsilon_0} \int_\infty^r \frac{1}{r^2} dr \\
+    &amp; = &amp; \frac{Z e^2}{4 \pi \varepsilon_0} \left[ - \frac{1}{r} \right]_\infty^r \\
+    &amp; = &amp; - \frac{Z e^2}{4 \pi \varepsilon_0 r}
+\end{eqnarray}\end{split}\]</div>
+<p>The total energy is the sum of the potential and kinetic energy:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split} \begin{eqnarray}
+E &amp; = &amp; K.E + P.E \\
+  &amp; = &amp; \frac{Z e^2}{8 \pi \varepsilon_0 r} - \frac{Z e^2}{4 \pi \varepsilon_0 r} \\
+  &amp; = &amp; - \frac{Z e^2}{8 \pi \varepsilon_0 r}
+\end{eqnarray}\end{split}\]</div>
+<p>The total energy is negative because the electron is bound to proton; if we wish to free the electron from the proton, we must add energy. So far, our derivation has been entirely classical. We make a <strong>semi-classical</strong> model by adding Bohr’s hypothesis that the angular momentum is quantised, so</p>
+<div class="math notranslate nohighlight">
+\[
+L = m_e v r = \frac{n h}{2 \pi},
+\]</div>
+<p>where <span class="math notranslate nohighlight">\(n = 1,2,3 \ldots \infty\)</span>. We can use this to solve the radius of the electron’s orbit, <span class="math notranslate nohighlight">\(r\)</span>. If we return to the balance between centripetal and electrostatic forces:</p>
+<div class="math notranslate nohighlight">
+\[
+\frac{m_e v^2}{r} = \frac{Z e^2}{4 \pi \varepsilon_0 r^2},
+\]</div>
+<p>we can substitute Bohr’s assumption into this relation:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split} \begin{eqnarray}
+\frac{4 \pi \varepsilon_0}{m_e r} (m_e v r)^2 &amp; = &amp; Z e^2 \\
+\frac{4 \pi \varepsilon_0}{m_e r} \left( \frac{n h}{2 \pi} \right)^2 &amp; = &amp; Z e^2 \\
+\end{eqnarray} \end{split}\]</div>
+<p>Rearrange to give the radius of the <span class="math notranslate nohighlight">\(n^\mathrm{th}\)</span> orbit (<span class="math notranslate nohighlight">\(r_n\)</span>):</p>
+<div class="math notranslate nohighlight">
+\[
+r_n = \frac{4 \pi \varepsilon_0}{m_e Z e^2} \left( \frac{n h}{2 \pi} \right)^2
+\]</div>
+<p>Now we know the sizes of the orbits we can use the total energy equation we derived earlier to calculate the energies of these orbits:</p>
+<div class="math notranslate nohighlight">
+\[
+E_n = - \frac{Z e^2}{8 \pi \varepsilon_0 r_n} = - \frac{Z e^2}{8 \pi \varepsilon_0} \left[ \frac{m_e Z e^2}{4 \pi \varepsilon_0} \left( \frac{2 \pi}{n h} \right)^2 \right] = - \frac{m_e e^4 Z^2}{8 \varepsilon_0^2 h^2 n^2}
+\]</div>
+<p>We can define a new constant</p>
+<div class="math notranslate nohighlight">
+\[
+R_\infty = \frac{m_e e^4}{8 \varepsilon_0^2 h^3 c},
+\]</div>
+<p>known as the <strong>Rydberg constant</strong> (<span class="math notranslate nohighlight">\(1.097 \times 10^7\)</span> m<span class="math notranslate nohighlight">\(^{-1}\)</span>). Substituting this into our equation gives</p>
+<div class="math notranslate nohighlight">
+\[
+E_n = - \frac{R_\infty h c Z^2}{n^2}
+\]</div>
+<p><span class="math notranslate nohighlight">\(R_\infty h c\)</span> is known as the <strong>Rydberg energy</strong> (<span class="math notranslate nohighlight">\(2.1799 \times 10^{-18}\)</span> J = 13.606 eV). You may have noticed the slightly odd symbol used for the Rydberg constant. This is because we have assumed that the proton does not move (essentially that it has infinite mass, hence the infinity symbol), which isn’t quite true. Accounting for this changes the equation to:</p>
+<div class="math notranslate nohighlight">
+\[
+E_n = - \frac{R_Z Z^2}{n^2}
+\]</div>
+<p>where <span class="math notranslate nohighlight">\(R_Z\)</span> is the Rydberg energy of element <span class="math notranslate nohighlight">\(Z\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[
+R_Z = \frac{\mu}{m_e} R_\infty h c.
+\]</div>
+<p>Here <span class="math notranslate nohighlight">\(\mu\)</span> is the <strong>reduced mass</strong>, given by</p>
+<div class="math notranslate nohighlight">
+\[
+\mu = m_e \left( \frac{M}{m_e + M} \right)
+\]</div>
+<p>where <span class="math notranslate nohighlight">\(M\)</span> is the mass of the nucleus. So for hydrogen:</p>
+<div class="math notranslate nohighlight">
+\[
+\mu = m_e \left( \frac{m_p}{m_e + m_p} \right) = 0.99946 m_e
+\]</div>
+<p>This means that the Rydberg energy of hydrogen is</p>
+<div class="math notranslate nohighlight">
+\[
+R_H = \frac{\mu}{m_e} R_\infty h c = 0.99946 R_\infty h c = 2.1787 \times 10^{-18}\,\mathrm{J} = 13.598\,\mathrm{eV}
+\]</div>
+<p>Therefore, the integer <span class="math notranslate nohighlight">\(n\)</span>, known as the <strong>principal quantum number</strong> completely determines the radius and energy of each orbit of the Bohr atom. When the electron is in the lowest energy level (<span class="math notranslate nohighlight">\(n=1\)</span>, the ground state), its energy is simply <span class="math notranslate nohighlight">\(E_1 = -R_H\)</span>. It would take an amount of energy equal to <span class="math notranslate nohighlight">\(R_H\)</span> to remove the electron from the atom, so <span class="math notranslate nohighlight">\(R_H\)</span> is the <strong>ionisation energy</strong> of the atom.</p>
+</section>
+<section id="atomic-lines-of-hydrogen">
+<h2>Atomic lines of hydrogen<a class="headerlink" href="#atomic-lines-of-hydrogen" title="Link to this heading">#</a></h2>
+<p>We are finally in a position to understand and calculate the lines emitted by the spectrum of hydrogen. When an electron moves between orbits it emits or absorbs a photon with an energy given by the difference in energy between the two orbits:</p>
+<div class="math notranslate nohighlight">
+\[
+E_\mathrm{photon} = | E_{n_1} | - | E_{n_2} | = R_H \left( \frac{1}{n_1^2} - \frac{1}{n_2^2} \right)
+\]</div>
+<p>Since, for a photon <span class="math notranslate nohighlight">\(E = h \nu\)</span>, the corresponding frequency of the photon is</p>
+<div class="math notranslate nohighlight">
+\[
+\nu_{1,2} = \frac{R_{H}}{h} \left( \frac{1}{n_{1}^2} - \frac{1}{n_{2}^2} \right).
+\]</div>
+<p>And, finally, we can use the wave equation <span class="math notranslate nohighlight">\(c = \nu \lambda\)</span> to obtain the wavelength of the photon as</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\begin{split}\lambda_{1,2} = \frac{hc}{R_{H}} \left(\frac{1}{n_{1}^2} - \frac{1}{n_{2}^2} \right)^{-1} \\\end{split}
+\end{split}\]</div>
+<p>Where <span class="math notranslate nohighlight">\(hc/R_H  = 9.1176 \times 10^{-8}\)</span> m.</p>
+<blockquote>
+<div><p><strong>Question 1</strong>: An electron in the <span class="math notranslate nohighlight">\(n=3\)</span> orbit of a hydrogen atom emits a photon to drop down into the <span class="math notranslate nohighlight">\(n=2\)</span> orbit. What is the wavelength of the photon emitted by the electron?</p>
+<p><span class="math notranslate nohighlight">\(n_1 = 3\)</span> and <span class="math notranslate nohighlight">\(n_2 = 2\)</span> therefore:</p>
+<div class="math notranslate nohighlight">
+\[\lambda_{1,2} = \frac{hc}{R_{H}} \left(\frac{1}{n_{1}^2} - \frac{1}{n_{2}^2} \right)^{-1} = 9.1176 \times 10^{-8} \left( \frac{1}{3^2} - \frac{1}{2^2} \right)^{-1} = -6.56 \times 10^{-7}\,\mathrm{m} = -656\,\mathrm{nm}\]</div>
+<p>Value is negative because energy is lost from the electron, so the wavelength of the <strong>emitted</strong> photon is 656 nm</p>
+<p><strong>Question 2</strong>: An electron in the <span class="math notranslate nohighlight">\(n=2\)</span> orbit of a hydrogen atom absorbs a photon to jump up into the <span class="math notranslate nohighlight">\(n=3\)</span> orbit. What is the wavelength of the photon absorbed by the electron?</p>
+<p><span class="math notranslate nohighlight">\(n_1 = 2\)</span> and <span class="math notranslate nohighlight">\(n_2 = 3\)</span> therefore:</p>
+<div class="math notranslate nohighlight">
+\[\lambda_{1,2} = \frac{hc}{R_{H}} \left(\frac{1}{n_{1}^2} - \frac{1}{n_{2}^2} \right)^{-1} = 9.1176 \times 10^{-8} \left( \frac{1}{2^2} - \frac{1}{3^2} \right)^{-1} = 6.56 \times 10^{-7}\,\mathrm{m} = 656\,\mathrm{nm}\]</div>
+<p>Value is positive because energy is gained by the electron, so the wavelength of the <strong>absorbed</strong> photon is 656 nm</p>
+</div></blockquote>
+<section id="hydrogen-line-series">
+<h3>Hydrogen line series<a class="headerlink" href="#hydrogen-line-series" title="Link to this heading">#</a></h3>
+<figure class="align-center" id="fighlines">
+<img alt="The energy levels in the hydrogen atom" src="_images/Hlines.jpg" />
+</figure>
+<p>Considering the energy levels in more detail, it is clear that the line spectrum of hydrogen will exhibit a number of “series”, associated with transitions to and from a given orbit. For example, transitions from the <span class="math notranslate nohighlight">\(n=3,4,\ldots,\infty\)</span> energy level to the <span class="math notranslate nohighlight">\(n=2\)</span> level cause a series of emission lines known as the <strong>Balmer series</strong>, often denoted with the letter H (see figure <a class="reference internal" href="#fighlines"><span class="std std-ref">2</span></a>). The line we considered above, when the electron jumps between the <span class="math notranslate nohighlight">\(n=3\)</span> and <span class="math notranslate nohighlight">\(n=2\)</span> orbits is part of the Balmer series. In fact, it is the first line of the Balmer series, <span class="math notranslate nohighlight">\(H\alpha\)</span>. It’s wavelength of 656 nm is in the middle of the optical part of the spectrum. The Balmer series is exactly the same series of lines observed by Kirchhoff and Bunsen. There are also series of lines in the ultraviolet, corresponding to transitions to and from the <span class="math notranslate nohighlight">\(n=1\)</span> ground state (the <strong>Lyman series</strong>) and an infrared series of lines, corresponding to transitions to and from the <span class="math notranslate nohighlight">\(n=3\)</span> orbit (the <strong>Paschen series</strong>).</p>
+<p>Look at the spacing of the energy levels in figure <a class="reference internal" href="#fighlines"><span class="std std-ref">2</span></a>, and compare it to the energy equation we derived earlier:</p>
+<div class="math notranslate nohighlight">
+\[
+E_n = - \frac{R_H}{n^2}.
+\]</div>
+<p>As <span class="math notranslate nohighlight">\(n\)</span> increases, the energies of the orbits become more closely spaced. Therefore the difference in energy, or frequency, or wavelength between successive lines in a series gets smaller as <span class="math notranslate nohighlight">\(n\)</span> increases. Eventually, the spacing of the energy levels approaches zero, and the emission or absorption lines get very closely spaced indeed. We say the series has reached its limit. So for the Balmer series this corresponds to a wavelength of</p>
+<div class="math notranslate nohighlight">
+\[
+\lambda_\mathrm{limit} = \frac{hc}{R_{H}} \left(\frac{1}{2^2} - \frac{1}{\infty^2} \right)^{-1} = 3.65 \times 10^{-7}\,\mathrm{m} = 365\,\mathrm{nm}
+\]</div>
+<figure class="align-center" id="figastar">
+<img alt="Spectrum of the star HD 162393" src="_images/HD162393.png" />
+</figure>
+<p>The spectrum of the star HD 162393 is shown in figure <a class="reference internal" href="#figastar"><span class="std std-ref">3</span></a> and the Balmer series is very clear, so too is the series limit at roughly 365 nm. There are also a couple of clear features at 589 nm (the sodium D lines) and 393 nm (the calcium K line).</p>
+</section>
+<section id="hydrogen-like-atoms">
+<h3>Hydrogen-like atoms<a class="headerlink" href="#hydrogen-like-atoms" title="Link to this heading">#</a></h3>
+<p>When we derived the energy levels for hydrogen, we set the atomic number, <span class="math notranslate nohighlight">\(Z=1\)</span>. However, you would get a similar series of energy levels for any atom consisting of a <strong>single</strong> electron orbiting a nucleus containing <span class="math notranslate nohighlight">\(Z&gt;1\)</span> protons. An example of this would be singly ionised helium. We call these <strong>hydrogen-like atoms</strong>.</p>
+<p>We can calculate the energy levels of these atoms using the same formula but with <span class="math notranslate nohighlight">\(Z&gt;1\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[
+E_{1,2} = R_Z Z^2 \left( \frac{1}{n_1^2} - \frac{1}{n_2^2} \right) 
+\]</div>
+<p>and the corresponding frequency</p>
+<div class="math notranslate nohighlight">
+\[
+\nu_{1,2} = \frac{R_Z Z^2}{h} \left( \frac{1}{n_1^2} - \frac{1}{n_2^2} \right),
+\]</div>
+<p>and wavelength</p>
+<div class="math notranslate nohighlight">
+\[
+\lambda_{1,2} = \frac{h c}{R_Z Z^2} \left( \frac{1}{n_1^2} - \frac{1}{n_2^2} \right)^{-1}.
+\]</div>
+<p>We need to remember that the value of <span class="math notranslate nohighlight">\(R_Z\)</span> will depend on the atomic mass of the nucleus. For example, for singly ionised helium we have an atomic mass of 4.0015 u (where u is the atomic mass unit = <span class="math notranslate nohighlight">\(1.66 \times 10^{-27}\)</span> kg), so the reduced mass is</p>
+<div class="math notranslate nohighlight">
+\[
+\mu = m_e \left( \frac{4.0015\,\mathrm{u}}{m_e + 4.0015\,\mathrm{u}} \right) = 0.99986 m_e.
+\]</div>
+<p>So the Rydberg energy for this atom is</p>
+<div class="math notranslate nohighlight">
+\[
+R_\mathrm{He} = \frac{\mu}{m_e} R_\infty h c = 0.99986 R_\infty h c = 2.1796 \times 10^{-18}\,\mathrm{J} = 13.604\,\mathrm{eV}.
+\]</div>
+<p>So the energy of the ground state of this atom is</p>
+<div class="math notranslate nohighlight">
+\[
+E_1 = - \frac{R_\mathrm{He} 2^2}{1^2} = -8.72 \times 10^{-18}\,\mathrm{J} = -54.4\,\mathrm{eV},
+\]</div>
+<p>hence the ionisation energy of singly ionised helium is 54.4 eV.</p>
+<p>We can also calculate the equivalent of the H<span class="math notranslate nohighlight">\(\alpha\)</span> line (i.e. the <span class="math notranslate nohighlight">\(n=3\)</span> to <span class="math notranslate nohighlight">\(n=2\)</span> transition):</p>
+<div class="math notranslate nohighlight">
+\[
+\lambda = \frac{hc}{R_\mathrm{He} 2^2} \left( \frac{1}{3^2} - \frac{1}{2^2} \right)^{-1} = 164.1\,\mathrm{nm},
+\]</div>
+<p>which is very different to the hydrogen atom, demonstrating how each element (and even each ionisation state) will have a unique set of lines!</p>
+</section>
+<section id="more-complex-atoms">
+<h3>More complex atoms<a class="headerlink" href="#more-complex-atoms" title="Link to this heading">#</a></h3>
+<figure class="align-center" id="fighelines">
+<img alt="Energy levels for neutral helium atom" src="_images/Helines.jpg" />
+</figure>
+<p>Bohr’s model is very successful in describing the line spectrum of hydrogen-like atoms. However, it is important to note that Bohr’s model atom is not correct. Although the angular momentum is quantised, it is not quantised in the way suggested by Neils Bohr. To some extent, it is a matter of good luck that we obtained the correct energy level diagram for hydrogen! To calculate the energy level of more complex atoms, it is necessary to use the complete quantum theory, and to account for the interactions between electrons, as well as between the electron and the nucleus. This calculation rapidly becomes extremely complex, and the number of possible energy levels grows rapidly as the number of electrons in the atom rises. Figure <a class="reference internal" href="#fighelines"><span class="std std-ref">4</span></a> shows a simplified energy level diagram for atomic helium (i.e. not the singly ionised version we just discussed). Even with a single extra electron, the energy level diagram is already much more complex, and there are many more possible transitions with corresponding emission and absorption lines.</p>
+</section>
+</section>
+<section id="the-kirchhoff-bunsen-laws">
+<h2>The Kirchhoff-Bunsen laws<a class="headerlink" href="#the-kirchhoff-bunsen-laws" title="Link to this heading">#</a></h2>
+<p>We are now in a position to understand the Kirchhoff-Bunsen laws, which describe what kind of spectrum will be seen from a given source.</p>
+<ul class="simple">
+<li><p>A hot dense gas or hot solid produces a continuum spectrum with no spectral lines – Since a solid is made of atoms, why don’t solids also emit a line spectrum? The answer is that <strong>interactions</strong> between the closely spaced atoms change the energy levels available to the electrons, so that electrons can have a large range of energies. As a result, the object can emit or absorb light across a large range of wavelengths – If the body is in thermal equilibrium, this spectrum is described by the Planck curve.</p></li>
+<li><p>A hot, diffuse gas produces emission lines. Because the gas is hot, electrons exist in excited states. When the electrons decay to lower energy orbits the energy lost is carried away by a single photon. This photon can only have certain, discrete energies, corresponding to the differences in energy between allowed orbits.</p></li>
+<li><p>A cool, diffuse gas in front of a continuous spectrum source (a hot solid or dense gas) produces absorption lines in the continuous spectrum. Absorption lines are produced when an electron makes a transition from a lower energy orbit to a higher energy orbit. If a photon in the continuous spectrum has exactly the right amount of energy, equal to the energy difference between two orbits, that photon can be absorbed and the electron makes the transition to a higher orbit. The cool diffuse gas thus absorbs light from the continuous spectrum, but only at discrete wavelengths. This produces an absorption line spectrum.</p></li>
+</ul>
+</section>
+<section id="the-use-of-spectral-lines">
+<h2>The use of spectral lines<a class="headerlink" href="#the-use-of-spectral-lines" title="Link to this heading">#</a></h2>
+<p>It turns out that the presence of absorption and emission lines in the spectra of astrophysical objects is one of the most powerful tools available to astronomers. We can use the lines to measure velocities, using the Doppler effect. The wavelengths of lines act as fingerprints for the material in an object. What we will look at in the next lecture is that the relative strengths of these absorption lines depends upon the physical properties of the emitting gas. These properties (temperature, density and pressure) can be determined by a careful examination of spectral lines. We will see that the strengths of the spectral lines (and thus the explanation for the Harvard spectral sequence) is strongly dependent on the temperature; giving us yet more ways of measuring the temperature of astrophysical objects!</p>
+</section>
+<section id="summary">
+<h2>Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p>Ernest Rutherford showed that the atom is composed of a small but massive nucleus, surrounded by electrons, but his model of the atom was unstable and did not predict spectral lines</p></li>
+<li><p>Niels Bohr created a “semi-classical” model of the atom, but assuming that the angular momentum of the electrons is quantised</p></li>
+<li><p>This forces electrons into specific orbits and hence creates a stable atom. It also naturally explains spectral lines as a result of electrons moving between discrete energy levels</p></li>
+<li><p>For hydrogen (<span class="math notranslate nohighlight">\(Z=1\)</span>) or hydrogen-like (<span class="math notranslate nohighlight">\(Z&gt;1\)</span> but a single electron) atoms the energy of orbit n is given by:</p></li>
+</ul>
+<div class="math notranslate nohighlight">
+\[
+E_n = - \frac{R_Z Z^2}{n^2}
+\]</div>
+<p>Where <span class="math notranslate nohighlight">\(R_Z\)</span> is the Rydberg energy of the atom:</p>
+<div class="math notranslate nohighlight">
+\[
+R_Z = \frac{\mu}{m_e} R_\infty h c
+\]</div>
+<p>And the reduced mass is</p>
+<div class="math notranslate nohighlight">
+\[
+\mu = m_e \left( \frac{M}{m_e + M} \right)
+\]</div>
+<ul class="simple">
+<li><p>We can use these relationships to calculate the energy, frequency and wavelength of a photon emitted or absorbed by an electron moving between energy levels (in a hydrogen-like atom):</p></li>
+</ul>
+<div class="math notranslate nohighlight">
+\[
+E_{1,2} = R_Z Z^2 \left( \frac{1}{n_1^2} - \frac{1}{n_2^2} \right) 
+\]</div>
+<div class="math notranslate nohighlight">
+\[
+\nu_{1,2} = \frac{R_Z Z^2}{h} \left( \frac{1}{n_1^2} - \frac{1}{n_2^2} \right)
+\]</div>
+<div class="math notranslate nohighlight">
+\[
+\lambda_{1,2} = \frac{h c}{R_Z Z^2} \left( \frac{1}{n_1^2} - \frac{1}{n_2^2} \right)^{-1}
+\]</div>
+<ul class="simple">
+<li><p>Transitions to the <span class="math notranslate nohighlight">\(n=1\)</span> orbit create the Lyman (Ly) series of lines in the UV. Transitions to the <span class="math notranslate nohighlight">\(n=2\)</span> orbit create the Balmer (H) series of lines in the optical and to the <span class="math notranslate nohighlight">\(n=3\)</span> orbit create the Paschen (Pa) series of lines in the IR</p></li>
+<li><p>Lines are then labelled with greek letters from longest to shortest wavelength (e.g. H<span class="math notranslate nohighlight">\(\alpha\)</span> caused by transition from <span class="math notranslate nohighlight">\(n=3\)</span> to <span class="math notranslate nohighlight">\(n=2\)</span> orbits, H<span class="math notranslate nohighlight">\(\beta\)</span> from <span class="math notranslate nohighlight">\(n=4\)</span> to <span class="math notranslate nohighlight">\(n=2\)</span> transition etc.)</p></li>
+<li><p>These series reach a limit as the energy levels get closer together</p></li>
+<li><p>The Bohr model cannot accurately describe more complex atoms (with more than one electron), but the same principles apply (lines are created by electrons moving between orbits)</p></li>
+<li><p>More complex atoms have a huge number of possible energy levels leading to many lines in their spectra</p></li>
+<li><p>We can use the Bohr model of the atom to explain the Kirchhoff-Bunsen rules:</p>
+<ul>
+<li><p>Dense gases or solid objects contain so many atoms, so closely spaced that our isolated atom assumption breaks down as we instead get emission over a wide range of wavelengths. If it is in thermal equilibrium we will get a black body spectrum</p></li>
+<li><p>Hot, low density gas contains atoms with electrons in high energy orbits. These electrons can de-excite to lower energy orbits and emit a photon with the exact energy as the difference between the orbits, creating an emission line spectrum</p></li>
+<li><p>A cool, low density gas contains atoms with electrons in low energy orbits. These can absorb light travelling through the gas, but only if the photon has exactly the same energy as the difference between orbits, creating an absorption line spectrum</p></li>
+</ul>
+</li>
+</ul>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="Astronomical_spectroscopy.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Lecture 10: Astronomical spectroscopy</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="Line_strengths.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Lecture 12: Line strengths</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rutherford-model-of-the-atom">Rutherford model of the atom</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#niels-bohr-and-the-semi-classical-atom">Niels Bohr and the ‘semi-classical’ atom</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#energy-levels-of-electrons-in-the-bohr-atom">Energy levels of electrons in the Bohr atom</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#atomic-lines-of-hydrogen">Atomic lines of hydrogen</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#hydrogen-line-series">Hydrogen line series</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#hydrogen-like-atoms">Hydrogen-like atoms</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#more-complex-atoms">More complex atoms</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-kirchhoff-bunsen-laws">The Kirchhoff-Bunsen laws</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-use-of-spectral-lines">The use of spectral lines</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Dr Steven Parsons
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

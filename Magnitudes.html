@@ -1,0 +1,781 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Lecture 4: Magnitudes &#8212; MPS138 Autumn semester course notes</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css?v=be8a1c11" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'Magnitudes';</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Lecture 5: Problems class 1" href="Problems_1.html" />
+    <link rel="prev" title="Lecture 3: The brightness of stars" href="The_brightness_of_stars.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="Welcome.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo.png" class="logo__image only-light" alt="MPS138 Autumn semester course notes - Home"/>
+    <script>document.write(`<img src="_static/logo.png" class="logo__image only-dark" alt="MPS138 Autumn semester course notes - Home"/>`);</script>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="Welcome.html">
+                    Welcome to MPS 138
+                </a>
+            </li>
+        </ul>
+        <ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="Introduction.html">Lecture 1: Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Astronomical_distances.html">Lecture 2: Astronomical distances</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_brightness_of_stars.html">Lecture 3: The brightness of stars</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Lecture 4: Magnitudes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_1.html">Lecture 5: Problems class 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_continuum_radiation_1.html">Lecture 6: Thermal continuum radiation 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_continuum_radiation_2.html">Lecture 7: Thermal continuum radiation 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_properties_of_matter.html">Lecture 8: Thermal properties of matter</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_2.html">Lecture 9: Problems class 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Astronomical_spectroscopy.html">Lecture 10: Astronomical spectroscopy</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_Bohr_model_of_the_atom.html">Lecture 11: The Bohr model of the atom</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Line_strengths.html">Lecture 12: Line strengths</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_3.html">Lecture 13: Problems class 3</a></li>
+<li class="toctree-l1"><a class="reference internal" href="HR_diagrams.html">Lecture 14: HR diagrams</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_motion_of_celestial_bodies.html">Lecture 15: The motion of celestial bodies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Gravitational_astrophysics_1.html">Lecture 16: Gravitational astrophysics 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Gravitational_astrophysics_2.html">Lecture 17: Gravitational astrophysics 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Measuring_masses_1.html">Lecture 18: Measuring masses 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Measuring_masses_2.html">Lecture 19: Measuring masses 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_4.html">Lecture 20: Problems class 4</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Stellar_properties_and_lifetimes.html">Lecture 21: Stellar properties and lifetimes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Putting_it_all_together.html">Lecture 22: Putting it all together</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book/issues/new?title=Issue%20on%20page%20%2FMagnitudes.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/Magnitudes.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Lecture 4: Magnitudes</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#photometry">Photometry</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#filters">Filters</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#magnitudes">Magnitudes</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#zeropoints">Zeropoints</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#colours">Colours</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#apparent-and-absolute-magnitudes">Apparent and absolute magnitudes</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="lecture-4-magnitudes">
+<h1>Lecture 4: Magnitudes<a class="headerlink" href="#lecture-4-magnitudes" title="Link to this heading">#</a></h1>
+<p>In this lecture we will look at how fluxes and luminosities are actually measured. We will also introduce the magnitude system for brightnesses and see how to convert between these and fluxes/luminosities.</p>
+<section id="photometry">
+<h2>Photometry<a class="headerlink" href="#photometry" title="Link to this heading">#</a></h2>
+<p>Last time we introduced the idea of (monochromatic and bolometric) fluxes and luminosities and saw how they relate to each other. But we haven’t seen how these values are measured in practice. The technique used for measuring the brightness of astronomical objects is called <strong>photometry</strong>. Recall:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\begin{split}F_{\nu} = \lim_{\substack{
+	\Delta A \to 0 \\
+ 	\Delta\nu \to 0 \\ 
+	\Delta t \to 0}} \frac{\Delta E}{\Delta t\, \Delta A\, \Delta\nu}\end{split}
+\end{split}\]</div>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\begin{split}F_{\lambda} = \lim_{\substack{
+	\Delta A \to 0 \\
+ 	\Delta\lambda \to 0 \\ 
+	\Delta t \to 0}} \frac{\Delta E}{\Delta t\, \Delta A\, \Delta\lambda}\end{split}
+\end{split}\]</div>
+<p>In an ideal case we want to make all these values infinitesimally small. But this is not practical in reality and so we need to correct for the finite values of these numbers. In other words: monochromatic fluxes are a measurement of the energy received per unit time, per unit area, per unit frequency/wavelength.</p>
+<p>So if we look at a star with a telescope <span class="math notranslate nohighlight">\(\Delta t\)</span> is just the exposure time of our camera and <span class="math notranslate nohighlight">\(\Delta A\)</span> is just the area of the telescope mirror. But what about <span class="math notranslate nohighlight">\(\Delta E\)</span> and <span class="math notranslate nohighlight">\(\Delta \nu\)</span>/<span class="math notranslate nohighlight">\(\Delta \lambda\)</span>? How can we measure the energy received by a telescope? And how do we know the frequency/wavelength of this energy?</p>
+<section id="filters">
+<h3>Filters<a class="headerlink" href="#filters" title="Link to this heading">#</a></h3>
+<figure class="align-center" id="figjcfilts">
+<img alt="The transmission curves of the Johnson-Cousins filters" src="_images/JC_filters.png" />
+</figure>
+<p>In order to ensure that our telescope is only sensitive to light at specific frequencies/wavelengths we use filters. These are specially designed pieces of glass that are placed in front of the camera and either let through or block light, depending on its frequency/wavelength in order to measure a monochromatic flux.</p>
+<p>An example filter set is shown in figure <a class="reference internal" href="#figjcfilts"><span class="std std-ref">1</span></a> (the widely used Johnson-Cousins filter set). There are dozens (if not hundreds) of different filters used in astronomy, covering a wide range of different wavelengths, extending well beyond the visible. These are also commonly referred to as ‘wavebands’ or just ‘bands’ for short. For example, if you look at  figure <a class="reference internal" href="#figjcfilts"><span class="std std-ref">1</span></a> you can see that the Johnson-Cousins U band will only let light with wavelengths between 3000-4000Å through (note 1 Å = 10 nm and is a common wavelength unit in the optical) and blocks light of all other wavelengths.</p>
+<figure class="align-center" id="figfilt">
+<img alt="Transmission curve of an idealised filter" src="_images/perfect_filter.png" />
+</figure>
+<p>Let’s consider the idealised filter shown in figure <a class="reference internal" href="#figfilt">2</a>. It has a central (average) wavelength of <span class="math notranslate nohighlight">\(\lambda_c = 600\)</span> nm and a width of <span class="math notranslate nohighlight">\(\Delta \lambda = 100\)</span> nm. So only light between 550-650 nm will be recorded. We now have our value for <span class="math notranslate nohighlight">\(\Delta \lambda\)</span>, the width of the filter! We can convert this to <span class="math notranslate nohighlight">\(\Delta \nu\)</span> if we need, using the equation we derived last time. For our ideal filter this is:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}\begin{eqnarray}
+\Delta \nu &amp; = &amp; \frac{c}{\lambda^2} \Delta \lambda \\
+\Delta \nu &amp; = &amp; \frac{3 \times 10^8}{(600 \times 10^-9)^2} \times (100 \times 10^9) \\
+\Delta \nu &amp; = &amp; 8.3 \times 10^{13}\,\mathrm{Hz}
+\end{eqnarray}\end{split}\]</div>
+<p>Note how we need to use SI units to make this conversion.</p>
+<p>So the value missing to calculate fluxes is <span class="math notranslate nohighlight">\(\Delta E\)</span>, the total energy received. Our camera will record the total number of photons that it received during an exposure, so we need to convert from ‘’number of photons’’ to total energy received.</p>
+<p>Firstly, we need to account for the fact that our telescope+camera system won’t be perfect and will only record a fraction (<span class="math notranslate nohighlight">\(\eta\)</span>) of the total number of photons that fell on it (i.e. it has a efficiency of <span class="math notranslate nohighlight">\(\eta\)</span>). Therefore, if we detect <span class="math notranslate nohighlight">\(N\)</span> photons, the total number of photons which fell on our telescope was <span class="math notranslate nohighlight">\(N / \eta\)</span>. On average the photons will have a wavelength of <span class="math notranslate nohighlight">\(\lambda_c\)</span>, therefore the average energy of a photon will be:</p>
+<div class="math notranslate nohighlight">
+\[
+E = h \nu = \frac{h c}{\lambda_c}
+\]</div>
+<p>And hence the total energy which arrived will be:</p>
+<div class="math notranslate nohighlight">
+\[
+\Delta E = \frac{N h c}{\eta \lambda_c}
+\]</div>
+<p>And we finally have everything we need to calculate the monochromatic flux! Note that since we want <span class="math notranslate nohighlight">\(\Delta E\)</span> in Joules we need to convert <span class="math notranslate nohighlight">\(\lambda_c\)</span> into meters before using it in this equation.</p>
+<blockquote>
+<div><p><strong>Question</strong>: Our idealised filter is placed on a 4 m diameter telescope. The efficiency of the telescope+camera is 80%. If we record 4000 photons from a star in 100 seconds, what is the monochromatic flux of this star?</p>
+<div class="math notranslate nohighlight">
+\[
+  \Delta E = \frac{N h c}{\eta \lambda_c} = \frac{4000 \times (6.6 \times 10^{-34}) \times (3.0 \times 10^8)}{0.8 \times (600 \times 10^{-9})} = 1.7 \times 10^{-15}\,\mathrm{J}
+  \]</div>
+<div class="math notranslate nohighlight">
+\[\Delta T = 100\,\mathrm{s}\]</div>
+<div class="math notranslate nohighlight">
+\[\Delta A = \pi R^2 = 3.1 \times 2^2 = 12.6\,\mathrm{m}^2\]</div>
+<div class="math notranslate nohighlight">
+\[\Delta \lambda = 100\,\mathrm{nm}\]</div>
+<p>Therefore:</p>
+<div class="math notranslate nohighlight">
+\[
+  F_\lambda = \frac{\Delta E}{\Delta t \Delta A \Delta \lambda} = \frac{1.7 \times 10^{-15}}{100 \times 12.6 \times 100}
+  \]</div>
+<div class="math notranslate nohighlight">
+\[ F_\lambda = 1.3 \times 10^{-20}\,\mathrm{W}\,\mathrm{m}^{-2}\,\mathrm{nm}^{-1}\]</div>
+<p>Note the units! Because we kept <span class="math notranslate nohighlight">\(\Delta \lambda\)</span> in nm our final answer is in this unit.</p>
+</div></blockquote>
+</section>
+</section>
+<section id="magnitudes">
+<h2>Magnitudes<a class="headerlink" href="#magnitudes" title="Link to this heading">#</a></h2>
+<p>Fluxes are extremely useful values (they are <em>absolute</em> and <em>linear</em>) and we will be using them many times throughout this module. But they are a bit unwieldy. What does <span class="math notranslate nohighlight">\(1.3 \times 10^{-20}\)</span> W m<span class="math notranslate nohighlight">\(^{-2}\)</span> nm<span class="math notranslate nohighlight">\(^{-1}\)</span> really mean? Is this a bright star? A hot star? How does it compare to other stars we might be familiar with? Instead, astronomers use the <strong>magnitude system</strong> to get a better idea of how the brightnesses of stars compare. Warning: astronomy uses a lot of crazy units, but this has got to be one of the worst!</p>
+<p>The scale upon which magnitude is now measured has its origin in the ancient Greek practice of dividing those stars visible to the naked eye into six magnitudes. The brightest stars were said to be of first magnitude (<span class="math notranslate nohighlight">\(m = 1\)</span>), while the faintest were of sixth magnitude (<span class="math notranslate nohighlight">\(m = 6\)</span>), the limit of human visual perception (without the aid of a telescope). However, in terms of the amount of energy received, a sixth magnitude star is not 6 times fainter than a first magnitude star, but more like 100 times fainter, due to the eye’s non-linear response to light.</p>
+<p>The magnitude system was formalised by English astronomer Norman Pogson in 1856. He proposed that a 6th magnitude star should be precisely 100 times fainter than a 1st magnitude star. This means that each change in magnitude corresponds to a change in brightness of <span class="math notranslate nohighlight">\(100^{1/5} = 2.512\)</span>. The magnitude range was also extended to brighter and fainter values.</p>
+<p>For example:</p>
+<ul class="simple">
+<li><p>A star of magnitude 2 is <span class="math notranslate nohighlight">\(2.512^1=2.512\)</span> times fainter than a star of magnitude 1</p></li>
+<li><p>A star of magnitude 6 is <span class="math notranslate nohighlight">\(2.512^2=6.310\)</span> times fainter than a star of magnitude 4</p></li>
+<li><p>A star of magnitude 25 is <span class="math notranslate nohighlight">\(2.512^5=100\)</span> times fainter than a star of magnitude 20</p></li>
+</ul>
+<p>Note how it is only the magnitude difference that determines the brightness ratio of two stars, not the absolute value of their magnitudes. Also, note that <strong>smaller magnitudes mean brighter stars</strong>. Getting this the wrong way round is a classic mistake. The smaller the magnitude, the brighter the star.</p>
+<p>More formally, we can relate the brightness ratio to the difference in magnitudes using <strong>Pogson’s equation</strong>:</p>
+<div class="math notranslate nohighlight">
+\[
+\frac{F_1}{F_2} = 2.512^{-(m_1 - m_2)}
+\]</div>
+<p>Here the fluxes can be either <span class="math notranslate nohighlight">\(F_\lambda\)</span>, <span class="math notranslate nohighlight">\(F_\nu\)</span> or bolometric, so long as they are a linear measurement of the brightness of the stars (and of course <span class="math notranslate nohighlight">\(F_1\)</span> and <span class="math notranslate nohighlight">\(F_2\)</span> should be in the same units). Note the minus symbol in the exponent ensures that smaller magnitudes are brighter.</p>
+<p>Taking the logarithm of Pogson’s equation gives:</p>
+<div class="math notranslate nohighlight">
+\[
+\log_{10} \left( \frac{F_1}{F_2} \right) = -(m_1 - m_2) \log_{10}(2.512) = -0.4(m_1 - m_2)
+\]</div>
+<p>Or more conveniently:</p>
+<div class="math notranslate nohighlight">
+\[
+\frac{F_1}{F_2} = 10^{-0.4(m_1 - m_2)}
+\]</div>
+<div class="math notranslate nohighlight">
+\[
+m_1 - m_2 = -2.5 \log_{10} \left( \frac{F_1}{F_2} \right)
+\]</div>
+<blockquote>
+<div><p><strong>Question</strong>: A star is 10 times brighter than another. What is the magnitude difference?</p>
+<div class="math notranslate nohighlight">
+\[
+  m_1 - m_2 = -2.5 \log_{10}(10) = -2.5
+  \]</div>
+<p>So the magnitude difference is 2.5</p>
+</div></blockquote>
+<section id="zeropoints">
+<h3>Zeropoints<a class="headerlink" href="#zeropoints" title="Link to this heading">#</a></h3>
+<p>We have seen that magnitudes are a relative scale, that depends on the flux ratio of stars. It therefore makes sense to define a zero point, i.e. to choose a star that represents a magnitude of 0. We can then measure the magnitudes of all other stars relative to this.</p>
+<p>The bright star Vega was chosen as the primary <em>standard star</em> and therefore, by definition, has a magnitude of exactly. Since then, many more standard stars have been used to calibrate the magnitude scale:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}\begin{eqnarray}
+m_1 - m_\mathrm{std} &amp; = &amp; -2.5 \log_{10} \left( \frac{F_1}{F_\mathrm{std}} \right) \\
+m_1 &amp; = &amp; m_\mathrm{std} + 2.5 \log_{10}(F_\mathrm{std}) - 2.5 \log_{10}(F_1)
+\end{eqnarray}\end{split}\]</div>
+<p>The two first terms on the right-hand side of this equation are collected together to create the zero point:</p>
+<div class="math notranslate nohighlight">
+\[
+ZP = m_\mathrm{std} + 2.5 \log_{10}(F_\mathrm{std})
+\]</div>
+<p>Finally giving:</p>
+<div class="math notranslate nohighlight">
+\[
+m = -2.5 \log_{10}(F) + ZP
+\]</div>
+<p>So we can observe a standard star to measure <span class="math notranslate nohighlight">\(ZP\)</span> and use this to convert flux measurements of other stars directly into magnitudes. The value of <span class="math notranslate nohighlight">\(ZP\)</span> will depend on our telescope, the filter we are using etc. so we need to observe a standard with whatever setup we are using.</p>
+<p>Magnitudes are measured in the same way as monochromatic fluxes - i.e. using filters. We denote which filter the magnitude corresponds to with a subscript. For example:</p>
+<ul class="simple">
+<li><p>A star with <span class="math notranslate nohighlight">\(m_U = 5.6\)</span> has a magnitude of 5.6 in the <span class="math notranslate nohighlight">\(U\)</span> band</p></li>
+<li><p>A star with <span class="math notranslate nohighlight">\(m_V= 15.6\)</span> has a magnitude of 15.6 in the <span class="math notranslate nohighlight">\(V\)</span> band</p></li>
+</ul>
+<p>By definition Vega has a magnitude of 0 in every band. You may already see how this can distort things, since in reality Vega will not emit uniformly across all wavelengths, so the zero point will be different for every filter!</p>
+</section>
+<section id="colours">
+<h3>Colours<a class="headerlink" href="#colours" title="Link to this heading">#</a></h3>
+<p>As well as comparing magnitudes between stars, we can also compare the magnitudes of the same star, but in different filters. Known as <strong>colour indices</strong> (or ‘’colour’’ for short). For example:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}\begin{eqnarray}
+m_B - m_V = B-V &amp;=&amp; -2.5 \log_{10}(F_B) + ZP_B + 2.5 \log_{10}(F_V) - ZP_V \\
+B-V &amp;=&amp; 2.5 \log_{10} \left( \frac{F_V}{F_B} \right) + \mathrm{const}
+\end{eqnarray}\end{split}\]</div>
+<p>Colours are given in terms of the shorter wavelength filter minus the longer wavelength filter. The colour tells us about the ratio of the fluxes in these two bands. We’ll see in lecture 6 how this can provide valuable information about the temperatures of stars! Notice also that colour is independent of distance, so it is an intrinsic property of a star.</p>
+<p>Since Vega has a magnitude of zero in all bands, it will also always have a colour of 0, regardless of what filters are used. Any star with a colour <span class="math notranslate nohighlight">\(&lt;0\)</span> is ‘’bluer’’ than Vega, since it is brighter (smaller magnitude) in the shorter wavelength band. A star with a colour <span class="math notranslate nohighlight">\(&gt;0\)</span> is ‘’redder’’ than Vega since it is brighter in the longer wavelength band. For reference, the Sun has <span class="math notranslate nohighlight">\(B-V=0.6\)</span> mags and is therefore redder than Vega.</p>
+</section>
+<section id="apparent-and-absolute-magnitudes">
+<h3>Apparent and absolute magnitudes<a class="headerlink" href="#apparent-and-absolute-magnitudes" title="Link to this heading">#</a></h3>
+<p>So far we have just discuss the magnitudes of stars as seen from here on Earth. These are known as <strong>apparent magnitudes</strong> and since they are related to fluxes, they will be a property of both the source and the distance. The inverse square law tells us that a star could have a faint apparent magnitude either because it is intrinsically faint, or because it is very far away.</p>
+<p>We would like a measure of intrinsic brightness for the magnitude scale; the magnitude equivalent of luminosity. This measure, which we will call the <strong>absolute magnitude</strong>, is defined as ‘’the magnitude an object would have, if it were 10 parsecs away’’. We can therefore relate apparent and absolute magnitudes using the inverse square law:</p>
+<div class="math notranslate nohighlight">
+\[
+\frac{F_d}{F_\mathrm{10\,pc}} = \frac{L/4 \pi d^2}{L/4 \pi 10^2} = \left( \frac{10}{d} \right)^2
+\]</div>
+<p>Combining this with Pogson’s equation gives:</p>
+<div class="math notranslate nohighlight">
+\[
+m_d - m_\mathrm{10\,pc} = -2.5 \log_{10} \left( \left(\frac{10}{d}\right)^2 \right)
+\]</div>
+<p>which simplifies to:</p>
+<div class="math notranslate nohighlight">
+\[
+m - M = 5 \log_{10}\left( \frac{d}{10} \right)
+\]</div>
+<p>In this equation the distance <span class="math notranslate nohighlight">\(d\)</span> must be in parsecs. We use lower case <span class="math notranslate nohighlight">\(m\)</span> to denote apparent magnitude and upper case <span class="math notranslate nohighlight">\(M\)</span> to denote absolute magnitude. These magnitudes must be in the same band. The term <span class="math notranslate nohighlight">\(m-M\)</span> is also known as the <strong>distance modulus</strong>.</p>
+<blockquote>
+<div><p><strong>Question 1</strong>: The star Procyon has an apparent magnitude in the <span class="math notranslate nohighlight">\(V\)</span> band of <span class="math notranslate nohighlight">\(m_V=0.38\)</span> mags, and an absolute magnitude in the <span class="math notranslate nohighlight">\(V\)</span> band of <span class="math notranslate nohighlight">\(M_V=2.66\)</span> mags. What is the distance to this star in parsecs?</p>
+<div class="math notranslate nohighlight">
+\[
+  m_V - M_V = 0.38 - 2.66 = -2.28 = 5 \log_{10}\left( \frac{d}{10} \right)
+  \]</div>
+<div class="math notranslate nohighlight">
+\[ -0.456 = \log_{10}\left( \frac{d}{10} \right) \]</div>
+<div class="math notranslate nohighlight">
+\[ 10^{-0.456} = \frac{d}{10} = 0.35\]</div>
+<div class="math notranslate nohighlight">
+\[d = 3.5\,\mathrm{pc}\]</div>
+<p><strong>Question 2</strong>: Procyon has an apparent magnitude in the <span class="math notranslate nohighlight">\(B\)</span> band of <span class="math notranslate nohighlight">\(m_B=0.80\)</span> mags. Is this star bluer or redder than Vega?</p>
+<p><span class="math notranslate nohighlight">\(B-V = 0.80 - 0.38 = 0.42\)</span> mags. This is <span class="math notranslate nohighlight">\(&gt;0\)</span>, so Procyon is redder than Vega</p>
+<p><strong>Question 3</strong>: What is the absolute magnitude of Procyon in the B band?</p>
+<p><span class="math notranslate nohighlight">\(B-V = 0.42 = M_B - M_V \rightarrow M_B = 0.42 + M_V = 0.42 + 2.66 = 3.08\)</span> mags (colour is independent of distance, so <span class="math notranslate nohighlight">\(m_B-m_V\)</span> is the same as <span class="math notranslate nohighlight">\(M_B-M_V\)</span>).</p>
+</div></blockquote>
+</section>
+</section>
+<section id="summary">
+<h2>Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p>Photometry is the method used to measure monochromatic fluxes and magnitudes. This involves placing a filter in front of the detector, that only lets through light of specific wavelengths/frequencies</p></li>
+<li><p>After accounting for the amount of time, telescope size, wavelength range of the filter and the overall efficiency of a telescope+camera system, the amount of photons detected tells us the monochromatic flux</p></li>
+<li><p>Fluxes are an <em>absolute</em> and <em>linear</em> scale, but astronomers often measure brightness using magnitudes instead (which are a <em>relative</em> and <em>logarithmic</em> scale)</p></li>
+<li><p>Magnitudes work backwards, with each successive magnitude 2.512 times fainter (Pogson’s equation):</p></li>
+</ul>
+<div class="math notranslate nohighlight">
+\[
+\frac{F_1}{F_2} = 2.512^{-(m_1 - m_2)}
+\]</div>
+<ul class="simple">
+<li><p>Magnitudes (<span class="math notranslate nohighlight">\(m\)</span>) and monochromatic fluxes (<span class="math notranslate nohighlight">\(F\)</span>) are related via:</p></li>
+</ul>
+<div class="math notranslate nohighlight">
+\[
+m = -2.5 \log_{10}(F) + ZP
+\]</div>
+<p>where <span class="math notranslate nohighlight">\(ZP\)</span> is the zero point for that filter (designed so that the star Vega will have <span class="math notranslate nohighlight">\(m=0\)</span>)</p>
+<ul class="simple">
+<li><p>We can measure the magnitude of a star in different bands, then compare them to determine the colour index (or ‘’colour’’) of the star (magnitude in shorter wavelength band - magnitude in longer wavelength band)</p></li>
+<li><p>Stars with colours <span class="math notranslate nohighlight">\(&lt;0\)</span> are ‘’bluer’’ than Vega, while stars with colours <span class="math notranslate nohighlight">\(&gt;0\)</span> are ‘’redder’’ than Vega.</p></li>
+<li><p>The magnitude of a star as measured from here on Earth is the apparent magnitude (<span class="math notranslate nohighlight">\(m\)</span>)</p></li>
+<li><p>The absolute magnitude (<span class="math notranslate nohighlight">\(M\)</span>) of a star is the apparent magnitude it would have if the star were at a distance (<span class="math notranslate nohighlight">\(d\)</span>) of 10 parsecs:</p></li>
+</ul>
+<div class="math notranslate nohighlight">
+\[
+m - M = 5 \log_{10} \left( \frac{d}{10} \right)
+\]</div>
+<p>Remembering that the distance must be in units of parsecs</p>
+<ul class="simple">
+<li><p>The difference between the apparent and absolute magnitudes of a star (<span class="math notranslate nohighlight">\(m-M\)</span>) is known as the distance modulus of the star</p></li>
+</ul>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="The_brightness_of_stars.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Lecture 3: The brightness of stars</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="Problems_1.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Lecture 5: Problems class 1</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#photometry">Photometry</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#filters">Filters</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#magnitudes">Magnitudes</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#zeropoints">Zeropoints</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#colours">Colours</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#apparent-and-absolute-magnitudes">Apparent and absolute magnitudes</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Dr Steven Parsons
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

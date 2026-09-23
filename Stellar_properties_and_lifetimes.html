@@ -1,0 +1,862 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Lecture 21: Stellar properties and lifetimes &#8212; MPS138 Autumn semester course notes</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css?v=be8a1c11" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'Stellar_properties_and_lifetimes';</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Lecture 22: Putting it all together" href="Putting_it_all_together.html" />
+    <link rel="prev" title="Lecture 20: Problems class 4" href="Problems_4.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="Welcome.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo.png" class="logo__image only-light" alt="MPS138 Autumn semester course notes - Home"/>
+    <script>document.write(`<img src="_static/logo.png" class="logo__image only-dark" alt="MPS138 Autumn semester course notes - Home"/>`);</script>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="Welcome.html">
+                    Welcome to MPS 138
+                </a>
+            </li>
+        </ul>
+        <ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="Introduction.html">Lecture 1: Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Astronomical_distances.html">Lecture 2: Astronomical distances</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_brightness_of_stars.html">Lecture 3: The brightness of stars</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Magnitudes.html">Lecture 4: Magnitudes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_1.html">Lecture 5: Problems class 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_continuum_radiation_1.html">Lecture 6: Thermal continuum radiation 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_continuum_radiation_2.html">Lecture 7: Thermal continuum radiation 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Thermal_properties_of_matter.html">Lecture 8: Thermal properties of matter</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_2.html">Lecture 9: Problems class 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Astronomical_spectroscopy.html">Lecture 10: Astronomical spectroscopy</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_Bohr_model_of_the_atom.html">Lecture 11: The Bohr model of the atom</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Line_strengths.html">Lecture 12: Line strengths</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_3.html">Lecture 13: Problems class 3</a></li>
+<li class="toctree-l1"><a class="reference internal" href="HR_diagrams.html">Lecture 14: HR diagrams</a></li>
+<li class="toctree-l1"><a class="reference internal" href="The_motion_of_celestial_bodies.html">Lecture 15: The motion of celestial bodies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Gravitational_astrophysics_1.html">Lecture 16: Gravitational astrophysics 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Gravitational_astrophysics_2.html">Lecture 17: Gravitational astrophysics 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Measuring_masses_1.html">Lecture 18: Measuring masses 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Measuring_masses_2.html">Lecture 19: Measuring masses 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Problems_4.html">Lecture 20: Problems class 4</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Lecture 21: Stellar properties and lifetimes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Putting_it_all_together.html">Lecture 22: Putting it all together</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book/issues/new?title=Issue%20on%20page%20%2FStellar_properties_and_lifetimes.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/Stellar_properties_and_lifetimes.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Lecture 21: Stellar properties and lifetimes</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#empirical-relationships">Empirical relationships</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-mass-radius-relationship">The mass-radius relationship</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-mass-spectral-type-relationship">The mass-spectral type relationship</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-mass-luminosity-relationship">The mass-luminosity relationship</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-powers-the-sun">What powers the Sun?</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#chemical-reactions">Chemical reactions?</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#gravitational-contraction">Gravitational contraction?</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#nuclear-fusion">Nuclear fusion?</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-proton-proton-chain">The proton-proton chain</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#can-fusion-power-the-sun">Can fusion power the Sun?</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solar-neutrinos">Solar neutrinos</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-lifetimes-of-stars">The lifetimes of stars</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="lecture-21-stellar-properties-and-lifetimes">
+<h1>Lecture 21: Stellar properties and lifetimes<a class="headerlink" href="#lecture-21-stellar-properties-and-lifetimes" title="Link to this heading">#</a></h1>
+<p>We have spent almost all of this semester learning about how we measure the properties of stars, both theoretically and observationally. We also saw that binaries give us an excellent opportunity to directly measure the properties of stars across the HR diagram.</p>
+<p>In this lecture we are going to bring these topics together and look in detail at how the mass of a star affects its properties. We are going to focus on main sequence stars in this lecture, since these are by far the most common and hence are the ones we know the most about. So everything we talk about in today’s lecture is only valid on the main sequence.</p>
+<section id="empirical-relationships">
+<h2>Empirical relationships<a class="headerlink" href="#empirical-relationships" title="Link to this heading">#</a></h2>
+<p>We will now look at some of the empirically measured relationships between the mass of a star and its various other properties.</p>
+<section id="the-mass-radius-relationship">
+<h3>The mass-radius relationship<a class="headerlink" href="#the-mass-radius-relationship" title="Link to this heading">#</a></h3>
+<p>Observations from eclipsing binaries show that <em>on the main sequence</em> there is a strong relationship between the mass and radius of a star:</p>
+<div class="math notranslate nohighlight">
+\[
+\frac{R}{R_\odot} \approx \left( \frac{M}{M_\odot} \right)^{0.7}
+\]</div>
+<p>The exact value of the exponent changes slightly, from around 0.8 at the lowest masses to 0.6 at the highest masses. The fact that stars of the same mass do not have random radii but a specific value shows that these stars must be in equilibrium, which will be set by how much energy they are generating. In general this isn’t a particularly useful relationship and we won’t really be using it much. But it can be useful for estimating the mass/radius of a main sequence star</p>
+</section>
+<section id="the-mass-spectral-type-relationship">
+<h3>The mass-spectral type relationship<a class="headerlink" href="#the-mass-spectral-type-relationship" title="Link to this heading">#</a></h3>
+<p>Unsurprisingly, <em>on the main sequence</em> there is a strong relationship between the mass of a star and its spectral type, with the OBAFGKM sequence running from high to low mass</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Spectral type</p></th>
+<th class="head"><p>Mass range (<span class="math notranslate nohighlight">\(M_\odot\)</span>)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>O</p></td>
+<td><p><span class="math notranslate nohighlight">\(&gt; 20\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>B</p></td>
+<td><p><span class="math notranslate nohighlight">\(2.5 \rightarrow 20\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>A</p></td>
+<td><p><span class="math notranslate nohighlight">\(1.6 \rightarrow 2.5\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>F</p></td>
+<td><p><span class="math notranslate nohighlight">\(1.1 \rightarrow 1.6\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>G</p></td>
+<td><p><span class="math notranslate nohighlight">\(0.8 \rightarrow 1.1\)</span></p></td>
+</tr>
+<tr class="row-odd"><td><p>K</p></td>
+<td><p><span class="math notranslate nohighlight">\(0.5 \rightarrow 0.8\)</span></p></td>
+</tr>
+<tr class="row-even"><td><p>M</p></td>
+<td><p><span class="math notranslate nohighlight">\(&lt; 0.5\)</span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>It might seem like the boundaries are a complete mess! But remember that spectral type is a function of temperature. When these classifications were created we had very little idea of the masses of stars. It is remarkable how just a small change in mass can result in a significantly different spectrum at the lowest mass end. On the other hand, all stars with masses <span class="math notranslate nohighlight">\(&gt;20\,M_\odot\)</span> will have broadly similar (O type) spectra.</p>
+<blockquote>
+<div><p><strong>Question 1</strong>: Procyon A is an F5V star</p>
+<p>1.Estimate its mass</p>
+<p>F type covers <span class="math notranslate nohighlight">\(1.1\,M_\odot\)</span> to <span class="math notranslate nohighlight">\(1.6\,M_\odot\)</span>. F5 is in the middle, so roughly <span class="math notranslate nohighlight">\(1.3\,M_\odot\)</span></p>
+<p>2.Estimate its radius</p>
+<div class="math notranslate nohighlight">
+\[R = M^{0.7} = 1.3^{0.7} = 1.2\,R_\odot\]</div>
+<p>3.Estimate its temperature</p>
+<p>F stars cover 6000 K to 7500 K (see lecture 12). F5 is in the middle, so roughly 6800 K</p>
+<p>4.Describe the features that we would expect to see the spectrum of Procyon A</p>
+<p>F stars have strong Balmer absorption lines, ionised calcium absorption lines and neutral metal absorption lines</p>
+<p><strong>Question 2</strong>: Pollux is a K0 star, with a radius of <span class="math notranslate nohighlight">\(9.0\,R_\odot\)</span>. Is Pollux a main sequence star? Explain your answer.</p>
+<p>Assume it is a main sequence star, what is its mass:</p>
+<div class="math notranslate nohighlight">
+\[R = M^{0.7} \rightarrow M = R^{1/0.7} = 9^{1/0.7} = 23\,M_\odot\]</div>
+<p>However, the mass-spectral type relationship would imply a <span class="math notranslate nohighlight">\(23\,M_\odot\)</span> star is an O type star, not a K type star. So no, Pollux is not a main sequence star.</p>
+</div></blockquote>
+</section>
+<section id="the-mass-luminosity-relationship">
+<h3>The mass-luminosity relationship<a class="headerlink" href="#the-mass-luminosity-relationship" title="Link to this heading">#</a></h3>
+<p>A key empirical relationship found from eclipsing binaries is that <em>on the main sequence</em> there is an extremely strong relationship between the mass and luminosity of a star:</p>
+<div class="math notranslate nohighlight">
+\[
+\frac{L}{L_\odot} = \left( \frac{M}{M_\odot} \right)^4
+\]</div>
+<p>This is true for roughly solar mass stars and the exponent decreases to around 3 at the highest (<span class="math notranslate nohighlight">\(\ge 5\,M_\odot\)</span>) and lowest (<span class="math notranslate nohighlight">\(\le 0.5\,M_\odot\)</span>) masses. This is an extremely important relationship and we’ll shortly see that the large value of this exponent means that stars with different masses will live very different lives.</p>
+<p>Why are some stars so much more luminous than others? To be more luminous means that these stars are producing more energy per unit time (recall that luminosity has units of W = J s<span class="math notranslate nohighlight">\(^{-1}\)</span>). A <span class="math notranslate nohighlight">\(1\,M_\odot\)</span> star has an energy output of <span class="math notranslate nohighlight">\(1\,L_\odot\)</span>, but a <span class="math notranslate nohighlight">\(10\,M_\odot\)</span> star has an energy output of <span class="math notranslate nohighlight">\(10,000\,L_\odot\)</span>! To understand this huge difference, we need to know how this energy is generated in the first place</p>
+</section>
+</section>
+<section id="what-powers-the-sun">
+<h2>What powers the Sun?<a class="headerlink" href="#what-powers-the-sun" title="Link to this heading">#</a></h2>
+<p>We need a form of energy generation that creates huge amounts of energy (<span class="math notranslate nohighlight">\(1\,L_\odot = 4 \times 10^{26}\)</span> W) over a long period of time (radiometric dating ages the Earth - and hence the Sun - to about 4.5 Gyr) - that’s a total energy output so far of <span class="math notranslate nohighlight">\(5 \times 10^{43}\)</span> J! What could do this? A good way to figure this out is to calculate the timescale for maintaining the Sun’s current luminosity for a given process:</p>
+<div class="math notranslate nohighlight">
+\[
+\tau = \frac{M_\odot c^2}{L_\odot} \epsilon f
+\]</div>
+<p>Where <span class="math notranslate nohighlight">\(M_\odot c^2\)</span> is the theoretical maximum energy output of the Sun (by converting its entire mass into energy via <span class="math notranslate nohighlight">\(E=mc^2\)</span>). In reality no energy generation mechanism will convert 100% of the mass into energy, instead it will convert a fraction of the mass into energy (<span class="math notranslate nohighlight">\(0 &lt; \epsilon &lt; 1\)</span>). Also, in reality not all of the Sun is actually generating energy, but just some fraction of it (<span class="math notranslate nohighlight">\(0&lt;f&lt;1\)</span>).</p>
+<section id="chemical-reactions">
+<h3>Chemical reactions?<a class="headerlink" href="#chemical-reactions" title="Link to this heading">#</a></h3>
+<p>When scientists in the 19th century tried to determine the energy source of the Sun they considered chemical reactions similar to what we use on Earth (e.g. from fossil fuels). Chemical reactions involve transitioning electrons between various bound states of atoms. If you recall our discussion of the Bohr atom, these energies are typically of the order of 1 eV. In contrast, the rest-mass energy of all the protons and neutrons that make up these atoms is around 1 GeV (i.e. <span class="math notranslate nohighlight">\(10^9\)</span> times higher), so in this case <span class="math notranslate nohighlight">\(\epsilon = 10^{-9}\)</span>. Let’s be generous and assume that these chemical reactions take place throughout the entire Sun (<span class="math notranslate nohighlight">\(f=1\)</span>). What is the timescale:</p>
+<div class="math notranslate nohighlight">
+\[
+\tau_\mathrm{chem} = \frac{M_\odot c^2}{L_\odot} \epsilon f = \frac{(2 \times 10^{30}) \times (3 \times 10^8)^2}{4 \times 10^{26}} \times 10^{-9} \times 1.0 = 4.5 \times 10^{11}\,\mathrm{s} = 15,000\,\mathrm{years}
+\]</div>
+<p>Even in the 19th century it was clear that the Earth was much older than this, so clearly chemical reactions cannot be the Sun’s power source.</p>
+</section>
+<section id="gravitational-contraction">
+<h3>Gravitational contraction?<a class="headerlink" href="#gravitational-contraction" title="Link to this heading">#</a></h3>
+<p>What if the Sun is very slowly shrinking, over billions of years? This contraction would release a lot of gravitational potential energy, can this power the Sun? For example, Jupiter currently emits more energy than it receives from the Sun, due to its slow contraction (roughly 1 mm/yr!). Of the energy released from gravitational contraction, half goes into heating the star, the other half powers the luminosity (this is known as the <strong>virial theorem</strong>, which is related to the <strong>equipartition theorem</strong>).</p>
+<p>Recalling that gravitational potential energy is negative (since the material is bound to the star) the timescale for energy generated via this mechanism is:</p>
+<div class="math notranslate nohighlight">
+\[
+\tau_\mathrm{grav} = - \frac{1}{2} \frac{U}{L_\odot}
+\]</div>
+<p><span class="math notranslate nohighlight">\(\tau_\mathrm{grav}\)</span> is also known as the <strong>Kelvin-Helmholtz timescale</strong>. The gravitational potential energy of the entire Sun is:</p>
+<div class="math notranslate nohighlight">
+\[
+-U = \int_0^{M_\odot} \frac{Gm}{r} dm
+\]</div>
+<p>For simplicity, let’s assume the Sun is a perfect sphere with a uniform, constant density throughout, i.e.:</p>
+<div class="math notranslate nohighlight">
+\[
+\rho = \frac{M_\odot}{\frac{4}{3} \pi R_\odot^3}
+\]</div>
+<p><strong>Newton’s shell theorem</strong> tells us that the gravity at any radius <span class="math notranslate nohighlight">\(r\)</span> inside the Sun depend only on the mass inside that radius:</p>
+<div class="math notranslate nohighlight">
+\[
+m = \frac{4}{3} \rho \pi r^3
+\]</div>
+<p>Therefore the mass of an infinitesimal shell is:</p>
+<div class="math notranslate nohighlight">
+\[
+dm = 4 \rho \pi r^2 dr
+\]</div>
+<p>So the gravitational potential energy is:</p>
+<div class="math notranslate nohighlight">
+\[
+-U = \int_0^{M_\odot} \frac{Gm}{r} dm = \frac{16}{3} G \rho^2 \pi^2 \int_0^{R_\odot} r^4 dr
+\]</div>
+<p>Integrating this gives:</p>
+<div class="math notranslate nohighlight">
+\[
+-U = \frac{16}{15} G \rho^2 \pi^2 R_\odot^5
+\]</div>
+<p>Substituting in the equation for density:</p>
+<div class="math notranslate nohighlight">
+\[
+-U = \frac{3 G M_\odot^2}{5 R_\odot}
+\]</div>
+<p>And putting this back into our timescale equation gives:</p>
+<div class="math notranslate nohighlight">
+\[
+\tau_\mathrm{grav} = \frac{3 G M_\odot^2}{10 R_\odot L_\odot} = 30\,\mathrm{Myr}
+\]</div>
+<p>This is much longer than the chemical reaction timescale, but still much shorter than the lifetime of the Earth (by more than a factor of 100), so this also can’t be the energy source of the Sun.</p>
+</section>
+<section id="nuclear-fusion">
+<h3>Nuclear fusion?<a class="headerlink" href="#nuclear-fusion" title="Link to this heading">#</a></h3>
+<p>With a 75% hydrogen composition and high temperatures and pressures, nuclear fusion could occur at the centre of the Sun. Does it? And can it provide the required energy over the lifetime of the Sun?</p>
+<p>To fuse two nuclei we need to overcome the the ‘Coulomb barrier’.  As both nuclei have positive charge they will be repelled by the electromagnetic force unless they can get close enough (around <span class="math notranslate nohighlight">\(10^{-15}\)</span> m) for the strong nuclear force to become dominant and bind them together.</p>
+<p><strong>High temperature and pressure</strong> are vital for successful hydrogen fusion. High temperature means the nuclei have a lot of energy and are moving fast, so they can overcome the Coulomb barrier. High pressure means the nuclei are closer together and so are more likely to encounter each other and successfully fuse.</p>
+<p>At masses less than <span class="math notranslate nohighlight">\(\sim 0.1\,M_\odot\)</span> the central temperature and pressure are too low to enable hydrogen fusion and the object will fail to become a star. This sets the limit of what a star is: it has to be massive enough to fuse H (or will do, or has done).</p>
+<p>Between <span class="math notranslate nohighlight">\(0.013\,M_\odot\)</span> and <span class="math notranslate nohighlight">\(0.1\,M_\odot\)</span> objects can briefly fuse deuterium (<span class="math notranslate nohighlight">\(^2H\)</span>): this defines a <strong>brown dwarf</strong>.</p>
+<p>Below <span class="math notranslate nohighlight">\(0.013\,M_\odot\)</span> (13 Jupiter masses) objects can’t even fuse deuterium so are classed as <strong>planets</strong>.</p>
+<p>Note that the term “hydrogen burning” is commonly used when referring to hydrogen fusion (even though nothing is actually burning!)</p>
+</section>
+</section>
+<section id="the-proton-proton-chain">
+<h2>The proton-proton chain<a class="headerlink" href="#the-proton-proton-chain" title="Link to this heading">#</a></h2>
+<p>The way most stars fuse H to He is via the proton-proton (pp)-chain. The first step in the pp-chain is to make deuterium (a proton+neutron):</p>
+<div class="math notranslate nohighlight">
+\[
+^{1}\mathrm{H} +\, ^{1}\mathrm{H} \rightarrow\, ^{2}\mathrm{H} +\, \mathrm{e}^+ + \nu + \mathrm{energy}
+\]</div>
+<p>where e<span class="math notranslate nohighlight">\(^+\)</span> is a positron and <span class="math notranslate nohighlight">\(\nu\)</span> is a neutrino (the positron then annihilates with an electron and makes more energy). The energy is released in the form of a photon. Note that in this step a proton is transformed into a neutron via the weak nuclear force. This is relatively hard to do, it takes some time and at low temperatures and pressures the two protons can break apart before this happens.</p>
+<p>Once deuterium is created the next step in the pp-chain is to add another <span class="math notranslate nohighlight">\(^1\)</span>H (a proton) to make <span class="math notranslate nohighlight">\(^3\)</span>He:</p>
+<div class="math notranslate nohighlight">
+\[
+^{2}\mathrm{H} +\, ^{1}\mathrm{H} \rightarrow\, ^{3}\mathrm{He} + \mathrm{energy}
+\]</div>
+<p>Note that in this case no proton needs to be transformed into a neutron hence this step (deuterium fusion) is actually easier than the first step and is what occurs in brown dwarfs until they use up all the deuterium they were born with (they can’t make any more by the first step because their cores have too low temperatures and pressures).</p>
+<p>The final step in the pp-chain is to fuse together two <span class="math notranslate nohighlight">\(^3\)</span>He nuclei to make <span class="math notranslate nohighlight">\(^4\)</span>He, which will also result in the ejection of 2 protons:</p>
+<div class="math notranslate nohighlight">
+\[
+^{3}\mathrm{He} +\, ^{3}\mathrm{He} \rightarrow\, ^{4}\mathrm{He} +\, 2^{1}\mathrm{H} + \mathrm{energy}
+\]</div>
+<p>There are slightly different ways of going from 4H to 1He, but this is the most common route in the Sun. In stars with masses greater than 1.3 <span class="math notranslate nohighlight">\(M_{\odot}\)</span> there is the CNO cycle that involves C, N and O in the fusion process, but we’ll ignore this process in this module.</p>
+<p>Hydrogen nuclei have an atomic mass of 1.0078 u. So 4 hydrogen nuclei = <span class="math notranslate nohighlight">\(4 \times 1.0078 = 4.0312\)</span> u. But a helium nucleus has an atomic mass of 4.0026 u. So there is a mass difference of 4.0026 - 4.0312 = -0.0286 u = <span class="math notranslate nohighlight">\(-4.75 \times 10^{-29}\)</span> kg. This 0.7% “missing mass” is converted to energy via <span class="math notranslate nohighlight">\(E=mc^2\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[
+E = (4.75 \times 10^{-29}) \times (3.00 \times 10^8)^2 = 4.27 \times 10^{-12}\,\mathrm{J}
+\]</div>
+<p>So for every He nuclei that we create we generate <span class="math notranslate nohighlight">\(4.27 \times 10^{-12}\)</span> J of energy. Therefore, to make the <span class="math notranslate nohighlight">\(4 \times 10^{26}\)</span> J the Sun releases every second needs about <span class="math notranslate nohighlight">\(10^{38}\)</span> reactions per second!</p>
+<section id="can-fusion-power-the-sun">
+<h3>Can fusion power the Sun?<a class="headerlink" href="#can-fusion-power-the-sun" title="Link to this heading">#</a></h3>
+<p>Let’s return to our time scale question:</p>
+<div class="math notranslate nohighlight">
+\[
+\tau = \frac{M_\odot c^2}{L_\odot} \epsilon f
+\]</div>
+<p>Can fusion power the Sun for at least the roughly 4.5 Gyr that it has existed? We just saw that when 4 hydrogen nuclei are fused into a helium nucleus the mass difference is 0.7% lower, so this tells us that <span class="math notranslate nohighlight">\(\epsilon=0.007\)</span>. For a typical main sequence star only around 10% of the star will ever be hot and dense enough for fusion to occur (i.e. the core), so <span class="math notranslate nohighlight">\(f=0.1\)</span>. Therefore:</p>
+<div class="math notranslate nohighlight">
+\[
+\tau_\mathrm{nuc} = \frac{(2 \times 10^{30}) \times (3 \times 10^8)^2}{4 \times 10^{26}} \times 0.007 \times 0.1 = 3.15 \times 10^{17}\,\mathrm{s} = 10\,\mathrm{Gyr}
+\]</div>
+<p>Which is larger than the age of the Sun, so fusion can comfortably power the Sun over its lifetime. This also tells us that the Sun is roughly halfway through its main sequence lifetime.</p>
+</section>
+<section id="solar-neutrinos">
+<h3>Solar neutrinos<a class="headerlink" href="#solar-neutrinos" title="Link to this heading">#</a></h3>
+<p>So we’ve just proved that nuclear fusion <em>can</em> power the Sun over its lifetime, but is there evidence that it actually <em>does</em> power the Sun?</p>
+<p>Recall that the first step in the pp-chain produces a neutrino and that this step must happen twice to form a single helium nucleus. If there are <span class="math notranslate nohighlight">\(10^{38}\)</span> reactions happening per second in the core of the Sun, then roughly <span class="math notranslate nohighlight">\(2 \times 10^{38}\)</span> neutrinos are being created by the Sun per second.</p>
+<p>Neutrinos hardly interact with anything – most pass right through the Sun and Earth and we never notice them (unlike the photons produced by fusion, which are quickly scattered and absorbed within the Sun).  But a tiny fraction do interact with large underground detectors in exactly the right number! <strong>So the Sun (indeed all main sequence stars) are powered by hydrogen fusion</strong>.</p>
+</section>
+</section>
+<section id="the-lifetimes-of-stars">
+<h2>The lifetimes of stars<a class="headerlink" href="#the-lifetimes-of-stars" title="Link to this heading">#</a></h2>
+<p>Let’s return to the mass-luminosity relationship:</p>
+<div class="math notranslate nohighlight">
+\[
+\frac{L}{L_\odot} = \left( \frac{M}{M_\odot} \right)^4
+\]</div>
+<p>The large value of the exponent tells us that more massive stars produce way more energy per unit time (<span class="math notranslate nohighlight">\(L\)</span>) than they have extra fuel (<span class="math notranslate nohighlight">\(M\)</span>). For example, a <span class="math notranslate nohighlight">\(2\,M_\odot\)</span> star has twice the fuel of the Sun, but produces <span class="math notranslate nohighlight">\(2^4 = 16\)</span> times more energy per second than the Sun, so it will burn through its fuel supply much faster than the Sun:</p>
+<div class="math notranslate nohighlight">
+\[
+\tau = \frac{2 M_\odot c^2}{16 L_\odot} \epsilon f = 1.2\,\mathrm{Gyr}
+\]</div>
+<p>We can combine the nuclear fusion timescale with the mass-luminosity relationship to create a mass-lifetime relationship:</p>
+<div class="math notranslate nohighlight">
+\[
+\tau_\mathrm{MS} \approx 10\,\mathrm{Gyr} \times \left( \frac{M}{M_\odot} \right)^{-3}
+\]</div>
+<p>Remembering that the exponent will decrease to roughly -2 for masses <span class="math notranslate nohighlight">\(\ge 5\,M_\odot\)</span> and <span class="math notranslate nohighlight">\(\le 0.5\,M_\odot\)</span>.</p>
+<p>We’ve just calculated how long stars of different masses can generate energy via hydrogen fusion. So by definition this is their main sequence lifetimes, rather than their full lifetimes. However, we saw from the HR diagram that most stars sit on the main sequence, therefore this must be where they spend most of their lives. We will see next semester that stars are able to fuse different elements to support themselves after they evolve off the main sequence into giant stars. But this phase is much, much shorter than the main sequence. Therefore, the main sequence lifetimes that we’ve calculated here are an excellent approximation for the full lifetime of a star</p>
+<blockquote>
+<div><p><strong>Question</strong>: What are the main sequence lifetimes of the following stars:</p>
+<ol class="arabic simple">
+<li><p>A <span class="math notranslate nohighlight">\(1.5\,M_\odot\)</span> star?</p></li>
+</ol>
+<div class="math notranslate nohighlight">
+\[\tau_\mathrm{MS} = 10 \times 1.5^{-3} = 3\,\mathrm{Gyr}\]</div>
+<ol class="arabic simple" start="2">
+<li><p>A <span class="math notranslate nohighlight">\(10\,M_\odot\)</span> star?</p></li>
+</ol>
+<p>Mass is <span class="math notranslate nohighlight">\(\ge 5\,M_\odot\)</span> so need to change exponent to -2:</p>
+<div class="math notranslate nohighlight">
+\[\tau_\mathrm{MS} = 10 \times 10^{-2} = 0.1\,\mathrm{Gyr}\]</div>
+<ol class="arabic simple" start="3">
+<li><p>A <span class="math notranslate nohighlight">\(0.1\,M_\odot\)</span> star?</p></li>
+</ol>
+<p>Mass is <span class="math notranslate nohighlight">\(\le 0.5\,M_\odot\)</span> so need to change exponent to -2:</p>
+<div class="math notranslate nohighlight">
+\[\tau_\mathrm{MS} = 10 \times 0.1^{-2} = 1000\,\mathrm{Gyr}\]</div>
+</div></blockquote>
+</section>
+<section id="summary">
+<h2>Summary<a class="headerlink" href="#summary" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p>On the main sequence there is a strong relationship between the mass and radius of a star:</p></li>
+</ul>
+<div class="math notranslate nohighlight">
+\[
+\frac{R}{R_\odot} \approx \left( \frac{M}{M_\odot} \right)^{0.7}
+\]</div>
+<ul class="simple">
+<li><p>On the main sequence there is also a strong relationship between the mass and spectral type of a star (with the hottest spectral types being the most massive stars)</p></li>
+<li><p>On the main sequence there is a very strong relationship between the mass and luminosity of a star:</p></li>
+</ul>
+<div class="math notranslate nohighlight">
+\[
+\frac{L}{L_\odot} = \left( \frac{M}{M_\odot} \right)^4
+\]</div>
+<p>Which is valid for masses between roughly <span class="math notranslate nohighlight">\(0.5\,M_\odot\)</span> and <span class="math notranslate nohighlight">\(5\,M_\odot\)</span>. Above and below this range the exponent changes to 3</p>
+<ul class="simple">
+<li><p>Both chemical reactions and gravitational contraction are unable to generate energy for a timescale comparable to the known age of the Sun</p></li>
+<li><p>Hydrogen fusion can generate enough energy over long timescales to power the Sun at its current luminosity for 10 Gyr</p></li>
+<li><p>Hydrogen fusion requires high temperatures and pressures, which are only achieved in the cores of objects more massive than <span class="math notranslate nohighlight">\(0.1\,M_\odot\)</span>. Anything with a mass below this is not a star but either a brown dwarf or planet</p></li>
+<li><p>Most stars fuse hydrogen via the pp-chain:</p></li>
+</ul>
+<div class="math notranslate nohighlight">
+\[
+^{1}\mathrm{H} +\, ^{1}\mathrm{H} \rightarrow\, ^{2}\mathrm{H} +\, \mathrm{e}^+ + \nu + \mathrm{energy}
+\]</div>
+<div class="math notranslate nohighlight">
+\[
+^{2}\mathrm{H} +\, ^{1}\mathrm{H} \rightarrow\, ^{3}\mathrm{He} + \mathrm{energy}
+\]</div>
+<div class="math notranslate nohighlight">
+\[
+^{3}\mathrm{He} +\, ^{3}\mathrm{He} \rightarrow\, ^{4}\mathrm{He} +\, 2^{1}\mathrm{H} + \mathrm{energy}
+\]</div>
+<ul class="simple">
+<li><p>The 0.7% difference between the mass of a helium nucleus and 4 hydrogen nuclei is converted into energy (<span class="math notranslate nohighlight">\(E=mc^2\)</span>), producing around <span class="math notranslate nohighlight">\(4 \times 10^{-12}\)</span> J of energy per He nucleus created. This happens <span class="math notranslate nohighlight">\(10^38\)</span> times per second in the core of the Sun</p></li>
+<li><p>Because of large exponent in the mass-luminosity relationship, higher mass stars produce much more energy per second than the Sun. Even though they have more fuel available, they burn through it much quicker and hence have shorter lifetimes:</p></li>
+</ul>
+<div class="math notranslate nohighlight">
+\[
+\tau_\mathrm{MS} \approx 10\,\mathrm{Gyr} \times \left( \frac{M}{M_\odot} \right)^{-3}
+\]</div>
+<p>Again, the exponent changes to -2 for masses <span class="math notranslate nohighlight">\(&lt;0.5\,M_\odot\)</span> and <span class="math notranslate nohighlight">\(&gt;5\,M_\odot\)</span>.</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="Problems_4.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Lecture 20: Problems class 4</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="Putting_it_all_together.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Lecture 22: Putting it all together</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#empirical-relationships">Empirical relationships</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-mass-radius-relationship">The mass-radius relationship</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-mass-spectral-type-relationship">The mass-spectral type relationship</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-mass-luminosity-relationship">The mass-luminosity relationship</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-powers-the-sun">What powers the Sun?</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#chemical-reactions">Chemical reactions?</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#gravitational-contraction">Gravitational contraction?</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#nuclear-fusion">Nuclear fusion?</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-proton-proton-chain">The proton-proton chain</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#can-fusion-power-the-sun">Can fusion power the Sun?</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solar-neutrinos">Solar neutrinos</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-lifetimes-of-stars">The lifetimes of stars</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#summary">Summary</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Dr Steven Parsons
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
