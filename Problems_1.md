@@ -4,7 +4,7 @@ This is the first of our problems classes. The questions are shown below, but yo
 
 ## Question 1
 
-The Gran Telescopio Canarias (GTC) is the world’s largest optical telescope (10.4 m diameter), located on La Palma in the Canary Islands. Attached to the GTC is HiPERCAM, a high-speed camera (designed, built and managed by Sheffield). The entire system is extremely efficient ($\eta$=0.95). A 1 ms exposure with GTC+HiPERCAM of Vega results in 350,000,000 photons(!) in the $g$ band ($\lambda_c$=470 nm, $\Delta \lambda$=140 nm). 
+The Gran Telescopio Canarias (GTC) is the world’s largest optical telescope (10.4 m diameter), located on La Palma in the Canary Islands. Attached to the GTC is HiPERCAM, a high-speed camera (designed, built and managed by Sheffield). The entire system is extremely efficient ($\eta$=0.95). A 1 ms exposure with GTC+HiPERCAM of Vega results in 88,500,000 photons(!) in the $g$ band ($\lambda_c$=470 nm, $\Delta \lambda$=140 nm). 
 
 1. Calculate the monochromatic flux of Vega with GTC+HiPERCAM in the $g$ band, in units of W m$^{-2}$ nm$^{-1}$.
 2. Calculate the zero point of the GTC+HiPERCAM $g$ band.
