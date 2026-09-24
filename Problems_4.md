@@ -23,7 +23,7 @@ If viewed from completely edge on, the eclipse of QS Virginis lasts 1252.5 secon
 
 ## Question 4
 
-The primary eclipse of QS Virginis is 324 times deeper than the secondary eclipse.
+The primary eclipse of QS Virginis is 324 times deeper than the secondary eclipse. The smaller star is the hotter one
 
 1. If the smaller star has a temperature of 14,000 K how hot is the larger star (state any assumptions you make)?
 2. What are the luminosities of the two stars in solar units?
