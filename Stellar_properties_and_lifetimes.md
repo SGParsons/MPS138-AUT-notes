@@ -148,7 +148,7 @@ $$
 And putting this back into our timescale equation gives:
 
 $$
-\tau_\mathrm{grav} = \frac{3 G M_\odot^2}{10 R_\odot L_\odot} = 30\,\mathrm{Myr}
+\tau_\mathrm{grav} = \frac{3 G M_\odot^2}{10 R_\odot L_\odot} = 9.4\,\mathrm{Myr}
 $$
 
 This is much longer than the chemical reaction timescale, but still much shorter than the lifetime of the Earth (by more than a factor of 100), so this also can’t be the energy source of the Sun.
